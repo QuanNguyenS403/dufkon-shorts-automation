@@ -1,0 +1,85 @@
+{
+  "id": "batch_39_what_if_the_mariana_trench_e",
+  "niche": "extreme_science",
+  "language": "en",
+  "category_id": "28",
+  "contains_synthetic_media": true,
+  "voice": "en-US-AndrewMultilingualNeural",
+  "voices": {
+    "host": "en-US-AndrewMultilingualNeural",
+    "guest": "en-US-AvaMultilingualNeural"
+  },
+  "voice_rate": "+6%",
+  "character_setting_bible": "Cinematic 8K dark-sci-fi style, neon blue hydrothermal accents, glowing amber mantle magma contrast, dramatic cinematic rim lighting, photorealistic textures",
+  "title": "What If The Mariana Trench Drained Into Earth's Core?",
+  "description": "If the Pacific Ocean emptied into the mantle, the resulting steam explosion would reshape the planet. Would the oceans completely vanish? Drop your theories in the comments and subscribe for more extreme Earth science! #Shorts #MarianaTrench #EarthScience #Geology",
+  "tags": [
+    "Mariana Trench",
+    "Earth Mantle",
+    "Ocean Drainage",
+    "Extreme Science",
+    "Geology",
+    "Earth Core",
+    "Science Facts",
+    "Shorts"
+  ],
+  "scenes": [
+    {
+      "index": 1,
+      "speaker": "host",
+      "clip_file": "clips/scene_01.mp4",
+      "narration": "What happens if the deepest ocean floor suddenly rips open, swallowing the entire Pacific?",
+      "flow_prompt": "A massive catastrophic tear opening at the bottom of a dark deep ocean trench, dark blue water rushing downward into a glowing red mantle fissure, dramatic lighting, 8k resolution, no text, no watermark",
+      "stock_query": "ocean trench underwater abyss",
+      "source_citation": "Plate tectonics and subduction zone mechanics, USGS crustal dynamics",
+      "transition": "auto",
+      "show_presenter": true
+    },
+    {
+      "index": 2,
+      "speaker": "guest",
+      "clip_file": "clips/scene_02.mp4",
+      "narration": "Over three billion cubic kilometers of seawater would plunge straight toward the molten outer core.",
+      "flow_prompt": "Cross-section of planet Earth showing massive torrents of water cascading through the crust into glowing orange magma chambers, ultra-detailed volumetric lighting, no text, no watermark",
+      "stock_query": "earth interior cross section",
+      "source_citation": "Earth mantle water storage capacity, Geophysical Research Letters",
+      "transition": "dissolve",
+      "show_presenter": false
+    },
+    {
+      "index": 3,
+      "speaker": "host",
+      "clip_file": "clips/scene_03.mp4",
+      "narration": "That much water hitting two thousand degree rock instantly flashes into superheated supercritical steam.",
+      "flow_prompt": "Massive violent underwater magma explosion generating hyper-pressurized white steam plumes and shockwaves, high contrast, cinematic lighting, no text, no watermark",
+      "stock_query": "underwater volcano eruption",
+      "source_citation": "Thermodynamics of water-rock interactions at high pressure",
+      "transition": "zoomin",
+      "show_presenter": false
+    },
+    {
+      "index": 4,
+      "speaker": "guest",
+      "clip_file": "clips/scene_04.mp4",
+      "narration": "The resulting pressure spike would trigger global super-volcanism and blow the crust apart from within.",
+      "flow_prompt": "Planetary scale view of Earth with massive volcanic arcs erupting simultaneously across continents, apocalyptic skies, photorealistic CGI, no text, no watermark",
+      "stock_query": "global volcanic eruption space",
+      "source_citation": "Volcanic Explosivity Index and mantle outgassing models",
+      "transition": "smoothleft",
+      "show_presenter": false
+    },
+    {
+      "index": 5,
+      "speaker": "host",
+      "clip_file": "clips/scene_05.mp4",
+      "narration": "Every ocean would boil away in centuries. Tell us below, could any life survive the aftermath?",
+      "flow_prompt": "Barren dried-up ocean basins with cracked earth under a dim red sun, atmospheric haze, sci-fi concept art style, no text, no watermark",
+      "stock_query": "dried ocean bed barren earth",
+      "source_citation": "Hadean Earth thermal evolution scenarios",
+      "transition": "wipeup",
+      "show_presenter": false
+    }
+  ],
+  "resolved_presenter_layout": "hybrid",
+  "presenter_pair": "mixed_real_first"
+}

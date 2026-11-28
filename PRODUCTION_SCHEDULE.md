@@ -1,10 +1,10 @@
 # BẢNG ĐỐI CHIẾU SẢN XUẤT & LỊCH ĐĂNG YOUTUBE SHORTS (Dufkon)
 
-- **Cập nhật lần cuối:** `2026-11-29T01:15:07.947970+07:00`
+- **Cập nhật lần cuối:** `2026-11-29T02:07:20.323590+07:00`
 - **Kênh YouTube:** `Dufkon` (`UCVEH1Fr34ceSw4FY27i656A`)
 - **Khung giờ đăng cố định:** `02:00, 19:00` hàng ngày (`2 video/ngày`, Múi giờ `+07:00`)
-- **Tổng số Job đã tạo:** `38` | **Đã Render MP4:** `38` | **Đã Upload & Lên lịch:** `38`
-- **Số video đã Công khai (Public):** `10` | **Quỹ dự trữ đã hẹn giờ:** `28 video (14.0 ngày)`
+- **Tổng số Job đã tạo:** `39` | **Đã Render MP4:** `39` | **Đã Upload & Lên lịch:** `39`
+- **Số video đã Công khai (Public):** `11` | **Quỹ dự trữ đã hẹn giờ:** `28 video (14.0 ngày)`
 - **Số video bỏ sót chưa lên lịch (Orphans):** `0` (Không có - 0% bỏ sót)
 
 | STT | Mã Job (`job_id`) | Video ID | Trạng thái YouTube | Lịch phát sóng (`+07:00`) | Thời lượng / Size | Views / Likes | Tiêu đề |
@@ -18,8 +18,8 @@
 | 7 | `batch_10_magnetar_burst` | [`SJDGoICO76o`](https://www.youtube.com/shorts/SJDGoICO76o) | **PUBLIC_LIVE** | `2026-11-27T02:00:00+07:00` | 29.17s / 53.85 MB | 56 views / 0 likes | The Deadliest Star In The Universe: What A Magnetar Would Do To Earth? |
 | 8 | `batch_04_sun_goes_dark` | [`8aaZnVgNDE8`](https://www.youtube.com/shorts/8aaZnVgNDE8) | **PUBLIC_LIVE** | `2026-11-27T19:00:00+07:00` | 29.35s / 61.49 MB | 82 views / 0 likes | What If The Sun Just Turned Off For 24 Hours? |
 | 9 | `batch_11_oxygen_vanish` | [`84La9xrDpdY`](https://www.youtube.com/shorts/84La9xrDpdY) | **PUBLIC_LIVE** | `2026-11-28T02:00:00+07:00` | 30.97s / 28.4 MB | 44 views / 0 likes | What If All Oxygen Disappeared For Just 5 Seconds? (Concrete Collapse  |
-| 10 | `batch_05_black_hole_fall` | [`oQ3hyk5x4wU`](https://www.youtube.com/shorts/oQ3hyk5x4wU) | **PUBLIC_LIVE** | `2026-11-28T19:00:00+07:00` | 31.47s / 45.02 MB | 803 views / 6 likes | What Happens If You Fall Into a Black Hole? #Shorts |
-| 11 | `batch_12_earth_core_cools` | [`rythM03i7ns`](https://www.youtube.com/shorts/rythM03i7ns) | **SCHEDULED_ON_YOUTUBE** | `2026-11-29T02:00:00+07:00` | 30.1s / 24.5 MB | 0 views / 0 likes | What If The Earth's Core Suddenly Froze Solid? (Loss of Magnetic Shiel |
+| 10 | `batch_05_black_hole_fall` | [`oQ3hyk5x4wU`](https://www.youtube.com/shorts/oQ3hyk5x4wU) | **PUBLIC_LIVE** | `2026-11-28T19:00:00+07:00` | 31.47s / 45.02 MB | 773 views / 6 likes | What Happens If You Fall Into a Black Hole? #Shorts |
+| 11 | `batch_12_earth_core_cools` | [`rythM03i7ns`](https://www.youtube.com/shorts/rythM03i7ns) | **PUBLIC_LIVE** | `2026-11-29T02:00:00+07:00` | 30.1s / 24.5 MB | 0 views / 0 likes | What If The Earth's Core Suddenly Froze Solid? (Loss of Magnetic Shiel |
 | 12 | `batch_06_absolute_zero` | [`M9lyuv1pEN8`](https://www.youtube.com/shorts/M9lyuv1pEN8) | **SCHEDULED_ON_YOUTUBE** | `2026-11-29T19:00:00+07:00` | 30.67s / 50.2 MB | 0 views / 0 likes | What Happens When Matter Reaches Absolute Zero? (Superfluids & Quantum |
 | 13 | `batch_13_speed_of_light_needle` | [`Bv87HOx6xcc`](https://www.youtube.com/shorts/Bv87HOx6xcc) | **SCHEDULED_ON_YOUTUBE** | `2026-11-30T02:00:00+07:00` | 31.63s / 35.08 MB | 0 views / 0 likes | What If A Sewing Needle Hit Earth At 99% The Speed Of Light? (Relativi |
 | 14 | `batch_07_neutron_star` | [`MQfUBewDgyY`](https://www.youtube.com/shorts/MQfUBewDgyY) | **SCHEDULED_ON_YOUTUBE** | `2026-11-30T19:00:00+07:00` | 30.49s / 74.31 MB | 0 views / 0 likes | What If A Teaspoon of Neutron Star Landed On Earth? (Massive Gravitati |
@@ -47,3 +47,4 @@
 | 36 | `batch_36_what_if_a_grain_of_sand_hit_` | [`PPFngkiY_YA`](https://www.youtube.com/shorts/PPFngkiY_YA) | **SCHEDULED_ON_YOUTUBE** | `2026-12-13T02:00:00+07:00` | 28.55s / 41.61 MB | 0 views / 0 likes | What If a Grain of Sand Hit Earth at Light Speed? |
 | 37 | `batch_37_what_if_a_sewing_needle_hit_` | [`RPCMWpP3OyE`](https://www.youtube.com/shorts/RPCMWpP3OyE) | **SCHEDULED_ON_YOUTUBE** | `2026-12-13T19:00:00+07:00` | 30.87s / 42.21 MB | 0 views / 0 likes | What If A Needle Hit Earth At Light Speed? |
 | 38 | `batch_37_what_if_a_needle_hit_earth_a` | [`yCivqAh4vW8`](https://www.youtube.com/shorts/yCivqAh4vW8) | **SCHEDULED_ON_YOUTUBE** | `2026-12-14T02:00:00+07:00` | 33.96s / 37.51 MB | 0 views / 0 likes | What If a Light-Speed Needle Hit Earth? |
+| 39 | `batch_39_what_if_the_mariana_trench_e` | [`9CSMUKjAigI`](https://www.youtube.com/shorts/9CSMUKjAigI) | **SCHEDULED_ON_YOUTUBE** | `2026-12-14T19:00:00+07:00` | 28.51s / 27.3 MB | 0 views / 0 likes | What If The Mariana Trench Drained Into Earth's Core? |

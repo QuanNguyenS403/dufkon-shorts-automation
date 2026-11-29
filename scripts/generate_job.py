@@ -229,20 +229,36 @@ def generate_short_job(
         voice = "en-US-AndrewMultilingualNeural"
         voices = {"host": "en-US-AndrewMultilingualNeural", "guest": "en-US-AvaMultilingualNeural"}
 
+    is_ancient = "ancient" in niche.lower() or "history" in niche.lower() or "myth" in niche.lower()
+    if is_ancient:
+        pillar_rules = """Pillar-Specific Rules (Ancient History & Mythological Forensic Reconstruction):
+- Frame the episode as a forensic & archaeological investigation ("What They REALLY Looked Like" or "Myth vs. Archaeological Reality").
+- Scene 1 (`host`) MUST shatter a famous Hollywood/pop-culture misconception or marble-statue illusion in the first 3 seconds.
+- Scene 2 (`guest`) MUST cite concrete archaeological/forensic evidence (e.g., 2005 CT-scan craniofacial reconstruction, contemporary minted coins, skeletal measurements, UV polychrome pigment analysis, or primary ancient historians like Plutarch, Suetonius, Strabo, or Herodotus).
+- Scene 3 (`host`) & Scene 4 (`guest`) MUST reveal specific physical traits (skin tone, nose bridge, stature, facial asymmetry, original painted armor/statues, or medical pathology) and explain why they looked that way.
+- For `stock_query`, use 2-3 word historical/museum noun phrases that match Wikimedia Commons & Pexels (e.g., "Cleopatra ancient coin", "Tutankhamun gold mask", "Roman marble bust", "Greek statue museum", "ancient Egypt temple", "Parthenon Athens").
+- In `description`, include "(AI-assisted historical & archaeological inquiry)" before the hashtags so viewers appreciate the forensic reconstruction context."""
+    else:
+        pillar_rules = """Pillar-Specific Rules (Extreme Science & Cosmic What-If):
+- Frame the episode as a concrete physical cause-and-effect breakdown with real scientific thresholds (pressure in MPa, temperature in Kelvin, speed in km/s, Schwarzschild radius, or biological survival seconds).
+- Cite concrete physical laws or NASA/peer-reviewed measurements in `source_citation`."""
+
     prompt = f"""Design a high-retention viral YouTube Short about: "{topic}"
 Target language: {language} (use natural spoken {language} for narration, title, description; keep flow_prompt and stock_query in English).
 Niche: {niche}
 Scene count: exactly {num_scenes} scenes.
 
+{pillar_rules}
+
 Retention, Host/Guest Dialogue & Visual Clarity Rules:
-1. Structure as a fast-paced Host + Expert Guest conversation: alternate `speaker` naturally (e.g. Scene 1="host" hook, Scene 2="guest" scientific reveal, Scene 3="host" escalation, Scene 4="guest" mind-blowing consequence, Scene 5="host" payoff/CTA).
+1. Structure as a fast-paced Host + Expert Guest conversation: alternate `speaker` naturally (e.g. Scene 1="host" hook, Scene 2="guest" expert reveal, Scene 3="host" escalation, Scene 4="guest" mind-blowing detail, Scene 5="host" payoff/CTA).
 2. Scene 1 MUST be an instant 2-3 second pattern-interrupt Hook that creates an open curiosity loop.
 3. Keep total spoken narration brisk (~75-110 words total, ~30-45 seconds) with zero filler.
-4. `flow_prompt` MUST depict the vivid scientific phenomenon, 3D anatomy, cosmic event, or dramatic visual subject directly (do NOT put podcast microphones or studio hosts in `flow_prompt`, because the Host & Guest appear in a dedicated split-screen presenter panel below). Maintain consistent color palette and lighting from `character_setting_bible`, with sharp focus, high-contrast rim lighting, and end each `flow_prompt` with `no text, no watermark`.
+4. `flow_prompt` MUST depict the vivid scientific phenomenon, forensic historical portrait, archaeological artifact, or dramatic visual subject directly (do NOT put podcast microphones or studio hosts in `flow_prompt`, because the Host & Guest appear in a dedicated split-screen presenter panel below). Maintain consistent color palette and lighting from `character_setting_bible`, with sharp focus, high-contrast rim lighting, and end each `flow_prompt` with `no text, no watermark`.
 5. Set `clip_file` to `clips/scene_01.mp4` ... `clips/scene_{num_scenes:02d}.mp4`.
 6. Final scene must deliver a payoff and lead into a comment-driving CTA in `description`.
 7. Use `voice` = "{voice}", `voices` = {json.dumps(voices)}, and `voice_rate` = "+6%".
-8. NEVER use generic AI clichés ("In today's video", "Have you ever wondered", "Buckle up", "cascading pressure and thermal shift", "fundamental molecular equilibrium breaks down"). Cite concrete physical mechanisms and numbers in `source_citation`."""
+8. NEVER use generic AI clichés ("In today's video", "Have you ever wondered", "Buckle up", "step back in time", "lost to the sands of time", "cascading pressure and thermal shift", "fundamental molecular equilibrium breaks down"). Cite concrete physical mechanisms or archaeological sources in `source_citation`."""
 
     import concurrent.futures
 

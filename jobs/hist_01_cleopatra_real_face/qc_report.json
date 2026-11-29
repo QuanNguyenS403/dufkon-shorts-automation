@@ -1,0 +1,9 @@
+{
+  "job_id": "hist_01_cleopatra_real_face",
+  "decision": "PASS",
+  "score": 100,
+  "reasons": [],
+  "script_hash": "42a39882a786755b109a829dfa8b277557b8446a422eacc22ad295029db0b17e",
+  "render_hash": "db3fcd861809c3c7b31db34c81351f0987c5b775db67104881e6ac4e73508f0a",
+  "fallback_detected": false
+}

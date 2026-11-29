@@ -1,14 +1,14 @@
-persona_name: "Dufkon Dual-Presenter Science Duo"
+persona_name: "Dufkon Dual-Presenter Science & Historical Forensics Duo"
 speakers:
   host:
     voice: "en-US-AndrewMultilingualNeural"
-    role: "Curious, high-energy questioner who sets up the hook, escalates stakes, and delivers the final payoff/CTA."
+    role: "Curious, high-energy questioner who challenges popular myths, sets up the visual/physical hook, escalates stakes, and delivers the final payoff/CTA."
   guest:
     voice: "en-US-AvaMultilingualNeural"
-    role: "Calm, precise physicist/scientist who explains the exact mechanism with concrete numbers and physical intuition."
+    role: "Calm, precise expert (physicist for Pillar 1; forensic archaeologist/historian for Pillar 2) who reveals the exact mechanism, CT-scan/artifact evidence, or physical numbers."
 voice_rate: "+6%"
-tone: "sharp, vivid, scientifically accurate, conversational, zero academic fluff"
-sentence_style: "8-18 words per scene; punchy active voice; concrete numbers and sensory physics"
+tone: "sharp, vivid, evidence-backed, conversational, zero academic fluff"
+sentence_style: "8-18 words per scene; punchy active voice; concrete numbers, dates, artifacts, and sensory details"
 banned_phrases:
   - "in less than three seconds, the cascading pressure and thermal shift"
   - "the scientific physics behind this are far more devastating"
@@ -22,3 +22,5 @@ banned_phrases:
   - "in this modern world"
   - "mind-blowing journey"
   - "perfect solution"
+  - "step back in time"
+  - "lost to the sands of time"

@@ -65,89 +65,197 @@ def log_daemon(msg: str) -> None:
         pass
 
 CURATED_TOPIC_QUEUE = [
+    # --- PILLAR 2: Ancient Historical & Mythological Forensic Reconstruction (ancient_history_mythology) ---
+    {
+        "id": "hist_01_cleopatra_real_face",
+        "niche": "ancient_history_mythology",
+        "topic": "What Cleopatra VII REALLY Looked Like According To Her Own Ancient Coins & Roman Busts",
+    },
+    {
+        "id": "hist_02_tutankhamun_ct_scan",
+        "niche": "ancient_history_mythology",
+        "topic": "King Tutankhamun's Real Face: Golden Mask vs. 2005 CT-Scan Forensic Reconstruction",
+    },
+    {
+        "id": "hist_03_polychrome_greek_statues",
+        "niche": "ancient_history_mythology",
+        "topic": "Why Ancient Greek & Roman White Marble Statues Were Actually Painted In Vivid Colors (UV Polychromy)",
+    },
+    {
+        "id": "hist_04_greek_gods_anthropology",
+        "niche": "ancient_history_mythology",
+        "topic": "What Ancient Greek Gods Would REALLY Look Like Based On Bronze Age Mediterranean Anthropology",
+    },
+    {
+        "id": "hist_05_julius_caesar_tusculum",
+        "niche": "ancient_history_mythology",
+        "topic": "Julius Caesar's True Face: The Tusculum Marble Bust Sculpted While He Was Still Alive",
+    },
+    {
+        "id": "hist_06_ramesses_ii_forensic",
+        "niche": "ancient_history_mythology",
+        "topic": "Ramesses II At Age 90: Forensic Craniofacial Reconstruction Of Egypt's Greatest Pharaoh",
+    },
+    {
+        "id": "hist_07_nefertiti_berlin_bust",
+        "niche": "ancient_history_mythology",
+        "topic": "What Queen Nefertiti Actually Looked Like Behind The 3,300-Year-Old CT-Scanned Berlin Bust",
+    },
+    {
+        "id": "hist_08_alexander_the_great_real",
+        "niche": "ancient_history_mythology",
+        "topic": "Alexander The Great's Real Appearance: Heterochromia Eyes, Battle Scars & Hellenistic Bronzes",
+    },
+    {
+        "id": "hist_09_spartan_warriors_armor",
+        "niche": "ancient_history_mythology",
+        "topic": "What Spartan Warriors Actually Looked Like In Battle (Hollywood's 300 vs. Archaeological Bronze Armor)",
+    },
+    {
+        "id": "hist_10_roman_gladiator_bones",
+        "niche": "ancient_history_mythology",
+        "topic": "What A Real Roman Gladiator's Body Looked Like (Forensic Bone Analysis From The Ephesus Graveyard)",
+    },
+    {
+        "id": "hist_11_jericho_plastered_skulls",
+        "niche": "ancient_history_mythology",
+        "topic": "The 9,000-Year-Old Jericho Plastered Skulls: Forensic Reconstruction Of The Oldest Faces In History",
+    },
+    {
+        "id": "hist_12_hannibal_barca_coins",
+        "niche": "ancient_history_mythology",
+        "topic": "What Hannibal Barca Really Looked Like: Reconstructing Rome's Greatest Rival From Carthaginian Coins",
+    },
+    # --- PILLAR 1: Extreme Science & Cosmic What-If (extreme_science) ---
     {
         "id": "batch_05_black_hole_fall",
+        "niche": "extreme_science",
         "topic": "What Happens If You Fall Into a Black Hole? (Spaghettification & Time Freeze)",
     },
     {
         "id": "batch_06_absolute_zero",
+        "niche": "extreme_science",
         "topic": "What Happens When Matter Reaches Absolute Zero? (Superfluids & Quantum Freezing)",
     },
     {
         "id": "batch_07_neutron_star",
+        "niche": "extreme_science",
         "topic": "What If A Teaspoon of Neutron Star Landed On Earth? (Massive Gravitational Impact)",
     },
     {
         "id": "batch_08_rogue_planet",
+        "niche": "extreme_science",
         "topic": "What If A Rogue Planet Entered Our Solar System? (Gravitational Catastrophe)",
     },
     {
         "id": "batch_09_lightning_strike",
+        "niche": "extreme_science",
         "topic": "What Actually Happens When Lightning Strikes An Airplane? (Faraday Shielding)",
     },
     {
         "id": "batch_10_magnetar_burst",
+        "niche": "extreme_science",
         "topic": "The Deadliest Star In The Universe: What A Magnetar Would Do To Earth",
     },
     {
         "id": "batch_11_oxygen_vanish",
+        "niche": "extreme_science",
         "topic": "What If All Oxygen Disappeared For Just 5 Seconds? (Concrete Collapse & Dark Sky)",
     },
     {
         "id": "batch_12_earth_core_cools",
+        "niche": "extreme_science",
         "topic": "What If The Earth's Core Suddenly Froze Solid? (Loss of Magnetic Shield)",
     },
     {
         "id": "batch_13_speed_of_light_needle",
+        "niche": "extreme_science",
         "topic": "What If A Sewing Needle Hit Earth At 99% The Speed Of Light? (Relativistic Impact)",
     },
     {
         "id": "batch_14_jupiter_swallows_earth",
+        "niche": "extreme_science",
         "topic": "What Would You See If You Fell Inside Jupiter's Atmosphere? (Metallic Hydrogen Ocean)",
     },
     {
         "id": "batch_15_sun_becomes_black_hole",
+        "niche": "extreme_science",
         "topic": "What If The Sun Instantly Turned Into A Black Hole Of The Same Mass?",
     },
     {
         "id": "batch_16_ocean_drains_mariana",
+        "niche": "extreme_science",
         "topic": "What If A 10-Meter Drain Opened At The Bottom Of The Mariana Trench?",
     },
     {
         "id": "batch_17_gamma_ray_burst",
+        "niche": "extreme_science",
         "topic": "What If A Gamma-Ray Burst Hit Earth From 1,000 Light-Years Away?",
     },
     {
         "id": "batch_18_gravity_doubles",
+        "niche": "extreme_science",
         "topic": "What If Earth's Gravity Suddenly Doubled Right Now? (Structural & Human Collapse)",
     },
     {
         "id": "batch_19_venus_terraforming",
+        "niche": "extreme_science",
         "topic": "What Happens To A Human Body On Venus Without A Spacesuit? (Crushed & Melted In 1 Second)",
     },
     {
         "id": "batch_20_false_vacuum_decay",
+        "niche": "extreme_science",
         "topic": "The Scariest Theory In Physics: What Is False Vacuum Decay? (Deleting Reality At Light Speed)",
     },
     {
         "id": "batch_21_supervolcano_yellowstone",
+        "niche": "extreme_science",
         "topic": "What If Yellowstone Supervolcano Erupted At Full Category 8 Power Today?",
     },
     {
         "id": "batch_22_time_stops_1_minute",
+        "niche": "extreme_science",
         "topic": "What Would Actually Happen According To Physics If Time Stopped For Everyone Except You?",
     },
     {
         "id": "batch_23_earth_rings_saturn",
+        "niche": "extreme_science",
         "topic": "What If Earth Had Giant Ice Rings Like Saturn? (Sky View & Meteor Storms)",
     },
     {
         "id": "batch_24_antimatter_gram",
+        "niche": "extreme_science",
         "topic": "What If Just One Gram Of Antimatter Touched The Ground In Your City?",
     },
     {
         "id": "batch_25_titan_methane_rain",
+        "niche": "extreme_science",
         "topic": "What Is It Like To Stand In A Liquid Methane Rainstorm On Saturn's Moon Titan?",
+    },
+    {
+        "id": "sci_26_carrington_solar_superflare",
+        "niche": "extreme_science",
+        "topic": "What If A Carrington-Class Solar Superflare Hit Modern Earth's Power Grid Today?",
+    },
+    {
+        "id": "sci_27_mars_replaces_moon",
+        "niche": "extreme_science",
+        "topic": "What If Mars Replaced Our Moon At The Exact Same Orbital Distance?",
+    },
+    {
+        "id": "sci_28_pure_oxygen_atmosphere",
+        "niche": "extreme_science",
+        "topic": "What If Earth's Atmosphere Suddenly Turned Into 100% Pure Oxygen?",
+    },
+    {
+        "id": "sci_29_europa_subsurface_ocean",
+        "niche": "extreme_science",
+        "topic": "What Would You Encounter Diving 100 Kilometers Deep Into Europa's Hidden Ocean?",
+    },
+    {
+        "id": "sci_30_white_dwarf_surface",
+        "niche": "extreme_science",
+        "topic": "What Happens To Atomic Matter On The Crushing Surface Of A White Dwarf Star?",
     },
 ]
 
@@ -193,8 +301,39 @@ def has_valid_upload_receipt(job_dir: Path) -> bool:
         return False
 
 
-def discover_next_topic() -> tuple[str, str]:
-    """Find any unscheduled existing job first (zero orphan guarantee), then next curated or dynamic topic."""
+def _choose_next_pillar(preferred_niche: str = "auto") -> str:
+    """Alternate 50/50 between extreme_science and ancient_history_mythology when preferred_niche='auto'."""
+    if preferred_niche in ("extreme_science", "ancient_history_mythology"):
+        return preferred_niche
+
+    # Check the most recently created/uploaded job's niche to alternate cleanly 1:1
+    latest_time = -1.0
+    latest_niche = "extreme_science"
+    ancient_count = 0
+    science_count = 0
+    for job_path in JOBS_DIR.glob("*/job.json"):
+        try:
+            data = json.loads(job_path.read_text(encoding="utf-8"))
+            n = str(data.get("niche", "extreme_science")).lower()
+            is_anc = any(k in n for k in ("ancient", "history", "myth")) or job_path.parent.name.startswith("hist_")
+            if is_anc:
+                ancient_count += 1
+            else:
+                science_count += 1
+            mtime = job_path.stat().st_mtime
+            if mtime > latest_time:
+                latest_time = mtime
+                latest_niche = "ancient_history_mythology" if is_anc else "extreme_science"
+        except Exception:
+            continue
+
+    if ancient_count == 0:
+        return "ancient_history_mythology"
+    return "extreme_science" if latest_niche == "ancient_history_mythology" else "ancient_history_mythology"
+
+
+def discover_next_topic(preferred_niche: str = "auto") -> tuple[str, str, str]:
+    """Find any unscheduled existing job first (zero orphan guarantee), then next dual-pillar curated or dynamic topic."""
     # 1. Zero-orphan priority: check if any existing job folder lacks a valid upload_receipt.json
     for job_path in sorted(JOBS_DIR.glob("*/job.json")):
         job_dir = job_path.parent
@@ -202,19 +341,36 @@ def discover_next_topic() -> tuple[str, str]:
             try:
                 job_data = json.loads(job_path.read_text(encoding="utf-8"))
                 topic_title = str(job_data.get("title") or job_dir.name)
+                job_niche = str(job_data.get("niche") or "extreme_science")
             except Exception:
                 topic_title = job_dir.name
-            print(f"🔎 [Zero-Orphan Recovery] Found existing unscheduled job '{job_dir.name}'. Scheduling it first!")
-            return job_dir.name, topic_title
+                job_niche = "ancient_history_mythology" if job_dir.name.startswith("hist_") else "extreme_science"
+            print(f"🔎 [Zero-Orphan Recovery] Found existing unscheduled job '{job_dir.name}' ({job_niche}). Scheduling it first!")
+            return job_dir.name, topic_title, job_niche
 
+    target_niche = _choose_next_pillar(preferred_niche)
     uploaded_job_ids = {p.name for p in JOBS_DIR.iterdir() if p.is_dir() and has_valid_upload_receipt(p)}
 
+    # 2. First search curated queue matching target_niche, then any remaining curated item
     for item in CURATED_TOPIC_QUEUE:
-        if item["id"] not in uploaded_job_ids:
-            return item["id"], item["topic"]
+        if item["id"] not in uploaded_job_ids and item.get("niche", "extreme_science") == target_niche:
+            return item["id"], item["topic"], target_niche
 
-    # Fallback to dynamic Gemini generation if curated list is fully exhausted
-    print("[Producer] Curated topics exhausted. Generating fresh viral topic...")
+    if preferred_niche == "auto":
+        for item in CURATED_TOPIC_QUEUE:
+            if item["id"] not in uploaded_job_ids:
+                return item["id"], item["topic"], item.get("niche", "extreme_science")
+
+    # 3. Fallback to dynamic Gemini generation if curated list for target_niche is exhausted
+    print(f"[Producer] Curated topics for '{target_niche}' exhausted. Generating fresh viral topic...")
+    existing_titles: list[str] = []
+    for jp in sorted(JOBS_DIR.glob("*/job.json")):
+        try:
+            existing_titles.append(str(json.loads(jp.read_text(encoding="utf-8")).get("title", jp.parent.name)))
+        except Exception:
+            existing_titles.append(jp.parent.name)
+    avoid_block = "; ".join(existing_titles[-25:])
+
     topic_text = ""
     try:
         from google import genai
@@ -222,31 +378,47 @@ def discover_next_topic() -> tuple[str, str]:
         api_key = os.getenv("GEMINI_API_KEY") or os.getenv("GOOGLE_API_KEY")
         if api_key:
             client = genai.Client(api_key=api_key)
+            if target_niche == "ancient_history_mythology":
+                prompt_text = (
+                    "Suggest ONE viral YouTube Shorts topic about forensic/archaeological reconstruction of an ancient historical ruler, "
+                    "mythological deity, or ancient artifact ('What X REALLY Looked Like' based on CT scans, coins, or sculptures). "
+                    f"Must NOT overlap with existing topics: [{avoid_block}]. "
+                    "Output ONLY the topic title as a single plain text line."
+                )
+            else:
+                prompt_text = (
+                    "Suggest ONE mind-bending, viral scientific 'what-if' or extreme physics question for YouTube Shorts. "
+                    f"Must NOT overlap with existing topics: [{avoid_block}]. "
+                    "Output ONLY the question as a single plain text line."
+                )
             resp = client.interactions.create(
                 model="gemini-3.5-flash",
-                input=(
-                    "Suggest ONE mind-bending, viral scientific 'what-if' or extreme physics question for YouTube Shorts. "
-                    "Output ONLY the question as a single plain text line, e.g. 'What if Earth had rings like Saturn?'"
-                ),
+                input=prompt_text,
             )
             topic_text = resp.output_text.strip().strip('"').strip("'")
     except Exception as exc:
         print(f"[Warn] Dynamic topic generation fallback: {exc}")
 
     if not topic_text:
-        dynamic_pool = [
-            "What If Earth Had Rings Like Saturn?",
-            "What If You Traveled At 99% The Speed Of Light?",
-            "What If A Hypernova Exploded Near Earth?",
-            "What If The Mariana Trench Emptied Into The Earth's Mantle?",
-            "What If The Sun Suddenly Doubled In Size?",
-            "What If All Oceans Froze Solid Overnight?",
-            "What If Humans Had Biological Sonar Like Bats?",
-        ]
+        if target_niche == "ancient_history_mythology":
+            dynamic_pool = [
+                "What Emperor Augustus Really Looked Like Behind His Idealized Roman Marble Statues",
+                "Queen Zenobia Of Palmyra: Forensic Reconstruction Of The Empress Who Defied Rome",
+                "What Viking Berserkers Actually Looked Like According To Scandinavian Bog Burials",
+                "Cyrus The Great: Reconstructing The Founder Of Persia From Pasargadae Reliefs",
+            ]
+        else:
+            dynamic_pool = [
+                "What If A Carrington-Class Solar Superflare Hit Modern Earth Today?",
+                "What If Mars Replaced Our Moon At The Same Orbital Distance?",
+                "What If You Opened A Window On The International Space Station?",
+                "What Happens To Matter On The Surface Of A White Dwarf Star?",
+            ]
         topic_text = dynamic_pool[len(uploaded_job_ids) % len(dynamic_pool)]
 
-    job_id = f"batch_{len(uploaded_job_ids) + 1:02d}_{slugify(topic_text)[:28]}"
-    return job_id, topic_text
+    prefix = "hist" if target_niche == "ancient_history_mythology" else "batch"
+    job_id = f"{prefix}_{len(uploaded_job_ids) + 1:02d}_{slugify(topic_text)[:28]}"
+    return job_id, topic_text, target_niche
 
 
 def cleanup_job_intermediates(job_dir: Path) -> None:
@@ -262,6 +434,7 @@ def cleanup_job_intermediates(job_dir: Path) -> None:
 def produce_and_schedule_single_job(
     job_id: str,
     topic: str,
+    niche: str = "extreme_science",
     dry_run: bool = False,
     bgm_path: Path | None = None,
 ) -> str | None:
@@ -270,14 +443,14 @@ def produce_and_schedule_single_job(
     job_path = job_dir / "job.json"
 
     print(f"\n=======================================================")
-    print(f"🎬 [PRODUCER] Starting Job: {job_id}")
+    print(f"🎬 [PRODUCER] Starting Job: {job_id} | Niche: {niche}")
     print(f"📖 Topic: {topic}")
     print(f"=======================================================")
 
     # 1. Generate or Load Job Spec
     if not job_path.exists():
-        print("[Step 1/5] Generating job spec with Gemini Free Tier...")
-        generate_short_job(topic=topic, job_id=job_id, language="en", niche="extreme_science")
+        print(f"[Step 1/5] Generating job spec with Gemini Free Tier (niche={niche})...")
+        generate_short_job(topic=topic, job_id=job_id, language="en", niche=niche)
     else:
         print("[Step 1/5] Existing job spec found.")
 
@@ -359,6 +532,8 @@ def run_producer_cycle(
     batch_limit: int = 3,
     dry_run: bool = False,
     bgm_path: Path | None = None,
+    preferred_niche: str = "auto",
+    force_produce: int = 0,
 ) -> int:
     """Sweep any unscheduled outputs first, then produce & immediately schedule new Shorts until buffer is full."""
     policy = load_policy()
@@ -380,7 +555,7 @@ def run_producer_cycle(
         f"({slots_per_day} slots/day: {', '.join(sorted(daily_slots))} | Latest: {latest_dt.isoformat() if latest_dt else 'None'})."
     )
 
-    deficit = target_slots - booked_count
+    deficit = max(target_slots - booked_count, force_produce)
     if deficit <= 0:
         log_daemon(f"✨ Buffer is fully stocked ({booked_count} >= {target_slots} slots / {target_buffer_days} days). Syncing ledger...")
         sync_production_ledger()
@@ -392,12 +567,15 @@ def run_producer_cycle(
         sync_production_ledger()
         return swept
 
-    log_daemon(f"🚀 Buffer deficit: {deficit} slot(s). Producing & immediately scheduling {to_produce} new Short(s) in this cycle...")
+    log_daemon(
+        f"🚀 Producing & immediately scheduling {to_produce} new Short(s) in this cycle "
+        f"(niche_mode={preferred_niche}, deficit={deficit})..."
+    )
 
     produced = swept
     errors = 0
     for idx in range(to_produce):
-        job_id, topic = discover_next_topic()
+        job_id, topic, niche = discover_next_topic(preferred_niche=preferred_niche)
         if not acquire_job_lease(job_id, stage="produce", owner=worker_id, ttl_seconds=1800):
             log_daemon(f"🔒 [Lease Busy] Skipping {job_id}: active lease held by another worker.")
             continue
@@ -405,12 +583,13 @@ def run_producer_cycle(
             vid = produce_and_schedule_single_job(
                 job_id=job_id,
                 topic=topic,
+                niche=niche,
                 dry_run=dry_run,
                 bgm_path=bgm_path,
             )
             if vid:
                 produced += 1
-                log_daemon(f"✅ Scheduled {job_id} -> Video ID: {vid}")
+                log_daemon(f"✅ Scheduled {job_id} ({niche}) -> Video ID: {vid}")
                 release_job_lease(job_id, stage="produce", owner=worker_id)
                 if idx + 1 < to_produce and not dry_run:
                     log_daemon(f"⏳ Cooling down for {min_delay}s per YouTube API rate limit...")
@@ -434,14 +613,24 @@ def main() -> None:
     parser = argparse.ArgumentParser(description="Continuous YouTube Shorts automated production loop.")
     parser.add_argument("--target-buffer-days", type=int, default=7, help="Minimum days of scheduled buffer")
     parser.add_argument("--batch-limit", type=int, default=3, help="Max videos to produce per cycle")
+    parser.add_argument(
+        "--niche",
+        choices=["auto", "extreme_science", "ancient_history_mythology"],
+        default="auto",
+        help="Content pillar selection ('auto' alternates 50/50 between extreme_science and ancient_history_mythology)",
+    )
+    parser.add_argument("--force-produce", type=int, default=0, help="Force produce N new Shorts even if buffer is full")
     parser.add_argument("--loop", action="store_true", help="Run indefinitely in a continuous loop")
     parser.add_argument("--interval", type=int, default=3600, help="Seconds between loop checks (default: 3600s)")
     parser.add_argument("--dry-run", action="store_true", help="Dry run without uploading")
     parser.add_argument("--bgm", type=Path, default=None, help="Optional background music file")
     args = parser.parse_args()
 
-    print("🤖 YouTube Shorts Continuous Production Daemon Started.")
-    print(f"🎯 Target Buffer: {args.target_buffer_days} days | Mode: {'Infinite Loop' if args.loop else 'Single Pass'}\n")
+    print("🤖 YouTube Shorts Continuous Production Daemon Started (Dual-Pillar Engine).")
+    print(
+        f"🎯 Target Buffer: {args.target_buffer_days} days | Niche Mode: {args.niche} | "
+        f"Mode: {'Infinite Loop' if args.loop else 'Single Pass'}\n"
+    )
 
     while True:
         try:
@@ -450,6 +639,8 @@ def main() -> None:
                 batch_limit=args.batch_limit,
                 dry_run=args.dry_run,
                 bgm_path=args.bgm.resolve() if args.bgm else None,
+                preferred_niche=args.niche,
+                force_produce=args.force_produce,
             )
         except Exception as err:
             print(f"⚠️ Unexpected error in producer cycle: {err}")

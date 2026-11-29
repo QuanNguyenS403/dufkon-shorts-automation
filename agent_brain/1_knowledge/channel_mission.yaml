@@ -1,12 +1,24 @@
-mission_version: "2026-11-26.v1"
+mission_version: "2026-11-29.v2"
 channel_handle: "@dufkon"
 expected_channel_id: "UCVEH1Fr34ceSw4FY27i656A"
 expected_email: "dufkonltd@gmail.com"
-mission: "Explain a scientific hypothesis or extreme physics scenario using verified evidence and Dufkon-edited visuals."
-audience: "General science-curious viewers, English narration"
+mission: "Dual-Pillar YouTube Shorts Engine: (1) Extreme Science & Cosmic 'What If' Physics, and (2) Forensic & Archaeological Reconstruction of Ancient History & Mythology ('What They REALLY Looked Like' / Ancient Mysteries)."
+content_pillars:
+  pillar_1_extreme_science:
+    slug: "extreme_science"
+    share_target: 0.50
+    slot_preference: "02:00"
+    focus: "Extreme physics, astrophysics, human body limits, and time-boxed scientific counterfactuals."
+  pillar_2_ancient_reconstruction:
+    slug: "ancient_history_mythology"
+    share_target: 0.50
+    slot_preference: "19:00"
+    focus: "Forensic facial/anthropological reconstruction of ancient rulers, mythological deities, lost monuments, and archaeological cold cases backed by museum sculptures, craniometry, pigment analysis, and historical texts."
+audience: "Global curiosity-driven viewers (Science, History, Archaeology, Mythology), English narration"
 formats:
   - "host_guest_illustrated"
   - "self_drawn_diagram_explainer"
+  - "forensic_artifact_to_life_reconstruction"
 pilot_duration_seconds: [25, 45]
 max_publications_per_day: 2
 daily_slots_local: ["02:00", "19:00"]

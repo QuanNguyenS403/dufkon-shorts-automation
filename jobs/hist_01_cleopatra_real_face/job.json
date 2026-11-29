@@ -1,0 +1,86 @@
+{
+  "id": "hist_01_cleopatra_real_face",
+  "niche": "ancient_history_mythology",
+  "language": "en",
+  "category_id": "27",
+  "contains_synthetic_media": true,
+  "voice": "en-US-AndrewMultilingualNeural",
+  "voices": {
+    "host": "en-US-AndrewMultilingualNeural",
+    "guest": "en-US-AvaMultilingualNeural"
+  },
+  "voice_rate": "+6%",
+  "character_setting_bible": "Cinematic historical documentary style, rich warm museum lighting, dramatic chiaroscuro shadows, hyper-realistic archaeological textures, gold leaf and stone patina, 8k resolution, no text, no watermark",
+  "title": "What Cleopatra REALLY Looked Like: Coin Proof",
+  "description": "Hollywood lied to you about Cleopatra VII's actual appearance for a century. Based on contemporary silver tetradrachms and Roman sculptural evidence, here is her true forensic portrait. (AI-assisted historical & archaeological inquiry) What historical figure do you want us to reconstruct next? #Shorts #History #Cleopatra #Archaeology #AncientEgypt",
+  "tags": [
+    "Cleopatra",
+    "Ancient Egypt",
+    "History",
+    "Forensic Reconstruction",
+    "Archaeology",
+    "Roman Busts",
+    "Ancient Coins",
+    "Myth vs Reality",
+    "Shorts"
+  ],
+  "scenes": [
+    {
+      "index": 1,
+      "speaker": "host",
+      "clip_file": "clips/scene_01.mp4",
+      "narration": "Forget Elizabeth Taylor. Hollywood got Cleopatra's face completely wrong.",
+      "flow_prompt": "Cinematic dramatic closeup of a classic Hollywood movie poster dissolving into dust, warm rim lighting, hyper-realistic archaeological textures, no text, no watermark",
+      "stock_query": "Hollywood movie poster",
+      "source_citation": "Cinematic portrayal analysis vs archaeological record",
+      "transition": "auto",
+      "show_presenter": false
+    },
+    {
+      "index": 2,
+      "speaker": "guest",
+      "clip_file": "clips/scene_02.mp4",
+      "narration": "The Greek historian Plutarch wrote she wasn't conventionally beautiful, but her presence was irresistible.",
+      "flow_prompt": "An ancient Greek papyrus scroll unrolling with faded Greek lettering under a warm museum spotlight, cinematic focus, no text, no watermark",
+      "stock_query": "ancient Greek papyrus",
+      "source_citation": "Plutarch's Life of Antony, chapter 27",
+      "transition": "smoothleft",
+      "show_presenter": false
+    },
+    {
+      "index": 3,
+      "speaker": "host",
+      "clip_file": "clips/scene_03.mp4",
+      "narration": "So if Hollywood lied, what does physical archaeological evidence actually show?",
+      "flow_prompt": "A pristine ancient silver coin resting on black velvet in a glass museum case, dramatic side lighting highlighting the metallic relief, no text, no watermark",
+      "stock_query": "Cleopatra ancient coin",
+      "source_citation": "Numismatic evidence from mints in Alexandria",
+      "transition": "zoomin",
+      "show_presenter": false
+    },
+    {
+      "index": 4,
+      "speaker": "guest",
+      "clip_file": "clips/scene_04.mp4",
+      "narration": "Her own minted coins feature a prominent hooked nose, sharp chin, and strong brow ridge.",
+      "flow_prompt": "Extreme macro photography of a silver tetradrachm showing Cleopatra's profile with a prominent nose and diadem, sharp focus, museum lighting, no text, no watermark",
+      "stock_query": "Roman marble bust",
+      "source_citation": "British Museum silver tetradrachm collection",
+      "transition": "dissolve",
+      "show_presenter": false
+    },
+    {
+      "index": 5,
+      "speaker": "host",
+      "clip_file": "clips/scene_05.mp4",
+      "narration": "She was a brilliant Macedonian Greek ruler, not a modern glamour icon. Drop your thoughts in the comments.",
+      "flow_prompt": "A majestic Ptolemaic temple stone wall carved with hieroglyphs under golden hour sunlight, hyper-detailed ancient masonry, no text, no watermark",
+      "stock_query": "ancient Egypt temple",
+      "source_citation": "Ptolemaic Dynasty architectural and political history",
+      "transition": "wipeup",
+      "show_presenter": false
+    }
+  ],
+  "resolved_presenter_layout": "fullscreen",
+  "presenter_pair": "natural_studio"
+}

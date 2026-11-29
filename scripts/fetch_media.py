@@ -257,11 +257,17 @@ def fetch_missing_media(
         used_source = ""
         matched_query = query
 
-        order = (
-            [source]
-            if source != "auto"
-            else ["pexels", "pixabay", "nasa", "wikimedia"]
-        )
+        job_niche = str(job.get("niche", "")).lower()
+        is_ancient = any(k in job_niche for k in ("ancient", "history", "myth"))
+
+        if source != "auto":
+            order = [source]
+        elif is_ancient:
+            # For Ancient History & Mythology, prioritize Wikimedia Commons (museum busts, coins, artifacts)
+            # and portrait historical stock from Pexels/Pixabay; never query NASA space archives.
+            order = ["wikimedia", "pexels", "pixabay"]
+        else:
+            order = ["pexels", "pixabay", "nasa", "wikimedia"]
 
         # Domain-aware query relaxation (never fall back to deep space for non-space topics)
         query_candidates = [query]
@@ -270,12 +276,16 @@ def fetch_missing_media(
             query_candidates.append(" ".join(words[:2]))
         job_topic = str(job.get("title", "")).lower()
         if job_topic:
-            topic_words = [w for w in job_topic.split() if len(w) > 3 and w not in ("what", "happens", "when", "your", "does", "with")][:3]
+            stop_words = ("what", "happens", "when", "your", "does", "with", "really", "looked", "like", "actually")
+            topic_words = [w.strip(".,?!:;()\"'") for w in job_topic.split() if len(w) > 3 and w not in stop_words][:3]
             if topic_words:
                 query_candidates.append(" ".join(topic_words))
-        space_keywords = ("black hole", "star", "planet", "sun", "moon", "galaxy", "magnetar", "gamma", "cosmos", "space")
-        if any(k in job_topic or k in query.lower() for k in space_keywords):
-            query_candidates.extend(["deep space nebula", "astronomy cosmos"])
+        if is_ancient:
+            query_candidates.extend(["ancient marble statue", "ancient temple ruins", "archaeology museum artifact"])
+        else:
+            space_keywords = ("black hole", "star", "planet", "sun", "moon", "galaxy", "magnetar", "gamma", "cosmos", "space")
+            if any(k in job_topic or k in query.lower() for k in space_keywords):
+                query_candidates.extend(["deep space nebula", "astronomy cosmos"])
 
         for candidate_q in query_candidates:
             for src in order:

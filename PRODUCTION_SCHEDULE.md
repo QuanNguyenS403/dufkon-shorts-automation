@@ -1,26 +1,26 @@
 # BẢNG ĐỐI CHIẾU SẢN XUẤT & LỊCH ĐĂNG YOUTUBE SHORTS (Dufkon)
 
-- **Cập nhật lần cuối:** `2026-11-29T15:37:00.555331+07:00`
+- **Cập nhật lần cuối:** `2026-11-29T23:22:54.142332+07:00`
 - **Kênh YouTube:** `Dufkon` (`UCVEH1Fr34ceSw4FY27i656A`)
 - **Khung giờ đăng cố định:** `02:00, 19:00` hàng ngày (`2 video/ngày`, Múi giờ `+07:00`)
 - **Tổng số Job đã tạo:** `40` | **Đã Render MP4:** `40` | **Đã Upload & Lên lịch:** `40`
-- **Số video đã Công khai (Public):** `11` | **Quỹ dự trữ đã hẹn giờ:** `29 video (14.5 ngày)`
+- **Số video đã Công khai (Public):** `12` | **Quỹ dự trữ đã hẹn giờ:** `28 video (14.0 ngày)`
 - **Số video bỏ sót chưa lên lịch (Orphans):** `0` (Không có - 0% bỏ sót)
 
 | STT | Mã Job (`job_id`) | Video ID | Trạng thái YouTube | Lịch phát sóng (`+07:00`) | Thời lượng / Size | Views / Likes | Tiêu đề |
 | :-: | :--- | :--- | :--- | :--- | :---: | :---: | :--- |
-| 1 | `moon_disappears` | [`iBe7_YBvpOM`](https://www.youtube.com/shorts/iBe7_YBvpOM) | **PUBLIC_LIVE** | `2026-11-24T00:20:37 (Đăng ngay)` | 35.17s / 28.78 MB | 26 views / 1 likes | What If the Moon Vanished Right Now? |
+| 1 | `moon_disappears` | [`iBe7_YBvpOM`](https://www.youtube.com/shorts/iBe7_YBvpOM) | **PUBLIC_LIVE** | `2026-11-24T00:20:37 (Đăng ngay)` | 35.17s / 28.78 MB | 27 views / 1 likes | What If the Moon Vanished Right Now? |
 | 2 | `pilot_01_zero_gravity` | [`-HDcafQhDxY`](https://www.youtube.com/shorts/-HDcafQhDxY) | **PUBLIC_LIVE** | `2026-11-24T00:22:59 (Đăng ngay)` | 32.4s / 40.09 MB | 23 views / 1 likes | What Happens to Your Brain in 60 Seconds of Zero Gravity? 🧠 |
-| 3 | `batch_01_deepest_ocean` | [`1T7rliOWtgA`](https://www.youtube.com/shorts/1T7rliOWtgA) | **PUBLIC_LIVE** | `2026-11-24T19:00:00+07:00` | 31.83s / 94.44 MB | 38 views / 1 likes | What Happens to Your Body in the Mariana Trench? |
-| 4 | `batch_02_stop_sleeping` | [`jVqiVT4H49k`](https://www.youtube.com/shorts/jVqiVT4H49k) | **PUBLIC_LIVE** | `2026-11-25T19:00:00+07:00` | 34.26s / 75.01 MB | 0 views / 0 likes | What Happens If You Don't Sleep for 11 Days? |
-| 5 | `batch_09_lightning_strike` | [`ViiwCQhNU4I`](https://www.youtube.com/shorts/ViiwCQhNU4I) | **PUBLIC_LIVE** | `2026-11-26T02:00:00+07:00` | 29.22s / 23.53 MB | 17 views / 0 likes | What Actually Happens When Lightning Strikes An Airplane? (Faraday Shi |
-| 6 | `batch_03_earth_stops_spinning` | [`tkOHse5M3xM`](https://www.youtube.com/shorts/tkOHse5M3xM) | **PUBLIC_LIVE** | `2026-11-26T19:00:00+07:00` | 31.94s / 73.36 MB | 178 views / 0 likes | What If Earth Stopped Spinning for 1 Second? |
-| 7 | `batch_10_magnetar_burst` | [`SJDGoICO76o`](https://www.youtube.com/shorts/SJDGoICO76o) | **PUBLIC_LIVE** | `2026-11-27T02:00:00+07:00` | 29.17s / 53.85 MB | 56 views / 0 likes | The Deadliest Star In The Universe: What A Magnetar Would Do To Earth? |
+| 3 | `batch_01_deepest_ocean` | [`1T7rliOWtgA`](https://www.youtube.com/shorts/1T7rliOWtgA) | **PUBLIC_LIVE** | `2026-11-24T19:00:00+07:00` | 31.83s / 94.44 MB | 40 views / 1 likes | What Happens to Your Body in the Mariana Trench? |
+| 4 | `batch_02_stop_sleeping` | [`jVqiVT4H49k`](https://www.youtube.com/shorts/jVqiVT4H49k) | **PUBLIC_LIVE** | `2026-11-25T19:00:00+07:00` | 34.26s / 75.01 MB | 2 views / 0 likes | What Happens If You Don't Sleep for 11 Days? |
+| 5 | `batch_09_lightning_strike` | [`ViiwCQhNU4I`](https://www.youtube.com/shorts/ViiwCQhNU4I) | **PUBLIC_LIVE** | `2026-11-26T02:00:00+07:00` | 29.22s / 23.53 MB | 18 views / 0 likes | What Actually Happens When Lightning Strikes An Airplane? (Faraday Shi |
+| 6 | `batch_03_earth_stops_spinning` | [`tkOHse5M3xM`](https://www.youtube.com/shorts/tkOHse5M3xM) | **PUBLIC_LIVE** | `2026-11-26T19:00:00+07:00` | 31.94s / 73.36 MB | 181 views / 0 likes | What If Earth Stopped Spinning for 1 Second? |
+| 7 | `batch_10_magnetar_burst` | [`SJDGoICO76o`](https://www.youtube.com/shorts/SJDGoICO76o) | **PUBLIC_LIVE** | `2026-11-27T02:00:00+07:00` | 29.17s / 53.85 MB | 57 views / 0 likes | The Deadliest Star In The Universe: What A Magnetar Would Do To Earth? |
 | 8 | `batch_04_sun_goes_dark` | [`8aaZnVgNDE8`](https://www.youtube.com/shorts/8aaZnVgNDE8) | **PUBLIC_LIVE** | `2026-11-27T19:00:00+07:00` | 29.35s / 61.49 MB | 82 views / 0 likes | What If The Sun Just Turned Off For 24 Hours? |
-| 9 | `batch_11_oxygen_vanish` | [`84La9xrDpdY`](https://www.youtube.com/shorts/84La9xrDpdY) | **PUBLIC_LIVE** | `2026-11-28T02:00:00+07:00` | 30.97s / 28.4 MB | 44 views / 0 likes | What If All Oxygen Disappeared For Just 5 Seconds? (Concrete Collapse  |
-| 10 | `batch_05_black_hole_fall` | [`oQ3hyk5x4wU`](https://www.youtube.com/shorts/oQ3hyk5x4wU) | **PUBLIC_LIVE** | `2026-11-28T19:00:00+07:00` | 31.47s / 45.02 MB | 823 views / 6 likes | What Happens If You Fall Into a Black Hole? #Shorts |
-| 11 | `batch_12_earth_core_cools` | [`rythM03i7ns`](https://www.youtube.com/shorts/rythM03i7ns) | **PUBLIC_LIVE** | `2026-11-29T02:00:00+07:00` | 30.1s / 24.5 MB | 336 views / 2 likes | What If The Earth's Core Suddenly Froze Solid? (Loss of Magnetic Shiel |
-| 12 | `batch_06_absolute_zero` | [`M9lyuv1pEN8`](https://www.youtube.com/shorts/M9lyuv1pEN8) | **SCHEDULED_ON_YOUTUBE** | `2026-11-29T19:00:00+07:00` | 30.67s / 50.2 MB | 0 views / 0 likes | What Happens When Matter Reaches Absolute Zero? (Superfluids & Quantum |
+| 9 | `batch_11_oxygen_vanish` | [`84La9xrDpdY`](https://www.youtube.com/shorts/84La9xrDpdY) | **PUBLIC_LIVE** | `2026-11-28T02:00:00+07:00` | 30.97s / 28.4 MB | 45 views / 0 likes | What If All Oxygen Disappeared For Just 5 Seconds? (Concrete Collapse  |
+| 10 | `batch_05_black_hole_fall` | [`oQ3hyk5x4wU`](https://www.youtube.com/shorts/oQ3hyk5x4wU) | **PUBLIC_LIVE** | `2026-11-28T19:00:00+07:00` | 31.47s / 45.02 MB | 821 views / 6 likes | What Happens If You Fall Into a Black Hole? #Shorts |
+| 11 | `batch_12_earth_core_cools` | [`rythM03i7ns`](https://www.youtube.com/shorts/rythM03i7ns) | **PUBLIC_LIVE** | `2026-11-29T02:00:00+07:00` | 30.1s / 24.5 MB | 393 views / 2 likes | What If The Earth's Core Suddenly Froze Solid? (Loss of Magnetic Shiel |
+| 12 | `batch_06_absolute_zero` | [`M9lyuv1pEN8`](https://www.youtube.com/shorts/M9lyuv1pEN8) | **PUBLIC_LIVE** | `2026-11-29T19:00:00+07:00` | 30.67s / 50.2 MB | 516 views / 1 likes | What Happens When Matter Reaches Absolute Zero? (Superfluids & Quantum |
 | 13 | `batch_13_speed_of_light_needle` | [`Bv87HOx6xcc`](https://www.youtube.com/shorts/Bv87HOx6xcc) | **SCHEDULED_ON_YOUTUBE** | `2026-11-30T02:00:00+07:00` | 31.63s / 35.08 MB | 0 views / 0 likes | What If A Sewing Needle Hit Earth At 99% The Speed Of Light? (Relativi |
 | 14 | `batch_07_neutron_star` | [`MQfUBewDgyY`](https://www.youtube.com/shorts/MQfUBewDgyY) | **SCHEDULED_ON_YOUTUBE** | `2026-11-30T19:00:00+07:00` | 30.49s / 74.31 MB | 0 views / 0 likes | What If A Teaspoon of Neutron Star Landed On Earth? (Massive Gravitati |
 | 15 | `batch_14_jupiter_swallows_earth` | [`pssnsDhAaI0`](https://www.youtube.com/shorts/pssnsDhAaI0) | **SCHEDULED_ON_YOUTUBE** | `2026-12-01T02:00:00+07:00` | 31.1s / 28.29 MB | 0 views / 0 likes | What Would You See If You Fell Inside Jupiter's Atmosphere? (Metallic  |

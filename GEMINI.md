@@ -4,6 +4,12 @@
 - Dự án này chỉ phục vụ kênh **Dufkon** (`UCVEH1Fr34ceSw4FY27i656A` / `dufkonltd@gmail.com`) theo [channel_policy.json](file:///d:/Youtube/config/channel_policy.json).
 - Không dùng ComfyUI (đã loại bỏ hoàn toàn); pipeline sử dụng **Gemini API + NASA/Wikimedia/Stock + Edge-TTS + FFmpeg**.
 
+## 1.1. Duy Trì Trạng Thái Đăng Nhập Tài Khoản (YouTube, Google Flow, Gemini)
+- Các tài khoản phục vụ dự án (**YouTube / YouTube Studio, Google Flow, Gemini / Google AI Studio**, v.v. của kênh `dufkonltd@gmail.com`) **phải luôn ở trạng thái đăng nhập thành công** (cả OAuth token `secrets/token.json`, API key `.env`, và phiên trình duyệt khi cần thao tác web) để đội ngũ AI agent toàn quyền truy cập và vận hành ổn định.
+- Khi phát hiện hết hạn phiên hoặc yêu cầu đăng nhập/xác minh lại:
+  - Nếu là bước xác minh thông thường/làm mới OAuth token có thể tự xử lý theo luồng hợp lệ, hãy tự thực hiện và tiếp tục đến khi đăng nhập thành công.
+  - Nếu hệ thống yêu cầu **xác minh thông báo về Gmail / thiết bị của người dùng** (2FA / Google Prompt), hãy báo ngay cho người dùng để xác nhận trên máy, sau đó tiếp tục hoàn tất đăng nhập và công việc.
+
 ## 2. Lệnh Kích Hoạt Khi Người Dùng Online: `"bắt đầu triển khai"`
 Mỗi khi người dùng mở máy tính và nhắn **`"bắt đầu triển khai"`** (hoặc biến thể tương đương trong workspace `d:\Youtube`), agent **PHẢI** tự động thực hiện ngay chuỗi tác vụ sau mà không hỏi xác nhận rườm rà:
 

@@ -4,13 +4,15 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 import re
 import subprocess
 if hasattr(subprocess, "CREATE_NO_WINDOW") and not getattr(subprocess.run, "_no_window", False):
     _orig_subprocess_run = subprocess.run
+    _BELOW_NORMAL = getattr(subprocess, "BELOW_NORMAL_PRIORITY_CLASS", 0x00004000)
 
     def _run_no_window(*args, **kwargs):
-        kwargs.setdefault("creationflags", subprocess.CREATE_NO_WINDOW)
+        kwargs.setdefault("creationflags", subprocess.CREATE_NO_WINDOW | _BELOW_NORMAL)
         return _orig_subprocess_run(*args, **kwargs)
 
     _run_no_window._no_window = True
@@ -590,8 +592,13 @@ def assemble_short(
             "1:a:0",
         ]
 
+    render_threads = str(min(4, max(2, (os.cpu_count() or 4) // 2)))
+    tmp_final_mp4 = final_mp4.with_suffix(".part.mp4")
+    tmp_final_mp4.unlink(missing_ok=True)
     cmd.extend(
         [
+            "-threads",
+            render_threads,
             "-c:v",
             "libx264",
             "-preset",
@@ -613,10 +620,16 @@ def assemble_short(
             "-shortest",
             "-movflags",
             "+faststart",
-            str(final_mp4),
+            str(tmp_final_mp4),
         ]
     )
-    subprocess.run(cmd, cwd=str(job_dir), capture_output=True, check=True)
+    try:
+        subprocess.run(cmd, cwd=str(job_dir), capture_output=True, text=True, check=True)
+        tmp_final_mp4.replace(final_mp4)
+    except subprocess.CalledProcessError as exc:
+        tmp_final_mp4.unlink(missing_ok=True)
+        err_tail = (exc.stderr or "")[-600:]
+        raise RuntimeError(f"FFmpeg assembly failed (exit {exc.returncode}): {err_tail}") from exc
 
     out_info = probe_video(final_mp4)
     print(

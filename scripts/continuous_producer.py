@@ -44,12 +44,14 @@ from schedule_batch import (  # noqa: E402
     schedule_and_upload_immediately,
     sync_production_ledger,
 )
+from upload_video import YouTubeUploadLimitError  # noqa: E402
 from youtube_auth import load_policy  # noqa: E402
 
 REPO_ROOT = SCRIPTS_DIR.parent
 JOBS_DIR = REPO_ROOT / "jobs"
 OUTPUT_DIR = REPO_ROOT / "output"
 DAEMON_LOG_PATH = REPO_ROOT / "producer_daemon.log"
+UPLOAD_COOLDOWN_PATH = JOBS_DIR / ".upload_limit_cooldown.json"
 
 load_dotenv(REPO_ROOT / ".env")
 
@@ -499,12 +501,42 @@ def produce_and_schedule_single_job(
     return None
 
 
+def _get_upload_cooldown_until() -> datetime | None:
+    if not UPLOAD_COOLDOWN_PATH.exists():
+        return None
+    try:
+        data = json.loads(UPLOAD_COOLDOWN_PATH.read_text(encoding="utf-8"))
+        until = datetime.fromisoformat(str(data["retry_after"]))
+        if until > datetime.now(timezone.utc):
+            return until
+        UPLOAD_COOLDOWN_PATH.unlink(missing_ok=True)
+    except Exception:
+        pass
+    return None
+
+
+def _set_upload_cooldown(hours: int = 12) -> None:
+    """Defer YouTube uploads until the next UTC/local window when daily upload limit is hit."""
+    retry_after = datetime.now(timezone.utc) + timedelta(hours=hours)
+    try:
+        UPLOAD_COOLDOWN_PATH.parent.mkdir(parents=True, exist_ok=True)
+        UPLOAD_COOLDOWN_PATH.write_text(
+            json.dumps({"retry_after": retry_after.isoformat(), "reason": "uploadLimitExceeded"}, indent=2),
+            encoding="utf-8",
+        )
+    except Exception:
+        pass
+
+
 def sweep_unscheduled_ready_outputs(
     dry_run: bool = False,
     min_delay: int = 120,
     limit: int = 3,
-) -> int:
-    """Immediately upload & schedule any already-rendered Short MP4 that passes QC and lacks a receipt."""
+) -> tuple[int, bool]:
+    """Immediately upload & schedule any already-rendered Short MP4 that passes QC and lacks a receipt.
+
+    Returns (scheduled_count, hit_daily_limit).
+    """
     scheduled = 0
     for job_path in sorted(JOBS_DIR.glob("*/job.json")):
         if scheduled >= limit:
@@ -519,12 +551,17 @@ def sweep_unscheduled_ready_outputs(
                 print(f"⛔ [QC Sweep Skip] {job_dir.name}: {qc_res['decision']} ({qc_res['score']}/100) - {qc_res['reasons']}")
                 continue
             print(f"⚡ [Zero-Orphan Sweep] Found rendered MP4 without YouTube schedule: {final_mp4.name}")
-            receipt = schedule_and_upload_immediately(job_path=job_path, final_mp4=final_mp4, dry_run=dry_run)
+            try:
+                receipt = schedule_and_upload_immediately(job_path=job_path, final_mp4=final_mp4, dry_run=dry_run)
+            except YouTubeUploadLimitError as exc:
+                log_daemon(f"⏸️ [YouTube Daily Limit] Sweep paused until next day: {exc}")
+                _set_upload_cooldown(hours=12)
+                return scheduled, True
             if receipt and receipt.get("video_id"):
                 scheduled += 1
                 if not dry_run and scheduled < limit:
                     time.sleep(min_delay)
-    return scheduled
+    return scheduled, False
 
 
 def run_producer_cycle(
@@ -546,8 +583,20 @@ def run_producer_cycle(
     min_delay = int(limits.get("min_delay_seconds_between_uploads", 120))
     worker_id = f"producer_{os.getpid()}"
 
+    if not dry_run:
+        cooldown_until = _get_upload_cooldown_until()
+        if cooldown_until is not None:
+            log_daemon(
+                f"⏸️ [YouTube Daily Limit Cooldown] Skipping uploads until {cooldown_until.astimezone(parse_tz_offset(tz_offset)).isoformat()}."
+            )
+            sync_production_ledger()
+            return 0
+
     # Always sweep any rendered-but-unscheduled MP4 first (capped by batch_limit)
-    swept = sweep_unscheduled_ready_outputs(dry_run=dry_run, min_delay=min_delay, limit=batch_limit)
+    swept, hit_limit = sweep_unscheduled_ready_outputs(dry_run=dry_run, min_delay=min_delay, limit=batch_limit)
+    if hit_limit:
+        sync_production_ledger()
+        return swept
 
     booked_count, latest_dt = count_booked_future_days(tz_offset)
     log_daemon(
@@ -594,6 +643,11 @@ def run_producer_cycle(
                 if idx + 1 < to_produce and not dry_run:
                     log_daemon(f"⏳ Cooling down for {min_delay}s per YouTube API rate limit...")
                     time.sleep(min_delay)
+        except YouTubeUploadLimitError as exc:
+            release_job_lease(job_id, stage="produce", owner=worker_id, last_error="YouTube daily upload limit reached")
+            log_daemon(f"⏸️ [YouTube Daily Limit] Deferring {job_id} and remaining uploads to next day: {exc}")
+            _set_upload_cooldown(hours=12)
+            break
         except Exception as exc:
             errors += 1
             release_job_lease(job_id, stage="produce", owner=worker_id, last_error=str(exc))

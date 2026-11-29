@@ -6,12 +6,16 @@ import argparse
 import hashlib
 import json
 import os
+import time
+import urllib.parse
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 
 import requests
 from dotenv import load_dotenv
+from requests.adapters import HTTPAdapter
+from urllib3.util.retry import Retry
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 import subprocess
@@ -28,6 +32,57 @@ if hasattr(subprocess, "CREATE_NO_WINDOW") and not getattr(subprocess.run, "_no_
 HTTP_HEADERS = {"User-Agent": "YoutubeShortsAutomation/1.0 (https://dufkon.com; contact@dufkon.com)"}
 IMAGE_EXTS = {".jpg", ".jpeg", ".png", ".webp"}
 VIDEO_EXTS = {".mp4", ".mov", ".mkv", ".webm"}
+
+_SESSION: requests.Session | None = None
+
+
+def _get_http_session() -> requests.Session:
+    """Return a shared requests.Session configured with urllib3 Retry for transient TLS/HTTP errors."""
+    global _SESSION
+    if _SESSION is None:
+        session = requests.Session()
+        retry_cfg = Retry(
+            total=3,
+            connect=3,
+            read=3,
+            status=3,
+            backoff_factor=1.0,
+            status_forcelist=(429, 500, 502, 503, 504),
+            allowed_methods=frozenset({"GET", "HEAD"}),
+            raise_on_status=False,
+        )
+        adapter = HTTPAdapter(max_retries=retry_cfg, pool_connections=8, pool_maxsize=8)
+        session.mount("https://", adapter)
+        session.mount("http://", adapter)
+        _SESSION = session
+    return _SESSION
+
+
+def _request_with_retry(
+    method: str,
+    url: str,
+    *,
+    max_attempts: int = 3,
+    backoff_base: float = 1.5,
+    **kwargs: Any,
+) -> requests.Response | None:
+    """Execute an HTTP request with exponential backoff on SSL/EOF/connection/timeout errors."""
+    session = _get_http_session()
+    kwargs.setdefault("headers", HTTP_HEADERS)
+    kwargs.setdefault("timeout", 20)
+    last_exc: Exception | None = None
+    for attempt in range(1, max_attempts + 1):
+        try:
+            resp = session.request(method, url, **kwargs)
+            return resp
+        except requests.exceptions.RequestException as exc:
+            last_exc = exc
+            if attempt < max_attempts:
+                sleep_s = backoff_base * (2 ** (attempt - 1))
+                print(f"[HTTP Retry {attempt}/{max_attempts}] {url[:80]} -> {exc}; sleeping {sleep_s:.1f}s")
+                time.sleep(sleep_s)
+    print(f"[HTTP Warn] Request failed after {max_attempts} attempts ({url[:80]}): {last_exc}")
+    return None
 
 
 def _is_valid_media(file_path: Path) -> bool:
@@ -64,30 +119,47 @@ def _existing_media(job_dir: Path, clip_rel: str) -> Path | None:
     return None
 
 
-def _download_file(url: str, dst_path: Path, headers: dict[str, str] | None = None) -> Path:
-    import urllib.parse
-
+def _download_file(url: str, dst_path: Path, headers: dict[str, str] | None = None, max_attempts: int = 3) -> Path:
     dst_path.parent.mkdir(parents=True, exist_ok=True)
     safe_url = urllib.parse.quote(url, safe=":/%?=&")
-    with requests.get(safe_url, headers=headers or HTTP_HEADERS, stream=True, timeout=60) as resp:
-        resp.raise_for_status()
-        with dst_path.open("wb") as f:
-            for chunk in resp.iter_content(chunk_size=262144):
-                if chunk:
-                    f.write(chunk)
-    return dst_path
+    tmp_path = dst_path.with_suffix(dst_path.suffix + ".part")
+    session = _get_http_session()
+    last_exc: Exception | None = None
+
+    for attempt in range(1, max_attempts + 1):
+        try:
+            with session.get(safe_url, headers=headers or HTTP_HEADERS, stream=True, timeout=(15, 60)) as resp:
+                resp.raise_for_status()
+                with tmp_path.open("wb") as f:
+                    for chunk in resp.iter_content(chunk_size=262144):
+                        if chunk:
+                            f.write(chunk)
+            if not _is_valid_media(tmp_path):
+                raise ValueError(f"Downloaded media failed validation: {tmp_path}")
+            tmp_path.replace(dst_path)
+            return dst_path
+        except (requests.exceptions.RequestException, OSError, ValueError) as exc:
+            last_exc = exc
+            tmp_path.unlink(missing_ok=True)
+            if attempt < max_attempts:
+                sleep_s = 1.5 * (2 ** (attempt - 1))
+                print(f"[Download Retry {attempt}/{max_attempts}] {safe_url[:80]} -> {exc}; sleeping {sleep_s:.1f}s")
+                time.sleep(sleep_s)
+
+    raise RuntimeError(f"Failed to download {safe_url} after {max_attempts} attempts: {last_exc}") from last_exc
 
 
 def search_pexels(query: str, api_key: str) -> tuple[str, str] | None:
     """Return (media_url, ext) from Pexels portrait video or photo search."""
     headers = {"Authorization": api_key, **HTTP_HEADERS}
-    v_resp = requests.get(
+    v_resp = _request_with_retry(
+        "GET",
         "https://api.pexels.com/videos/search",
         headers=headers,
         params={"query": query, "orientation": "portrait", "per_page": 5},
-        timeout=15,
+        timeout=(10, 15),
     )
-    if v_resp.ok:
+    if v_resp is not None and v_resp.ok:
         for video in v_resp.json().get("videos", []):
             files = sorted(
                 video.get("video_files", []),
@@ -96,13 +168,14 @@ def search_pexels(query: str, api_key: str) -> tuple[str, str] | None:
             for vf in files:
                 if vf.get("file_type") == "video/mp4" and vf.get("link"):
                     return str(vf["link"]), ".mp4"
-    p_resp = requests.get(
+    p_resp = _request_with_retry(
+        "GET",
         "https://api.pexels.com/v1/search",
         headers=headers,
         params={"query": query, "orientation": "portrait", "per_page": 3},
-        timeout=15,
+        timeout=(10, 15),
     )
-    if p_resp.ok:
+    if p_resp is not None and p_resp.ok:
         for photo in p_resp.json().get("photos", []):
             src = photo.get("src", {}).get("large2x") or photo.get("src", {}).get("original")
             if src:
@@ -112,26 +185,28 @@ def search_pexels(query: str, api_key: str) -> tuple[str, str] | None:
 
 def search_pixabay(query: str, api_key: str) -> tuple[str, str] | None:
     """Return (media_url, ext) from Pixabay free video or photo search."""
-    v_resp = requests.get(
+    v_resp = _request_with_retry(
+        "GET",
         "https://pixabay.com/api/videos/",
         headers=HTTP_HEADERS,
         params={"key": api_key, "q": query, "per_page": 5},
-        timeout=15,
+        timeout=(10, 15),
     )
-    if v_resp.ok:
+    if v_resp is not None and v_resp.ok:
         for hit in v_resp.json().get("hits", []):
             videos = hit.get("videos", {})
             for tier in ("medium", "large", "small"):
                 url = videos.get(tier, {}).get("url")
                 if url:
                     return str(url), ".mp4"
-    p_resp = requests.get(
+    p_resp = _request_with_retry(
+        "GET",
         "https://pixabay.com/api/",
         headers=HTTP_HEADERS,
         params={"key": api_key, "q": query, "image_type": "photo", "orientation": "vertical", "per_page": 5},
-        timeout=15,
+        timeout=(10, 15),
     )
-    if p_resp.ok:
+    if p_resp is not None and p_resp.ok:
         for hit in p_resp.json().get("hits", []):
             url = hit.get("largeImageURL")
             if url:
@@ -142,23 +217,30 @@ def search_pixabay(query: str, api_key: str) -> tuple[str, str] | None:
 def search_nasa(query: str) -> tuple[str, str] | None:
     """Return (media_url, ext) from NASA Image and Video Library (zero API key)."""
     for media_type in ("video", "image"):
-        resp = requests.get(
+        resp = _request_with_retry(
+            "GET",
             "https://images-api.nasa.gov/search",
             headers=HTTP_HEADERS,
             params={"q": query, "media_type": media_type, "page_size": 5},
-            timeout=15,
+            timeout=(10, 20),
         )
-        if not resp.ok:
+        if resp is None or not resp.ok:
             continue
-        items = resp.json().get("collection", {}).get("items", [])
+        try:
+            items = resp.json().get("collection", {}).get("items", [])
+        except Exception:
+            continue
         for item in items:
             href = item.get("href")
             if not href:
                 continue
-            manifest = requests.get(href, headers=HTTP_HEADERS, timeout=15)
-            if not manifest.ok:
+            manifest = _request_with_retry("GET", href, headers=HTTP_HEADERS, timeout=(10, 20))
+            if manifest is None or not manifest.ok:
                 continue
-            urls = manifest.json()
+            try:
+                urls = manifest.json()
+            except Exception:
+                continue
             if media_type == "video":
                 mp4 = (
                     next((u for u in urls if isinstance(u, str) and "~small.mp4" in u.lower()), None)
@@ -169,11 +251,9 @@ def search_nasa(query: str) -> tuple[str, str] | None:
                 )
                 if mp4:
                     try:
-                        import urllib.parse
-
                         safe_u = urllib.parse.quote(mp4, safe=":/%?=&")
-                        h = requests.head(safe_u, headers=HTTP_HEADERS, allow_redirects=True, timeout=5)
-                        cl = int(h.headers.get("content-length", 0))
+                        h = _request_with_retry("HEAD", safe_u, headers=HTTP_HEADERS, allow_redirects=True, timeout=8, max_attempts=2)
+                        cl = int(h.headers.get("content-length", 0)) if h is not None else 0
                         if cl > 65_000_000:
                             continue
                     except Exception:
@@ -192,7 +272,8 @@ def search_nasa(query: str) -> tuple[str, str] | None:
 
 def search_wikimedia(query: str) -> tuple[str, str] | None:
     """Return (media_url, ext) from Wikimedia Commons API (zero API key)."""
-    resp = requests.get(
+    resp = _request_with_retry(
+        "GET",
         "https://commons.wikimedia.org/w/api.php",
         headers=HTTP_HEADERS,
         params={
@@ -205,11 +286,14 @@ def search_wikimedia(query: str) -> tuple[str, str] | None:
             "iiprop": "url|mime|size",
             "format": "json",
         },
-        timeout=15,
+        timeout=(10, 20),
     )
-    if not resp.ok:
+    if resp is None or not resp.ok:
         return None
-    pages = resp.json().get("query", {}).get("pages", {})
+    try:
+        pages = resp.json().get("query", {}).get("pages", {})
+    except Exception:
+        return None
     for page in pages.values():
         infos = page.get("imageinfo") or []
         if not infos:
@@ -287,6 +371,8 @@ def fetch_missing_media(
             if any(k in job_topic or k in query.lower() for k in space_keywords):
                 query_candidates.extend(["deep space nebula", "astronomy cosmos"])
 
+        downloaded_dst: Path | None = None
+        downloaded_url = ""
         for candidate_q in query_candidates:
             for src in order:
                 if src == "pexels" and pexels_key:
@@ -297,20 +383,30 @@ def fetch_missing_media(
                     result = search_nasa(candidate_q)
                 elif src == "wikimedia":
                     result = search_wikimedia(candidate_q)
+                else:
+                    result = None
                 if result:
-                    used_source = src
-                    matched_query = candidate_q
-                    break
-            if result:
+                    url, ext = result
+                    dst_candidate = (job_dir / rel).with_suffix(ext)
+                    try:
+                        _download_file(url, dst_candidate)
+                        used_source = src
+                        matched_query = candidate_q
+                        downloaded_dst = dst_candidate
+                        downloaded_url = url
+                        break
+                    except Exception as exc:
+                        print(f"[Scene {scene['index']}] Download failed from {src} ({url[:70]}): {exc}; trying fallback...")
+                        result = None
+            if downloaded_dst is not None:
                 break
 
-        if not result:
+        if downloaded_dst is None:
             print(f"[Scene {scene['index']}] No free match for queries: {query_candidates[:2]}")
             continue
 
-        url, ext = result
-        dst = (job_dir / rel).with_suffix(ext)
-        _download_file(url, dst)
+        url = downloaded_url
+        dst = downloaded_dst
         sha256 = hashlib.sha256(dst.read_bytes()).hexdigest()
         license_map = {
             "pexels": "Pexels License (Free Commercial)",

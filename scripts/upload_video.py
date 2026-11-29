@@ -24,6 +24,10 @@ from youtube_auth import get_authenticated_youtube_service, load_policy  # noqa:
 RETRIABLE_STATUS_CODES = {500, 502, 503, 504}
 
 
+class YouTubeUploadLimitError(RuntimeError):
+    """Raised when YouTube API rejects an upload due to daily upload or quota limits."""
+
+
 def build_request_body(job: dict[str, Any], policy: dict[str, Any]) -> dict[str, Any]:
     """Build YouTube videos.insert metadata payload from job and channel policy."""
     defaults = policy.get("upload_defaults", {})
@@ -85,6 +89,11 @@ def execute_resumable_upload(request: Any, max_retries: int = 5) -> dict[str, An
             if status:
                 print(f"Upload progress: {int(status.progress() * 100)}%")
         except HttpError as err:
+            err_text = str(err)
+            if "uploadLimitExceeded" in err_text or "quotaExceeded" in err_text:
+                raise YouTubeUploadLimitError(
+                    f"YouTube daily upload/quota limit reached (HTTP {err.resp.status}): {err_text}"
+                ) from err
             if err.resp.status in RETRIABLE_STATUS_CODES and retry < max_retries:
                 retry += 1
                 sleep_seconds = 2 ** retry

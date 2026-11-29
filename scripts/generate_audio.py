@@ -105,7 +105,7 @@ async def synthesize_scene(
     out_mp3: Path,
     voice: str,
     rate: str,
-    max_retries: int = 3,
+    max_retries: int = 5,
 ) -> tuple[float, list[dict[str, Any]]]:
     """Synthesize a single scene narration MP3 and capture WordBoundary timings with voice & offline fallback."""
     out_mp3.parent.mkdir(parents=True, exist_ok=True)
@@ -120,18 +120,23 @@ async def synthesize_scene(
     # Deduplicate preserving order
     voice_candidates = list(dict.fromkeys(fallback_voices))
 
+    tmp_mp3 = out_mp3.with_suffix(".mp3.part")
     for attempt in range(1, max_retries + 1):
         cand_voice = voice_candidates[(attempt - 1) % len(voice_candidates)]
+        cand_rate = rate if attempt <= 3 else "+0%"
         word_events = []
+        audio_bytes = 0
         try:
             communicate = edge_tts.Communicate(
-                text=text, voice=cand_voice, rate=rate, boundary="WordBoundary"
+                text=text, voice=cand_voice, rate=cand_rate, boundary="WordBoundary"
             )
-            with out_mp3.open("wb") as audio_file:
+            with tmp_mp3.open("wb") as audio_file:
                 async for chunk in communicate.stream():
                     ctype = chunk.get("type")
                     if ctype == "audio":
-                        audio_file.write(chunk["data"])
+                        data = chunk["data"]
+                        audio_file.write(data)
+                        audio_bytes += len(data)
                     elif ctype == "WordBoundary":
                         offset_sec = float(chunk["offset"]) / 10_000_000.0
                         dur_sec = float(chunk["duration"]) / 10_000_000.0
@@ -142,23 +147,32 @@ async def synthesize_scene(
                                 "end": offset_sec + max(dur_sec, 0.12),
                             }
                         )
-            actual_duration = probe_duration(out_mp3)
+            if audio_bytes == 0:
+                raise RuntimeError(f"edge-tts returned 0 audio bytes (voice={cand_voice}, rate={cand_rate})")
+            actual_duration = probe_duration(tmp_mp3)
+            if actual_duration <= 0.05:
+                raise RuntimeError(f"edge-tts produced near-empty audio ({actual_duration:.3f}s)")
+            tmp_mp3.replace(out_mp3)
             if not word_events:
                 word_events = build_fallback_word_events(text, actual_duration)
             return actual_duration, word_events
         except Exception as exc:  # noqa: BLE001
             last_err = exc
+            tmp_mp3.unlink(missing_ok=True)
+            print(f"[TTS Retry {attempt}/{max_retries}] voice={cand_voice} rate={cand_rate} -> {exc}")
             if attempt < max_retries:
-                await asyncio.sleep(1.5 * attempt)
+                await asyncio.sleep(min(8.0, 1.5 * attempt))
 
     # Offline Windows System.Speech fallback so production never stalls when Edge-TTS is unreachable
+    print(f"[TTS Fallback] Edge-TTS failed ({last_err}); switching to offline Windows System.Speech...")
     try:
         tmp_wav = out_mp3.with_suffix(".offline.wav")
         safe_text = text.replace("'", "''")
         ps_cmd = (
             "Add-Type -AssemblyName System.Speech; "
             "$s = New-Object System.Speech.Synthesis.SpeechSynthesizer; "
-            f"$s.Rate = 1; $s.SetOutputToWaveFile('{tmp_wav}'); "
+            "$s.Rate = 1; "
+            f"$s.SetOutputToWaveFile('{tmp_wav}'); "
             f"$s.Speak('{safe_text}'); $s.Dispose()"
         )
         subprocess.run(["powershell", "-NoProfile", "-Command", ps_cmd], capture_output=True, check=True)
@@ -169,9 +183,10 @@ async def synthesize_scene(
         )
         tmp_wav.unlink(missing_ok=True)
         actual_duration = probe_duration(out_mp3)
-        return actual_duration, build_fallback_word_events(text, actual_duration)
-    except Exception:
-        pass
+        if actual_duration > 0.05:
+            return actual_duration, build_fallback_word_events(text, actual_duration)
+    except Exception as fb_exc:
+        print(f"[TTS Fallback Error] Offline System.Speech failed: {fb_exc}")
 
     raise RuntimeError(f"edge-tts failed after {max_retries} attempts: {last_err}") from last_err
 

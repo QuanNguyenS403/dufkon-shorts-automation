@@ -1,0 +1,85 @@
+{
+  "id": "sci_26_carrington_solar_superflare",
+  "niche": "extreme_science",
+  "language": "en",
+  "category_id": "28",
+  "contains_synthetic_media": true,
+  "voice": "en-US-AndrewMultilingualNeural",
+  "voices": {
+    "host": "en-US-AndrewMultilingualNeural",
+    "guest": "en-US-AvaMultilingualNeural"
+  },
+  "voice_rate": "+6%",
+  "character_setting_bible": "Cinematic 8k resolution, dramatic high-contrast rim lighting, deep space navy blue and vivid solar flare amber color palette, hyper-realistic textures, studio quality visual effects, sharp focus",
+  "title": "What If A Carrington Solar Superflare Hit Earth Today?",
+  "description": "A direct Carrington-class solar superflare would induce over 10 amps of geomagnetically induced currents in high-voltage transformers, instantly frying global power grids. Would society survive a multi-month blackout without electricity? Drop your survival strategy in the comments below! #Shorts #SolarFlare #Science #Earth #SpaceWeather",
+  "tags": [
+    "Carrington Event",
+    "Solar Superflare",
+    "Power Grid",
+    "Space Weather",
+    "Geomagnetic Storm",
+    "Extreme Science",
+    "NASA",
+    "Earth Science"
+  ],
+  "scenes": [
+    {
+      "index": 1,
+      "speaker": "host",
+      "clip_file": "clips/scene_01.mp4",
+      "narration": "If a Carrington-class solar superflare struck Earth today, global civilization would collapse within hours.",
+      "flow_prompt": "A massive coronal mass ejection erupting from the sun with intense solar radiation and magnetized plasma wave shooting toward the camera, no text, no watermark",
+      "stock_query": "solar flare eruption nasa",
+      "source_citation": "NASA Space Weather Laboratory historical Carrington Event records",
+      "transition": "auto",
+      "show_presenter": true
+    },
+    {
+      "index": 2,
+      "speaker": "guest",
+      "clip_file": "clips/scene_02.mp4",
+      "narration": "That is because charged particles traveling at three thousand kilometers per second would slam straight into our magnetic field.",
+      "flow_prompt": "Earth's magnetic field lines glowing bright blue under heavy bombardment from energetic solar particles in outer space, no text, no watermark",
+      "stock_query": "earths magnetic field space",
+      "source_citation": "Faraday's Law of Induction and magnetohydrodynamic shockwave physics",
+      "transition": "smoothleft",
+      "show_presenter": true
+    },
+    {
+      "index": 3,
+      "speaker": "host",
+      "clip_file": "clips/scene_03.mp4",
+      "narration": "And induce over ten amps of direct current into thousands of high-voltage step-up transformers simultaneously.",
+      "flow_prompt": "Gigantic electrical power substation transformers sparking violently with massive electrical arcs and blue plasma explosions, no text, no watermark",
+      "stock_query": "power transformer explosion",
+      "source_citation": "IEEE standards on geomagnetically induced currents in power grids",
+      "transition": "zoomin",
+      "show_presenter": true
+    },
+    {
+      "index": 4,
+      "speaker": "guest",
+      "clip_file": "clips/scene_04.mp4",
+      "narration": "Melting copper coils at temperatures exceeding one thousand Kelvin and plunging continents into total darkness.",
+      "flow_prompt": "Glowing molten copper coils melting down inside a high voltage industrial generator under extreme thermal stress, no text, no watermark",
+      "stock_query": "molten metal industrial",
+      "source_citation": "Joule heating equations and copper thermal melting thresholds",
+      "transition": "dissolve",
+      "show_presenter": true
+    },
+    {
+      "index": 5,
+      "speaker": "host",
+      "clip_file": "clips/scene_05.mp4",
+      "narration": "Rebooting the grid could take up to ten years. Can humanity survive without a power grid?",
+      "flow_prompt": "A sprawling modern metropolis instantly going completely dark as city lights shut off across the globe at night, no text, no watermark",
+      "stock_query": "city blackout night",
+      "source_citation": "National Academy of Sciences Severe Space Weather Events report",
+      "transition": "circleopen",
+      "show_presenter": true
+    }
+  ],
+  "resolved_presenter_layout": "split",
+  "presenter_pair": "mixed_real_first"
+}

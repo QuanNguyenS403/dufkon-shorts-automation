@@ -1,0 +1,85 @@
+{
+  "id": "sci_27_mars_replaces_moon",
+  "niche": "extreme_science",
+  "language": "en",
+  "category_id": "28",
+  "contains_synthetic_media": true,
+  "voice": "en-US-AndrewMultilingualNeural",
+  "voices": {
+    "host": "en-US-AndrewMultilingualNeural",
+    "guest": "en-US-AvaMultilingualNeural"
+  },
+  "voice_rate": "+6%",
+  "character_setting_bible": "Cinematic cosmic documentary style, deep space color palette dominated by crimson iron oxides and deep midnight blacks, high-contrast rim lighting, photorealistic textures, dramatic scale comparison, no text, no watermark",
+  "title": "What If Mars Replaced Our Moon Tonight?",
+  "description": "If Mars replaced the Moon at 384,400 kilometers away, tidal forces would instantly increase by 450 percent. Would Earth survive the mega-tides? Drop your theory in the comments and subscribe for more extreme cosmic scenarios! #Shorts #Mars #Astronomy #Science",
+  "tags": [
+    "Mars replacement Moon",
+    "Extreme astronomy",
+    "Cosmic what if",
+    "Tidal forces",
+    "Earth and Mars",
+    "Space science",
+    "Planetary physics",
+    "Shorts"
+  ],
+  "scenes": [
+    {
+      "index": 1,
+      "speaker": "host",
+      "clip_file": "clips/scene_01.mp4",
+      "narration": "What if Mars instantly replaced our Moon at the exact same orbital distance?",
+      "flow_prompt": "Massive rust-red planet Mars looming menacingly large in the night sky over a sleeping city skyline, detailed craters and Olympus Mons visible, high-contrast rim lighting, cinematic deep space color palette, no text, no watermark",
+      "stock_query": "Mars in night sky",
+      "source_citation": "Lunar orbital distance calculation, 384400 km mean semi-major axis",
+      "transition": "auto",
+      "show_presenter": true
+    },
+    {
+      "index": 2,
+      "speaker": "guest",
+      "clip_file": "clips/scene_02.mp4",
+      "narration": "Ocean tides would instantly jump by four hundred fifty percent, swallowing coastal cities daily.",
+      "flow_prompt": "Gigantic hundred-meter high ocean tsunami wave crashing violently against a coastal metropolis under a massive crimson Martian moon, dramatic foam and spray, cinematic lighting, no text, no watermark",
+      "stock_query": "giant ocean tsunami wave",
+      "source_citation": "Newtonian universal gravitation equation using Mars mass 6.417 times ten to the twenty-third kilograms",
+      "transition": "smoothleft",
+      "show_presenter": false
+    },
+    {
+      "index": 3,
+      "speaker": "host",
+      "clip_file": "clips/scene_03.mp4",
+      "narration": "And that gravitational pull wouldn't just trigger water tides, it would deform Earth's solid crust.",
+      "flow_prompt": "Cracked tectonic plates glowing with molten magma beneath the Earth surface, seismic shockwaves rippling through continents, extreme geological pressure, no text, no watermark",
+      "stock_query": "earthquake tectonic plates",
+      "source_citation": "Earth crustal tidal deformation limits and lithospheric stress calculations",
+      "transition": "zoomin",
+      "show_presenter": false
+    },
+    {
+      "index": 4,
+      "speaker": "guest",
+      "clip_file": "clips/scene_04.mp4",
+      "narration": "Severe vulcanism and continuous magnitude eight earthquakes would devastate global infrastructure in weeks.",
+      "flow_prompt": "Multiple massive volcanoes erupting simultaneously across a dark continent, ash plumes reaching the stratosphere, glowing lava flows under a huge rusty planetary disc, no text, no watermark",
+      "stock_query": "volcano eruption ash",
+      "source_citation": "Volcano-tectonic stress thresholds under enhanced tidal dissipation",
+      "transition": "dissolve",
+      "show_presenter": false
+    },
+    {
+      "index": 5,
+      "speaker": "host",
+      "clip_file": "clips/scene_05.mp4",
+      "narration": "Could humanity survive life under a Martian sky? Let us know your thoughts in the comments.",
+      "flow_prompt": "Astronaut standing on a futuristic rooftop looking up in awe at a gigantic Mars filling half the night sky, glittering stars, cinematic lens flare, no text, no watermark",
+      "stock_query": "astronaut looking at planet",
+      "source_citation": "Long-term orbital stability models of secondary planetary systems",
+      "transition": "circleopen",
+      "show_presenter": false
+    }
+  ],
+  "resolved_presenter_layout": "hybrid",
+  "presenter_pair": "natural_studio"
+}

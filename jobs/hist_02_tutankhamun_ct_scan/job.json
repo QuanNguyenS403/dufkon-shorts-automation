@@ -1,0 +1,85 @@
+{
+  "id": "hist_02_tutankhamun_ct_scan",
+  "niche": "ancient_history_mythology",
+  "language": "en",
+  "category_id": "28",
+  "contains_synthetic_media": true,
+  "voice": "en-US-AndrewMultilingualNeural",
+  "voices": {
+    "host": "en-US-AndrewMultilingualNeural",
+    "guest": "en-US-AvaMultilingualNeural"
+  },
+  "voice_rate": "+6%",
+  "character_setting_bible": "Cinematic historical documentary style, photorealistic 8k, moody museum lighting with dramatic warm rim lighting, rich archaeological textures, cinematic composition, no text, no watermark",
+  "title": "King Tut's Face: Golden Mask vs. 2005 CT-Scan",
+  "description": "That iconic golden mask hides the real medical reality of Egypt's boy king. (AI-assisted historical & archaeological inquiry) Drop a comment: Would you rather see Tutankhamun as a god or as he actually was? #Shorts #AncientEgypt #KingTut #History",
+  "tags": [
+    "King Tut",
+    "Ancient Egypt",
+    "Tutankhamun",
+    "Forensic Reconstruction",
+    "CT Scan",
+    "Archaeology",
+    "History",
+    "Pharaoh"
+  ],
+  "scenes": [
+    {
+      "index": 1,
+      "speaker": "host",
+      "clip_file": "clips/scene_01.mp4",
+      "narration": "That golden mask of King Tutankhamun is a complete lie.",
+      "flow_prompt": "Close up cinematic shot of the golden funerary mask of Tutankhamun under dramatic museum spot lighting reflecting gleaming gold and lapis lazuli, highly detailed 8k, no text, no watermark",
+      "stock_query": "Tutankhamun gold mask",
+      "source_citation": "Egyptian Museum Cairo artifact records",
+      "transition": "auto",
+      "show_presenter": true
+    },
+    {
+      "index": 2,
+      "speaker": "guest",
+      "clip_file": "clips/scene_02.mp4",
+      "narration": "In two thousand and five, CT-scans of his actual mummy shattered the Hollywood myth entirely.",
+      "flow_prompt": "Medical 3D CT scan rendering of a human skull rotating in a dark laboratory with blue data grid lines, photorealistic forensic anthropology, no text, no watermark",
+      "stock_query": "ancient Egypt temple",
+      "source_citation": "Hawass et al., 2010, Journal of the American Medical Association",
+      "transition": "dissolve",
+      "show_presenter": false
+    },
+    {
+      "index": 3,
+      "speaker": "host",
+      "clip_file": "clips/scene_03.mp4",
+      "narration": "Instead of a symmetrical warrior god, the scan revealed severe physical deformities.",
+      "flow_prompt": "Cinematic side profile of an ancient Egyptian royal mummified head showing bone structure under dramatic warm rim lighting, highly detailed forensic reconstruction, no text, no watermark",
+      "stock_query": "Roman marble bust",
+      "source_citation": "Zahi Hawass mummy pathology reports",
+      "transition": "zoomin",
+      "show_presenter": false
+    },
+    {
+      "index": 4,
+      "speaker": "guest",
+      "clip_file": "clips/scene_04.mp4",
+      "narration": "He had an overbite, a clubfoot, and feminine hips caused by generations of royal inbreeding.",
+      "flow_prompt": "Forensic facial reconstruction clay bust of a young pharaoh with distinct features and realistic skin texture in a dark studio, no text, no watermark",
+      "stock_query": "Greek statue museum",
+      "source_citation": "Boyer et al., 2011, The Anatomical Record",
+      "transition": "smoothleft",
+      "show_presenter": false
+    },
+    {
+      "index": 5,
+      "speaker": "host",
+      "clip_file": "clips/scene_05.mp4",
+      "narration": "Science proves the boy king was far more fragile than his golden propaganda ever admitted.",
+      "flow_prompt": "Wide dramatic shot of the Valley of the Kings entrance at sunset with long shadows across the desert rock, photorealistic 8k, no text, no watermark",
+      "stock_query": "ancient Egypt temple",
+      "source_citation": "Universal Museum archives",
+      "transition": "dissolve",
+      "show_presenter": false
+    }
+  ],
+  "resolved_presenter_layout": "hybrid",
+  "presenter_pair": "mixed_real_first"
+}

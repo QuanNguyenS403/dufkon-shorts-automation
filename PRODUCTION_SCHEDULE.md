@@ -1,6 +1,6 @@
 # BẢNG ĐỐI CHIẾU SẢN XUẤT & LỊCH ĐĂNG YOUTUBE SHORTS (Dufkon)
 
-- **Cập nhật lần cuối:** `2026-12-02T13:28:23.426691+07:00`
+- **Cập nhật lần cuối:** `2026-12-02T14:24:55.245937+07:00`
 - **Kênh YouTube:** `Dufkon` (`UCVEH1Fr34ceSw4FY27i656A`)
 - **Khung giờ đăng cố định:** `02:00, 19:00` hàng ngày (`2 video/ngày`, Múi giờ `+07:00`)
 - **Tổng số Job đã tạo:** `45` | **Đã Render MP4:** `45` | **Đã Upload & Lên lịch:** `45`
@@ -25,10 +25,10 @@
 | 14 | `batch_07_neutron_star` | [`MQfUBewDgyY`](https://www.youtube.com/shorts/MQfUBewDgyY) | **PUBLIC_LIVE** | `2026-11-30T19:00:00+07:00` | 30.49s / 74.31 MB | 798 views / 7 likes | What If A Teaspoon of Neutron Star Landed On Earth? (Massive Gravitati |
 | 15 | `batch_14_jupiter_swallows_earth` | [`pssnsDhAaI0`](https://www.youtube.com/shorts/pssnsDhAaI0) | **PUBLIC_LIVE** | `2026-12-01T02:00:00+07:00` | 31.1s / 28.29 MB | 21 views / 0 likes | What Would You See If You Fell Inside Jupiter's Atmosphere? (Metallic  |
 | 16 | `batch_08_rogue_planet` | [`OL_neHGj6nQ`](https://www.youtube.com/shorts/OL_neHGj6nQ) | **PUBLIC_LIVE** | `2026-12-01T19:00:00+07:00` | 29.43s / 32.31 MB | 897 views / 7 likes | What If A Rogue Planet Entered Our Solar System? (Gravitational Catast |
-| 17 | `batch_15_sun_becomes_black_hole` | [`dGJyI4AWhgk`](https://www.youtube.com/shorts/dGJyI4AWhgk) | **PUBLIC_LIVE** | `2026-12-02T02:00:00+07:00` | 31.52s / 27.54 MB | 858 views / 7 likes | What Happens If You Fall Into a Black Hole? #Shorts |
-| 18 | `batch_16_ocean_drains_mariana` | [`qL4nBbT4iTs`](https://www.youtube.com/shorts/qL4nBbT4iTs) | **SCHEDULED_ON_YOUTUBE** | `2026-12-03T19:00:00+07:00` | 29.27s / 27.75 MB | 0 views / 0 likes | What If A 10-Meter Drain Opened At The Bottom Of The Mariana Trench? # |
-| 19 | `batch_17_gamma_ray_burst` | [`yYs2sREt-W0`](https://www.youtube.com/shorts/yYs2sREt-W0) | **SCHEDULED_ON_YOUTUBE** | `2026-12-04T02:00:00+07:00` | 29.33s / 23.21 MB | 0 views / 0 likes | What If A Gamma-Ray Burst Hit Earth From 1,000 Light-Years Away? #Shor |
-| 20 | `batch_18_gravity_doubles` | [`E1PLlGkpAUI`](https://www.youtube.com/shorts/E1PLlGkpAUI) | **SCHEDULED_ON_YOUTUBE** | `2026-12-04T19:00:00+07:00` | 31.0s / 24.7 MB | 0 views / 0 likes | What If Earth's Gravity Suddenly Doubled Right Now? (Structural & Huma |
+| 17 | `batch_15_sun_becomes_black_hole` | [`dGJyI4AWhgk`](https://www.youtube.com/shorts/dGJyI4AWhgk) | **PUBLIC_LIVE** | `2026-12-02T02:00:00+07:00` | 31.52s / 27.54 MB | 859 views / 7 likes | What Happens If You Fall Into a Black Hole? #Shorts |
+| 18 | `batch_16_ocean_drains_mariana` | [`qL4nBbT4iTs`](https://www.youtube.com/shorts/qL4nBbT4iTs) | **SCHEDULED_ON_YOUTUBE** | `2026-12-03T19:00:00+07:00` | 29.43s / 34.3 MB | 0 views / 0 likes | What If A 10-Meter Drain Opened At The Bottom Of The Mariana Trench? # |
+| 19 | `batch_17_gamma_ray_burst` | [`yYs2sREt-W0`](https://www.youtube.com/shorts/yYs2sREt-W0) | **SCHEDULED_ON_YOUTUBE** | `2026-12-04T02:00:00+07:00` | 29.66s / 23.39 MB | 0 views / 0 likes | What If A Gamma-Ray Burst Hit Earth From 1,000 Light-Years Away? #Shor |
+| 20 | `batch_18_gravity_doubles` | [`E1PLlGkpAUI`](https://www.youtube.com/shorts/E1PLlGkpAUI) | **SCHEDULED_ON_YOUTUBE** | `2026-12-04T19:00:00+07:00` | 28.3s / 20.44 MB | 0 views / 0 likes | What If Earth's Gravity Suddenly Doubled Right Now? (Structural & Huma |
 | 21 | `batch_19_venus_terraforming` | [`T5d7QMiqMqc`](https://www.youtube.com/shorts/T5d7QMiqMqc) | **SCHEDULED_ON_YOUTUBE** | `2026-12-05T02:00:00+07:00` | 36.67s / 35.36 MB | 0 views / 0 likes | What Happens on Venus Without a Spacesuit? 🌋 |
 | 22 | `batch_20_false_vacuum_decay` | [`TNf64bODNdo`](https://www.youtube.com/shorts/TNf64bODNdo) | **SCHEDULED_ON_YOUTUBE** | `2026-12-05T19:00:00+07:00` | 32.2s / 22.19 MB | 0 views / 0 likes | The Quantum Bubble That Can Delete Reality Instantly |
 | 23 | `batch_21_supervolcano_yellowstone` | [`WDMskU04FYg`](https://www.youtube.com/shorts/WDMskU04FYg) | **SCHEDULED_ON_YOUTUBE** | `2026-12-06T02:00:00+07:00` | 31.72s / 33.12 MB | 0 views / 0 likes | What If Yellowstone Erupted Today? |

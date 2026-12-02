@@ -1,0 +1,85 @@
+{
+  "id": "hist_03_polychrome_greek_statues",
+  "niche": "ancient_history_mythology",
+  "language": "en",
+  "category_id": "27",
+  "contains_synthetic_media": true,
+  "voice": "en-US-AndrewMultilingualNeural",
+  "voices": {
+    "host": "en-US-AndrewMultilingualNeural",
+    "guest": "en-US-AvaMultilingualNeural"
+  },
+  "voice_rate": "+6%",
+  "character_setting_bible": "Cinematic museum lighting, ultra-high detail photorealism, vibrant historical color palettes, dramatic rim lighting, moody atmospheric shadows, 8k resolution, no text, no watermark",
+  "title": "The Lie About White Marble Statues They Taught You",
+  "description": "Ancient Greek and Roman sculptures were never stark white. Ultraviolet light reveals they were shockingly painted in vivid, bright colors. (AI-assisted historical & archaeological inquiry) Would you prefer ancient statues painted like a comic book or left stark white? Let us know below! #AncientHistory #Archaeology #HistoryFacts #Shorts",
+  "tags": [
+    "ancient history",
+    "archaeology",
+    "roman statues",
+    "greek art",
+    "polychromy",
+    "history facts",
+    "ancientrome",
+    "sculpture"
+  ],
+  "scenes": [
+    {
+      "index": 1,
+      "speaker": "host",
+      "clip_file": "clips/scene_01.mp4",
+      "narration": "Everything you know about ancient Greek and Roman marble statues is a total lie.",
+      "flow_prompt": "Classic white marble Greek statue under stark museum spotlight, cinematic composition, ultra-detailed textures, no text, no watermark",
+      "stock_query": "Greek statue museum",
+      "source_citation": "Vincenz Brinkmann, Gods in Color Polychromy Research",
+      "transition": "auto",
+      "show_presenter": false
+    },
+    {
+      "index": 2,
+      "speaker": "guest",
+      "clip_file": "clips/scene_02.mp4",
+      "narration": "Advanced ultraviolet light analysis proves these sculptures were coated in loud, gaudy, vivid pigments.",
+      "flow_prompt": "Ultraviolet light revealing bright blue red and gold paint traces on ancient marble sculpture surface, scientific laboratory analysis, no text, no watermark",
+      "stock_query": "Roman marble bust",
+      "source_citation": "Liebieghaus Skulpturensammlung Polychromy Project",
+      "transition": "dissolve",
+      "show_presenter": false
+    },
+    {
+      "index": 3,
+      "speaker": "host",
+      "clip_file": "clips/scene_03.mp4",
+      "narration": "Instead of elegant pale art, ancient temples looked like a technicolor modern amusement park.",
+      "flow_prompt": "Reconstructed ancient Greek temple pediment painted in bright primary colors of red blue and gold, bright daylight, hyper-realistic, no text, no watermark",
+      "stock_query": "Parthenon Athens",
+      "source_citation": "Vitruvius De Architectura",
+      "transition": "zoomin",
+      "show_presenter": false
+    },
+    {
+      "index": 4,
+      "speaker": "guest",
+      "clip_file": "clips/scene_04.mp4",
+      "narration": "Even their eyes weren't carved stone. They used polished glass, bronze, and stone inlays for terrifying realism.",
+      "flow_prompt": "Macro close up of ancient bronze statue eye inlay made of colored glass and stone, intense realistic glare, museum lighting, no text, no watermark",
+      "stock_query": "ancient bronze statue",
+      "source_citation": "Pliny the Elder Natural History",
+      "transition": "dissolve",
+      "show_presenter": false
+    },
+    {
+      "index": 5,
+      "speaker": "host",
+      "clip_file": "clips/scene_05.mp4",
+      "narration": "The stark white aesthetic only happened because centuries of weather stripped the paint away.",
+      "flow_prompt": "Weathered ancient marble sculpture surface showing faint traces of red pigment flaking off, macro shot, dramatic shadows, no text, no watermark",
+      "stock_query": "ancient history",
+      "source_citation": "Archaeological Institute of America",
+      "transition": "circleopen",
+      "show_presenter": false
+    }
+  ],
+  "resolved_presenter_layout": "fullscreen",
+  "presenter_pair": "real_camera"
+}

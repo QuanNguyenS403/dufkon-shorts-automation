@@ -1,0 +1,85 @@
+{
+  "id": "sci_28_pure_oxygen_atmosphere",
+  "niche": "extreme_science",
+  "language": "en",
+  "category_id": "28",
+  "contains_synthetic_media": true,
+  "voice": "en-US-AndrewMultilingualNeural",
+  "voices": {
+    "host": "en-US-AndrewMultilingualNeural",
+    "guest": "en-US-AvaMultilingualNeural"
+  },
+  "voice_rate": "+6%",
+  "character_setting_bible": "Cinematic 8K scientific visualization, hyper-realistic physical reactions, high-contrast rim lighting, vibrant reactive color grading, dramatic atmospheric depth, sharp focus, no text, no watermark",
+  "title": "What If Earth's Air Turned To 100% Pure Oxygen?",
+  "description": "If our atmosphere instantly became pure oxygen, every spark would trigger global firestorms within seconds. Would you survive the first breath? Drop your theory in the comments! #Shorts #Science #WhatIf #Earth",
+  "tags": [
+    "pure oxygen",
+    "earth atmosphere",
+    "science what if",
+    "extreme science",
+    "oxygen firestorm",
+    "physics",
+    "survival",
+    "shorts"
+  ],
+  "scenes": [
+    {
+      "index": 1,
+      "speaker": "host",
+      "clip_file": "clips/scene_01.mp4",
+      "narration": "What happens if Earth's atmosphere instantly converts into one hundred percent pure oxygen?",
+      "flow_prompt": "A sudden glowing blue atmospheric wave sweeping across the globe from space, cinematic orbital view, hyper-detailed clouds, photorealistic CGI, no text, no watermark",
+      "stock_query": "earth from space oxygen glow",
+      "source_citation": "Ideal Gas Law and atmospheric composition baseline",
+      "transition": "auto",
+      "show_presenter": false
+    },
+    {
+      "index": 2,
+      "speaker": "guest",
+      "clip_file": "clips/scene_02.mp4",
+      "narration": "Partial pressure spikes to one hundred kilopascals of pure oxygen, instantly altering human respiration and metabolism.",
+      "flow_prompt": "Microscopic view of human lungs absorbing hyper-concentrated oxygen molecules, glowing biomedical simulation, sharp focus, no text, no watermark",
+      "stock_query": "oxygen molecules cellular respiration",
+      "source_citation": "Henry's Law and human pulmonary oxygen toxicity thresholds",
+      "transition": "dissolve",
+      "show_presenter": false
+    },
+    {
+      "index": 3,
+      "speaker": "host",
+      "clip_file": "clips/scene_03.mp4",
+      "narration": "That means every single spark, match, or engine combustion triggers instantaneous unstoppable global firestorms.",
+      "flow_prompt": "A single match striking and instantly erupting into an explosive supersonic fireball, ultra slow motion, cinematic lighting, no text, no watermark",
+      "stock_query": "extreme fire explosion slow motion",
+      "source_citation": "Combustion stoichiometry and flammability limits in 100 percent O2",
+      "transition": "zoomin",
+      "show_presenter": false
+    },
+    {
+      "index": 4,
+      "speaker": "guest",
+      "clip_file": "clips/scene_04.mp4",
+      "narration": "Combustible materials like steel and concrete become violently flammable under this extreme oxidizing environment.",
+      "flow_prompt": "Industrial steel beams melting and burning fiercely in a pure oxygen jet stream, intense white-hot sparks, no text, no watermark",
+      "stock_query": "steel burning pure oxygen",
+      "source_citation": "National Fire Protection Association oxygen compatibility data",
+      "transition": "dissolve",
+      "show_presenter": false
+    },
+    {
+      "index": 5,
+      "speaker": "host",
+      "clip_file": "clips/scene_05.mp4",
+      "narration": "You would literally burn from the inside out. Could humanity survive? Let us know below.",
+      "flow_prompt": "A futuristic city skyline engulfed in a brilliant blue and white hyper-flame, apocalyptic cinematic scale, no text, no watermark",
+      "stock_query": "city fire apocalypse cinematic",
+      "source_citation": "Biophysical mortality rates under hyperoxic combustion",
+      "transition": "circleopen",
+      "show_presenter": false
+    }
+  ],
+  "resolved_presenter_layout": "fullscreen",
+  "presenter_pair": "mixed_real_first"
+}

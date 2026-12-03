@@ -1,0 +1,85 @@
+{
+  "id": "hist_04_greek_gods_anthropology",
+  "niche": "ancient_history_mythology",
+  "language": "en",
+  "category_id": "28",
+  "contains_synthetic_media": true,
+  "voice": "en-US-AndrewMultilingualNeural",
+  "voices": {
+    "host": "en-US-AndrewMultilingualNeural",
+    "guest": "en-US-AvaMultilingualNeural"
+  },
+  "voice_rate": "+6%",
+  "character_setting_bible": "Photorealistic forensic archaeology aesthetic, Mediterranean Bronze Age natural lighting, high-contrast warm sunlit tones, intricate material details of bronze, leather, and painted pigments, cinematic depth of field, no text, no watermark",
+  "title": "What Ancient Greek Gods REALLY Looked Like",
+  "description": "Forget snow-white marble statues—archaeology reveals the shocking truth about how ancient Mediterranean gods and mortals actually looked with vivid pigments and distinct Bronze Age phenotypes. (AI-assisted historical & archaeological inquiry) Would you recognize the true face of Olympus? Drop your thoughts below! #AncientGreece #Mythology #History #Archeology #Shorts",
+  "tags": [
+    "Ancient Greece",
+    "Mythology",
+    "Archaeology",
+    "History",
+    "Greek Gods",
+    "Forensic Reconstruction",
+    "Bronze Age",
+    "Shorts"
+  ],
+  "scenes": [
+    {
+      "index": 1,
+      "speaker": "host",
+      "clip_file": "clips/scene_01.mp4",
+      "narration": "Those snow-white marble Greek statues you know are a total historical lie.",
+      "flow_prompt": "Ultra-detailed macro shot of a classical Greek marble sculpture covered in vivid original red, blue, and gold pigment traces under museum spotlight, dramatic cinematic rim lighting, no text, no watermark",
+      "stock_query": "Greek statue museum",
+      "source_citation": "UV polychrome pigment analysis on ancient Hellenic sculptures",
+      "transition": "auto",
+      "show_presenter": true
+    },
+    {
+      "index": 2,
+      "speaker": "guest",
+      "clip_file": "clips/scene_02.mp4",
+      "narration": "UV light and chemical testing prove classical statues blazed with violent, gaudy synthetic colors and complex patterns.",
+      "flow_prompt": "Ultraviolet forensic light scanning ancient marble artifact revealing hidden vibrant red and blue geometric pigment traces, dark museum laboratory background, no text, no watermark",
+      "stock_query": "Roman marble bust",
+      "source_citation": "Vincenz Brinkmann polychromy research on ancient sculptures",
+      "transition": "dissolve",
+      "show_presenter": false
+    },
+    {
+      "index": 3,
+      "speaker": "host",
+      "clip_file": "clips/scene_03.mp4",
+      "narration": "And what about the facial features of the ancient Mediterranean elite worshiping them?",
+      "flow_prompt": "Cinematic forensic craniofacial reconstruction of a Bronze Age Mycenaean noble skull, detailed skin texture, Mediterranean features, dark dramatic lighting, no text, no watermark",
+      "stock_query": "Parthenon Athens",
+      "source_citation": "Craniofacial anthropological data from Bronze Age Greek graves",
+      "transition": "zoomin",
+      "show_presenter": false
+    },
+    {
+      "index": 4,
+      "speaker": "guest",
+      "clip_file": "clips/scene_04.mp4",
+      "narration": "Skeletal data shows prominent hooked noses, robust brow ridges, and olive complexions completely unlike Hollywood casting.",
+      "flow_prompt": "Hyper-realistic portrait of an ancient Bronze Age Mediterranean warrior with weathered olive skin, dark curly hair, and ornate bronze helmet, cinematic sunset lighting, no text, no watermark",
+      "stock_query": "ancient Egypt temple",
+      "source_citation": "J. Lawrence Angel osteological measurements of Aegean populations",
+      "transition": "smoothleft",
+      "show_presenter": false
+    },
+    {
+      "index": 5,
+      "speaker": "host",
+      "clip_file": "clips/scene_05.mp4",
+      "narration": "The gods were built in the exact image of real, sun-baked warriors. Which god's true look surprises you most?",
+      "flow_prompt": "Cinematic sweeping shot of the Acropolis of Athens at golden hour with glowing bronze artifacts in the foreground, highly detailed, no text, no watermark",
+      "stock_query": "ancient Greece ruins",
+      "source_citation": "Strabo Geography and archaeological cranial archives",
+      "transition": "wipeup",
+      "show_presenter": true
+    }
+  ],
+  "resolved_presenter_layout": "hybrid",
+  "presenter_pair": "natural_studio"
+}

@@ -1,0 +1,85 @@
+{
+  "id": "sci_29_europa_subsurface_ocean",
+  "niche": "extreme_science",
+  "language": "en",
+  "category_id": "28",
+  "contains_synthetic_media": true,
+  "voice": "en-US-AndrewMultilingualNeural",
+  "voices": {
+    "host": "en-US-AndrewMultilingualNeural",
+    "guest": "en-US-AvaMultilingualNeural"
+  },
+  "voice_rate": "+6%",
+  "character_setting_bible": "Cinematic sci-fi aesthetic, deep blues and glowing bioluminescent cyan tones, dramatic high-contrast rim lighting, photorealistic 8k resolution, sharp focus, no text, no watermark",
+  "title": "Diving 100km Into Europa's Hidden Ocean!",
+  "description": "What lurks beneath the icy crust of Jupiter's moon Europa at 100 kilometers depth? Drop your guess in the comments below! #Shorts #Europa #SpaceScience #DeepOcean",
+  "tags": [
+    "Europa ocean",
+    "Jupiter moon",
+    "deep sea exploration",
+    "extreme science",
+    "alien oceans",
+    "space exploration",
+    "astrobiology",
+    "science facts"
+  ],
+  "scenes": [
+    {
+      "index": 1,
+      "speaker": "host",
+      "clip_file": "clips/scene_01.mp4",
+      "narration": "What happens when you dive one hundred kilometers straight down into Europa's hidden alien ocean?",
+      "flow_prompt": "A massive drill piercing through glowing thick blue ice sheets into a pitch-black subterranean ocean, cinematic rim lighting, photorealistic, no text, no watermark",
+      "stock_query": "Europa ice crust space",
+      "source_citation": "NASA Galileo magnetometer data and JPL Europa Clipper mission models",
+      "transition": "auto",
+      "show_presenter": true
+    },
+    {
+      "index": 2,
+      "speaker": "guest",
+      "clip_file": "clips/scene_02.mp4",
+      "narration": "You plunge through fifteen kilometers of solid ice before hitting a global liquid ocean twice the volume of Earth's.",
+      "flow_prompt": "Cross-section view of thick planetary ice crust transitioning into a vast dark fathomless subsurface ocean, hyper-detailed, no text, no watermark",
+      "stock_query": "underwater ocean depth",
+      "source_citation": "Shock compression physics of water-ice phase transitions at high pressure",
+      "transition": "dissolve",
+      "show_presenter": true
+    },
+    {
+      "index": 3,
+      "speaker": "host",
+      "clip_file": "clips/scene_03.mp4",
+      "narration": "As you descend deeper, the hydrostatic pressure spikes past two hundred megapascal, enough to crush standard titanium hulls.",
+      "flow_prompt": "A futuristic deep-sea probe plunging into dark abyssal waters surrounded by intense pressure bubbles and deep blue bioluminescence, no text, no watermark",
+      "stock_query": "deep sea pressure",
+      "source_citation": "Hydrostatic pressure formula P = rho * g * h under 1.31 m/s squared gravity",
+      "transition": "zoomin",
+      "show_presenter": true
+    },
+    {
+      "index": 4,
+      "speaker": "guest",
+      "clip_file": "clips/scene_04.mp4",
+      "narration": "Yet at the seafloor, hydrothermal vents pump out mineral-rich thermal energy at two hundred Kelvin, driving potential chemosynthesis.",
+      "flow_prompt": "Glowing hydrothermal vent spewing mineral plumes on a dark alien ocean floor, vibrant neon teal and orange thermal glow, no text, no watermark",
+      "stock_query": "hydrothermal vents deep sea",
+      "source_citation": "Jovian tidal heating calculations via orbital resonance with Io and Ganymede",
+      "transition": "smoothleft",
+      "show_presenter": true
+    },
+    {
+      "index": 5,
+      "speaker": "host",
+      "clip_file": "clips/scene_05.mp4",
+      "narration": "Could alien microbes thrive in this extreme abyss? Let us know your theory in the comments!",
+      "flow_prompt": "Microscopic glowing alien extremophile organisms swirling near a deep-sea thermal vent in an icy ocean, macro lens, no text, no watermark",
+      "stock_query": "extremophile bacteria",
+      "source_citation": "Astrobiological habitability parameters for icy satellite subsurface oceans",
+      "transition": "circleopen",
+      "show_presenter": true
+    }
+  ],
+  "resolved_presenter_layout": "split",
+  "presenter_pair": "real_camera"
+}

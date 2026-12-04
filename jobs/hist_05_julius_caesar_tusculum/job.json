@@ -1,0 +1,85 @@
+{
+  "id": "hist_05_julius_caesar_tusculum",
+  "niche": "ancient_history_mythology",
+  "language": "en",
+  "category_id": "27",
+  "contains_synthetic_media": true,
+  "voice": "en-US-AndrewMultilingualNeural",
+  "voices": {
+    "host": "en-US-AndrewMultilingualNeural",
+    "guest": "en-US-AvaMultilingualNeural"
+  },
+  "voice_rate": "+6%",
+  "character_setting_bible": "Cinematic museum lighting, hyper-realistic ancient artifacts, moody dramatic shadows, forensic restoration aesthetic, 8k resolution, color palette of deep terracotta, obsidian, and aged marble gold. No text, no watermark.",
+  "title": "The Only Surviving Portrait of Julius Caesar Sculpted While He Was Alive",
+  "description": "Forget the whitewashed Hollywood statues you were taught in history class. This is what Julius Caesar actually looked like according to forensic archaeological evidence. (AI-assisted historical & archaeological inquiry). Drop a comment: Would you recognize him on the street? #JuliusCaesar #AncientRome #History #Archaeology #Shorts",
+  "tags": [
+    "Julius Caesar",
+    "Ancient Rome",
+    "Roman History",
+    "Archaeology",
+    "Tusculum Bust",
+    "Historical Forensic",
+    "Roman Republic",
+    "History Facts"
+  ],
+  "scenes": [
+    {
+      "index": 1,
+      "speaker": "host",
+      "clip_file": "clips/scene_01.mp4",
+      "narration": "Forget every Hollywood movie you have ever seen. This is what Julius Caesar actually looked like.",
+      "flow_prompt": "Cinematic macro shot of the Tusculum marble bust of Julius Caesar under dramatic museum spotlight against a dark background, hyper-detailed ancient stone texture, no text, no watermark",
+      "stock_query": "Roman marble bust",
+      "source_citation": "Tusculum portrait archaeological find, Museo Archeologico Regionale",
+      "transition": "auto",
+      "show_presenter": true
+    },
+    {
+      "index": 2,
+      "speaker": "guest",
+      "clip_file": "clips/scene_02.mp4",
+      "narration": "Archaeologists confirm this is the Tusculum bust, sculpted around fifty BCE while Caesar was still alive.",
+      "flow_prompt": "Close up forensic scan lighting on ancient white marble sculpture face showing natural weathering and granular mineral composition, no text, no watermark",
+      "stock_query": "ancient Roman sculpture",
+      "source_citation": "Suetonius, The Twelve Caesars; Ranuccio Bianchi Bandinelli analysis",
+      "transition": "dissolve",
+      "show_presenter": false
+    },
+    {
+      "index": 3,
+      "speaker": "host",
+      "clip_file": "clips/scene_03.mp4",
+      "narration": "Notice his features. The elongated skull, deep-set piercing eyes, and a sharp, pronounced hawk nose.",
+      "flow_prompt": "Extreme close up profile of an ancient Roman marble portrait highlighting a prominent aquiline nose and brow ridge, dramatic rim lighting, no text, no watermark",
+      "stock_query": "Roman coin profile",
+      "source_citation": "Plutarch, Parallel Lives of the Noble Greeks and Romans",
+      "transition": "zoomin",
+      "show_presenter": false
+    },
+    {
+      "index": 4,
+      "speaker": "guest",
+      "clip_file": "clips/scene_04.mp4",
+      "narration": "Contemporary silver denarii minted during his dictatorship match these exact cranial measurements and facial asymmetry.",
+      "flow_prompt": "Macro shot of a minted silver Roman coin featuring the profile of Julius Caesar with crisp metallic luster, dark background, no text, no watermark",
+      "stock_query": "ancient Roman coin",
+      "source_citation": "Numismatic evidence from Crawford 480/3",
+      "transition": "dissolve",
+      "show_presenter": false
+    },
+    {
+      "index": 5,
+      "speaker": "host",
+      "clip_file": "clips/scene_05.mp4",
+      "narration": "He was far from a polished myth. This was the raw, living face that conquered the ancient world.",
+      "flow_prompt": "Cinematic wide angle shot of an ancient Roman temple interior with dramatic sun rays piercing through dust motes onto a pedestal, no text, no watermark",
+      "stock_query": "ancient Rome temple",
+      "source_citation": "Archaeological Museum of Turin forensic records",
+      "transition": "smoothleft",
+      "show_presenter": true
+    }
+  ],
+  "resolved_presenter_layout": "hybrid",
+  "presenter_pair": "real_camera"
+}

@@ -1,0 +1,9 @@
+{
+  "job_id": "hist_05_julius_caesar_tusculum",
+  "decision": "PASS",
+  "score": 100,
+  "reasons": [],
+  "script_hash": "9b1d1142790a9c2c47444797a9886c663b1dc0dcd28c1b2b746b44323253f794",
+  "render_hash": "e16ac65215a4bb2059e5e7b74895933346c25d2013157faecaab8d1e85b2282d",
+  "fallback_detected": false
+}

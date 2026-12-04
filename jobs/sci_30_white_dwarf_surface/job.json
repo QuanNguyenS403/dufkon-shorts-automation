@@ -1,0 +1,85 @@
+{
+  "id": "sci_30_white_dwarf_surface",
+  "niche": "extreme_science",
+  "language": "en",
+  "category_id": "28",
+  "contains_synthetic_media": true,
+  "voice": "en-US-AndrewMultilingualNeural",
+  "voices": {
+    "host": "en-US-AndrewMultilingualNeural",
+    "guest": "en-US-AvaMultilingualNeural"
+  },
+  "voice_rate": "+6%",
+  "character_setting_bible": "Cinematic dark cosmic aesthetic with deep teal and amber rim lighting, high-contrast hyper-realistic CGI textures, volumetric lighting, photorealistic 8k resolution.",
+  "title": "What Happens When Matter Dies On A White Dwarf?",
+  "description": "On the crushing surface of a white dwarf star, extreme gravity strips electrons completely away from nuclei. Would you survive this stellar pressure, or would your atoms instantly flatten into a degenerate plasma? Drop your thoughts in the comments below! #Shorts #WhiteDwarf #Physics #Space",
+  "tags": [
+    "white dwarf",
+    "degenerate matter",
+    "stellar physics",
+    "extreme gravity",
+    "astrophysics",
+    "quantum mechanics",
+    "space science",
+    "universe"
+  ],
+  "scenes": [
+    {
+      "index": 1,
+      "speaker": "host",
+      "clip_file": "clips/scene_01.mp4",
+      "narration": "Gravity on a white dwarf is so violent, it crushes ordinary atoms out of existence.",
+      "flow_prompt": "Extreme close-up of a glowing metallic atom being compressed by intense gravitational shockwaves in deep space, hyper-realistic, volumetric lighting, no text, no watermark",
+      "stock_query": "white dwarf gravity star",
+      "source_citation": "Newtonian gravity and general relativistic surface acceleration equations",
+      "transition": "auto",
+      "show_presenter": true
+    },
+    {
+      "index": 2,
+      "speaker": "guest",
+      "clip_file": "clips/scene_02.mp4",
+      "narration": "That is correct. At one hundred million times Earth's gravity, electrostatic bonds snap instantly.",
+      "flow_prompt": "Microscopic view of atomic electron shells collapsing under immense pressure into a glowing plasma lattice, cinematic macro lens, no text, no watermark",
+      "stock_query": "electron degeneracy pressure",
+      "source_citation": "Pauli exclusion principle and electron degeneracy thresholds",
+      "transition": "dissolve",
+      "show_presenter": false
+    },
+    {
+      "index": 3,
+      "speaker": "host",
+      "clip_file": "clips/scene_03.mp4",
+      "narration": "So electrons are completely stripped away from their nuclei?",
+      "flow_prompt": "Vibrant blue and white stellar surface glowing with fierce thermal radiation, swirling plasma currents, cinematic rim lighting, no text, no watermark",
+      "stock_query": "stellar surface plasma",
+      "source_citation": "Degenerate Fermi gas thermodynamics",
+      "transition": "zoomin",
+      "show_presenter": false
+    },
+    {
+      "index": 4,
+      "speaker": "guest",
+      "clip_file": "clips/scene_04.mp4",
+      "narration": "Precisely. Matter forms a degenerate electron gas where a single teaspoon weighs fifteen tons.",
+      "flow_prompt": "A dense glowing metallic cube resting on a cosmic grid, warping spacetime with its extreme mass, photorealistic 3D render, no text, no watermark",
+      "stock_query": "dense metal cube space",
+      "source_citation": "Chandra mass limit and white dwarf density calculations",
+      "transition": "smoothleft",
+      "show_presenter": false
+    },
+    {
+      "index": 5,
+      "speaker": "host",
+      "clip_file": "clips/scene_05.mp4",
+      "narration": "Quantum mechanics rewriting the laws of matter right on a dead star's crust.",
+      "flow_prompt": "A majestic white dwarf star shining brilliantly in the dark cosmos, surrounded by swirling accretion rings of compressed matter, no text, no watermark",
+      "stock_query": "white dwarf star cosmos",
+      "source_citation": "Stellar evolution and degenerate matter astrophysics",
+      "transition": "circleopen",
+      "show_presenter": true
+    }
+  ],
+  "resolved_presenter_layout": "hybrid",
+  "presenter_pair": "mixed_real_first"
+}

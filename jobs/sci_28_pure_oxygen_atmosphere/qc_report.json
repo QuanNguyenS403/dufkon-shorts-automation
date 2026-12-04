@@ -1,0 +1,9 @@
+{
+  "job_id": "sci_28_pure_oxygen_atmosphere",
+  "decision": "PASS",
+  "score": 100,
+  "reasons": [],
+  "script_hash": "9ca5ce68e0c258523ff7bf477b869dab389d623c273a09f313942e3f01ececf0",
+  "render_hash": "30229575822470f57af410bc2183481ae14b10e173c42a4befae8fd2a59a04af",
+  "fallback_detected": false
+}

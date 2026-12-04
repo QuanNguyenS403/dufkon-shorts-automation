@@ -1,0 +1,9 @@
+{
+  "job_id": "batch_23_earth_rings_saturn",
+  "decision": "PASS",
+  "score": 100,
+  "reasons": [],
+  "script_hash": "21537f047afb9ddee9951182d59be19d0ff2a07388a7c0f79bf0879e499bd07e",
+  "render_hash": "fefa964eb306c04bca497dd3c455d29755c1df8a14fb7c476102552c7cb0421b",
+  "fallback_detected": false
+}

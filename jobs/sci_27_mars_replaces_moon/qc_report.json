@@ -1,0 +1,9 @@
+{
+  "job_id": "sci_27_mars_replaces_moon",
+  "decision": "PASS",
+  "score": 100,
+  "reasons": [],
+  "script_hash": "3b1225145ffec531b0a50ccb3332c896bc4da133ed8007f6b39d32ec4c2e5682",
+  "render_hash": "b8ff0970a890bb98735f6511b376c2168c89f85979640d332a3085f107a777f1",
+  "fallback_detected": false
+}

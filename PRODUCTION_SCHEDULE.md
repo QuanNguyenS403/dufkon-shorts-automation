@@ -1,6 +1,6 @@
 # BẢNG ĐỐI CHIẾU SẢN XUẤT & LỊCH ĐĂNG YOUTUBE SHORTS (Dufkon)
 
-- **Cập nhật lần cuối:** `2026-12-04T06:49:08.699538+07:00`
+- **Cập nhật lần cuối:** `2026-12-04T10:00:09.566167+07:00`
 - **Kênh YouTube:** `Dufkon` (`UCVEH1Fr34ceSw4FY27i656A`)
 - **Khung giờ đăng cố định:** `02:00, 19:00` hàng ngày (`2 video/ngày`, Múi giờ `+07:00`)
 - **Tổng số Job đã tạo:** `47` | **Đã Render MP4:** `47` | **Đã Upload & Lên lịch:** `47`
@@ -27,7 +27,7 @@
 | 16 | `batch_08_rogue_planet` | [`OL_neHGj6nQ`](https://www.youtube.com/shorts/OL_neHGj6nQ) | **PUBLIC_LIVE** | `2026-12-01T19:00:00+07:00` | 29.43s / 32.31 MB | 1019 views / 9 likes | What If A Rogue Planet Entered Our Solar System? (Gravitational Catast |
 | 17 | `batch_15_sun_becomes_black_hole` | [`dGJyI4AWhgk`](https://www.youtube.com/shorts/dGJyI4AWhgk) | **PUBLIC_LIVE** | `2026-12-02T02:00:00+07:00` | 31.52s / 27.54 MB | 950 views / 7 likes | What Happens If You Fall Into a Black Hole? #Shorts |
 | 18 | `batch_16_ocean_drains_mariana` | [`qL4nBbT4iTs`](https://www.youtube.com/shorts/qL4nBbT4iTs) | **PUBLIC_LIVE** | `2026-12-03T19:00:00+07:00` | 29.43s / 34.3 MB | 31 views / 0 likes | What If A 10-Meter Drain Opened At The Bottom Of The Mariana Trench? # |
-| 19 | `batch_17_gamma_ray_burst` | [`yYs2sREt-W0`](https://www.youtube.com/shorts/yYs2sREt-W0) | **PUBLIC_LIVE** | `2026-12-04T02:00:00+07:00` | 29.66s / 23.39 MB | 76 views / 3 likes | What If A Gamma-Ray Burst Hit Earth From 1,000 Light-Years Away? #Shor |
+| 19 | `batch_17_gamma_ray_burst` | [`yYs2sREt-W0`](https://www.youtube.com/shorts/yYs2sREt-W0) | **PUBLIC_LIVE** | `2026-12-04T02:00:00+07:00` | 29.66s / 23.39 MB | 160 views / 4 likes | What If A Gamma-Ray Burst Hit Earth From 1,000 Light-Years Away? #Shor |
 | 20 | `batch_18_gravity_doubles` | [`E1PLlGkpAUI`](https://www.youtube.com/shorts/E1PLlGkpAUI) | **SCHEDULED_ON_YOUTUBE** | `2026-12-04T19:00:00+07:00` | 30.77s / 25.15 MB | 0 views / 0 likes | What If Earth's Gravity Suddenly Doubled Right Now? (Structural & Huma |
 | 21 | `batch_19_venus_terraforming` | [`T5d7QMiqMqc`](https://www.youtube.com/shorts/T5d7QMiqMqc) | **SCHEDULED_ON_YOUTUBE** | `2026-12-05T02:00:00+07:00` | 36.67s / 35.36 MB | 0 views / 0 likes | What Happens on Venus Without a Spacesuit? 🌋 |
 | 22 | `batch_20_false_vacuum_decay` | [`TNf64bODNdo`](https://www.youtube.com/shorts/TNf64bODNdo) | **SCHEDULED_ON_YOUTUBE** | `2026-12-05T19:00:00+07:00` | 32.2s / 22.19 MB | 0 views / 0 likes | The Quantum Bubble That Can Delete Reality Instantly |

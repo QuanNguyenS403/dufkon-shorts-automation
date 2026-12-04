@@ -1,0 +1,60 @@
+{
+  "job_id": "batch_19_venus_terraforming",
+  "assets": [
+    {
+      "scene_index": 1,
+      "source_provider": "wikimedia",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Artist%E2%80%99s_impression_of_the_surface_of_Gliese_486_b_%28noirlab2110c%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "matched_query": "venus surface atmosphere render",
+      "license_name": "Wikimedia Commons (Check Attribution)",
+      "commercial_allowed": true,
+      "checksum_sha256": "bcb4e972b41258a25f1c383563e502286a0c5eea40e967e20f5c55078ce0687e",
+      "local_path": "clips\\scene_01.jpg",
+      "fetched_at": "2026-11-26T07:16:18.128255+00:00"
+    },
+    {
+      "scene_index": 2,
+      "source_provider": "nasa",
+      "source_url": "http://images-assets.nasa.gov/video/ksc_071005_114_hire-12/ksc_071005_114_hire-12~mobile.mp4",
+      "matched_query": "extreme pressure",
+      "license_name": "NASA Public Domain (No Copyright)",
+      "commercial_allowed": true,
+      "checksum_sha256": "825320a344729df8eed521559c22889d6d33378b173cfcfbf5ad9c465ea22808",
+      "local_path": "clips\\scene_02.mp4",
+      "fetched_at": "2026-11-26T07:16:28.122731+00:00"
+    },
+    {
+      "scene_index": 3,
+      "source_provider": "wikimedia",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Webb_finds_water_vapor%2C_but_from_a_rocky_planet_or_its_star%3F_%28GJ486b%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "matched_query": "scorching heat planetary surface",
+      "license_name": "Wikimedia Commons (Check Attribution)",
+      "commercial_allowed": true,
+      "checksum_sha256": "d028470c90929cba095ef7bb58eb9a8617a1a85e181c57554b398f210b543be7",
+      "local_path": "clips\\scene_03.jpg",
+      "fetched_at": "2026-11-26T07:16:33.948322+00:00"
+    },
+    {
+      "scene_index": 4,
+      "source_provider": "nasa",
+      "source_url": "http://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001952/GSFC_20171208_Archive_e001952~orig.jpg",
+      "matched_query": "thermal incineration",
+      "license_name": "NASA Public Domain (No Copyright)",
+      "commercial_allowed": true,
+      "checksum_sha256": "c783aa722f665de87d408892c63497de4ab55c5b5c78dcf5ad23f9b1ef288083",
+      "local_path": "clips\\scene_04.jpg",
+      "fetched_at": "2026-11-26T07:16:48.472188+00:00"
+    },
+    {
+      "scene_index": 5,
+      "source_provider": "wikimedia",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/6/68/The_transit_of_Venus_%281874%29_%2814580431758%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "matched_query": "planet venus space view render",
+      "license_name": "Wikimedia Commons (Check Attribution)",
+      "commercial_allowed": true,
+      "checksum_sha256": "5635ae4414a55c99134fe55f18c0bcbf62de6c8059c681962dea6fbb225d4a43",
+      "local_path": "clips\\scene_05.jpg",
+      "fetched_at": "2026-11-26T07:16:52.790748+00:00"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "job_id": "batch_20_false_vacuum_decay",
+  "assets": [
+    {
+      "scene_index": 1,
+      "source_provider": "wikimedia",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/0/00/QiskitBlocks_Minetest_q_command_dirac_rangle_space_vert.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "matched_query": "quantum space texture",
+      "license_name": "Wikimedia Commons (Check Attribution)",
+      "commercial_allowed": true,
+      "checksum_sha256": "65ef17354ee02753d6fc6ade9c1ad38d256e05ada61067535f691eec979e8d6a",
+      "local_path": "clips\\scene_01.png",
+      "fetched_at": "2026-11-26T07:48:54.415840+00:00"
+    },
+    {
+      "scene_index": 2,
+      "source_provider": "wikimedia",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Screenshot_JCMsuite.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "matched_query": "quantum field simulation",
+      "license_name": "Wikimedia Commons (Check Attribution)",
+      "commercial_allowed": true,
+      "checksum_sha256": "890dc753ef42decc399f0f0eeb70c8b4f2b5b1afe9f4a6bbe0d853dbebca8ae4",
+      "local_path": "clips\\scene_02.png",
+      "fetched_at": "2026-11-26T07:48:59.151885+00:00"
+    },
+    {
+      "scene_index": 3,
+      "source_provider": "nasa",
+      "source_url": "http://images-assets.nasa.gov/video/GSFC_20190319_Fermi_m13156_Pulsar/GSFC_20190319_Fermi_m13156_Pulsar~small.mp4",
+      "matched_query": "expanding energy wave space",
+      "license_name": "NASA Public Domain (No Copyright)",
+      "commercial_allowed": true,
+      "checksum_sha256": "9db07b266587df5ebb1f8adee2f8ccc4a11eb072884ac21f715ab5723a32a367",
+      "local_path": "clips\\scene_03.mp4",
+      "fetched_at": "2026-11-26T07:49:08.015815+00:00"
+    },
+    {
+      "scene_index": 4,
+      "source_provider": "wikimedia",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Schematic_diagram_of_Nevill_Mott%27s_model_for_alpha_particle_excitation_of_bubbles_in_a_cloud_chamber.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "matched_query": "quantum bubble that",
+      "license_name": "Wikimedia Commons (Check Attribution)",
+      "commercial_allowed": true,
+      "checksum_sha256": "96e6998a6d5e3e699e5b13b1af9d99161af6894ff32860011344887cf794e748",
+      "local_path": "clips\\scene_04.png",
+      "fetched_at": "2026-11-26T07:49:17.545076+00:00"
+    },
+    {
+      "scene_index": 5,
+      "source_provider": "nasa",
+      "source_url": "http://images-assets.nasa.gov/image/GSFC_20171208_Archive_e002105/GSFC_20171208_Archive_e002105~orig.jpg",
+      "matched_query": "dark universe fading stars",
+      "license_name": "NASA Public Domain (No Copyright)",
+      "commercial_allowed": true,
+      "checksum_sha256": "6bb8247949094055dc799422d2e18447eae3d510c860da810cca3341d9f99cba",
+      "local_path": "clips\\scene_05.jpg",
+      "fetched_at": "2026-11-26T07:49:22.060242+00:00"
+    }
+  ]
+}

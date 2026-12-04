@@ -1,0 +1,9 @@
+{
+  "job_id": "batch_20_false_vacuum_decay",
+  "decision": "PASS",
+  "score": 100,
+  "reasons": [],
+  "script_hash": "d16857fd244104fec7b62a68131d5695ac1332e95eca9d231c2897a25acfa675",
+  "render_hash": "cbdd07c316cb0830b6ea8a9c5d6d616f57700e13a45499797ae2394ebaf55da3",
+  "fallback_detected": false
+}

@@ -1,0 +1,9 @@
+{
+  "job_id": "sci_29_europa_subsurface_ocean",
+  "decision": "PASS",
+  "score": 100,
+  "reasons": [],
+  "script_hash": "9e7ee5e06cad3465dde15a5606cf29838ad766684ae1b8a5add65715e4b0d60a",
+  "render_hash": "995a9f50876739a3baa32e21ce31fb242596a2e88668930ae39deb710a33e317",
+  "fallback_detected": false
+}

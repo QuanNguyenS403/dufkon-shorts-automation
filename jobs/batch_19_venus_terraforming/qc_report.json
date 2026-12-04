@@ -1,0 +1,9 @@
+{
+  "job_id": "batch_19_venus_terraforming",
+  "decision": "PASS",
+  "score": 100,
+  "reasons": [],
+  "script_hash": "0f3b9061552a18d7fbb4ed194b8f8cba55faba69597af22d3510790cd4c88c4e",
+  "render_hash": "fdb300a42014138c8656c610915ea58ed1dd75a6cf628571a51a92e2dd94c627",
+  "fallback_detected": false
+}

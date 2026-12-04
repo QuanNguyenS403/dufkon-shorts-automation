@@ -1,0 +1,9 @@
+{
+  "job_id": "sci_26_carrington_solar_superflare",
+  "decision": "PASS",
+  "score": 100,
+  "reasons": [],
+  "script_hash": "658fa05217992d8a335124217ce2f5d24cc82ef29fb5dd39e8e4e097e9967ee5",
+  "render_hash": "ccb94bd3685bfc4ddbc89a74b4c82fa5e248249a36c2c38fede4c46aa0cc9d3f",
+  "fallback_detected": false
+}

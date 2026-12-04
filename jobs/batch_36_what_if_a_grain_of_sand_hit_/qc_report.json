@@ -1,0 +1,9 @@
+{
+  "job_id": "batch_36_what_if_a_grain_of_sand_hit_",
+  "decision": "PASS",
+  "score": 100,
+  "reasons": [],
+  "script_hash": "6ce149eed9600d1d17bbbc5d799d68f7ae94863017410349b165e8abb41c80a2",
+  "render_hash": "f11959c409307168fdd8ecfa57e3ad5f66a274f4255903fb5645fbed13a354aa",
+  "fallback_detected": false
+}

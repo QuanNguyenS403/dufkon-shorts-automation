@@ -44,6 +44,7 @@ from schedule_batch import (  # noqa: E402
     schedule_and_upload_immediately,
     sync_production_ledger,
 )
+from googleapiclient.errors import HttpError  # noqa: E402
 from upload_video import YouTubeUploadLimitError  # noqa: E402
 from youtube_auth import load_policy  # noqa: E402
 
@@ -528,10 +529,28 @@ def _set_upload_cooldown(hours: int = 12) -> None:
         pass
 
 
+def _is_upload_limit_error(exc: Exception) -> bool:
+    """Return True when exc represents YouTube API daily uploadLimitExceeded/quotaExceeded."""
+    if isinstance(exc, YouTubeUploadLimitError):
+        return True
+    if isinstance(exc, HttpError):
+        raw_status = getattr(getattr(exc, "resp", None), "status", None)
+        try:
+            status = int(raw_status) if raw_status is not None else None
+        except (TypeError, ValueError):
+            status = None
+        content = getattr(exc, "content", b"")
+        content_text = content.decode("utf-8", errors="ignore") if isinstance(content, (bytes, bytearray)) else str(content)
+        err_text = f"{exc}\n{content_text}"
+        if status in (400, 403) and ("uploadLimitExceeded" in err_text or "quotaExceeded" in err_text):
+            return True
+    return False
+
+
 def sweep_unscheduled_ready_outputs(
     dry_run: bool = False,
     min_delay: int = 120,
-    limit: int = 3,
+    limit: int = 2,
 ) -> tuple[int, bool]:
     """Immediately upload & schedule any already-rendered Short MP4 that passes QC and lacks a receipt.
 
@@ -553,10 +572,12 @@ def sweep_unscheduled_ready_outputs(
             print(f"⚡ [Zero-Orphan Sweep] Found rendered MP4 without YouTube schedule: {final_mp4.name}")
             try:
                 receipt = schedule_and_upload_immediately(job_path=job_path, final_mp4=final_mp4, dry_run=dry_run)
-            except YouTubeUploadLimitError as exc:
-                log_daemon(f"⏸️ [YouTube Daily Limit] Sweep paused until next day: {exc}")
-                _set_upload_cooldown(hours=12)
-                return scheduled, True
+            except (YouTubeUploadLimitError, HttpError) as exc:
+                if _is_upload_limit_error(exc):
+                    log_daemon(f"⏸️ [YouTube Daily Limit] Sweep paused until next day (pending MP4 kept): {exc}")
+                    _set_upload_cooldown(hours=12)
+                    return scheduled, True
+                raise
             if receipt and receipt.get("video_id"):
                 scheduled += 1
                 if not dry_run and scheduled < limit:
@@ -566,7 +587,7 @@ def sweep_unscheduled_ready_outputs(
 
 def run_producer_cycle(
     target_buffer_days: int = 7,
-    batch_limit: int = 3,
+    batch_limit: int = 2,
     dry_run: bool = False,
     bgm_path: Path | None = None,
     preferred_niche: str = "auto",
@@ -643,11 +664,19 @@ def run_producer_cycle(
                 if idx + 1 < to_produce and not dry_run:
                     log_daemon(f"⏳ Cooling down for {min_delay}s per YouTube API rate limit...")
                     time.sleep(min_delay)
-        except YouTubeUploadLimitError as exc:
-            release_job_lease(job_id, stage="produce", owner=worker_id, last_error="YouTube daily upload limit reached")
-            log_daemon(f"⏸️ [YouTube Daily Limit] Deferring {job_id} and remaining uploads to next day: {exc}")
-            _set_upload_cooldown(hours=12)
-            break
+        except (YouTubeUploadLimitError, HttpError) as exc:
+            if _is_upload_limit_error(exc):
+                release_job_lease(job_id, stage="produce", owner=worker_id, last_error="YouTube daily upload limit reached")
+                log_daemon(f"⏸️ [YouTube Daily Limit] Deferring {job_id} (rendered video kept pending) and stopping uploads for today: {exc}")
+                _set_upload_cooldown(hours=12)
+                break
+            errors += 1
+            release_job_lease(job_id, stage="produce", owner=worker_id, last_error=str(exc))
+            log_daemon(f"❌ Error producing {job_id}: {exc}")
+            import traceback
+
+            traceback.print_exc()
+            continue
         except Exception as exc:
             errors += 1
             release_job_lease(job_id, stage="produce", owner=worker_id, last_error=str(exc))
@@ -666,7 +695,7 @@ def run_producer_cycle(
 def main() -> None:
     parser = argparse.ArgumentParser(description="Continuous YouTube Shorts automated production loop.")
     parser.add_argument("--target-buffer-days", type=int, default=7, help="Minimum days of scheduled buffer")
-    parser.add_argument("--batch-limit", type=int, default=3, help="Max videos to produce per cycle")
+    parser.add_argument("--batch-limit", type=int, default=2, help="Max videos to produce per cycle (safe default: 2)")
     parser.add_argument(
         "--niche",
         choices=["auto", "extreme_science", "ancient_history_mythology"],

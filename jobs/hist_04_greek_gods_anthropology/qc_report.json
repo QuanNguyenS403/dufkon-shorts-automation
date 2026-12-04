@@ -1,0 +1,9 @@
+{
+  "job_id": "hist_04_greek_gods_anthropology",
+  "decision": "PASS",
+  "score": 100,
+  "reasons": [],
+  "script_hash": "b6ac08fb38932bc3a94cc6365f55d286289770ec0a767b7f7eb4ec8356cb67a5",
+  "render_hash": "94fc1b72cea38eb07b3aa90813e8a8e4f4d05cf09004b7086cf675d8c2adb64c",
+  "fallback_detected": false
+}

@@ -1,0 +1,60 @@
+{
+  "job_id": "batch_24_antimatter_gram",
+  "assets": [
+    {
+      "scene_index": 1,
+      "source_provider": "wikimedia",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Colon_Street-Osme%C3%B1a_Boulevard_WB_drone_night_%28Cebu_City%3B_01-16-2026%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "matched_query": "city street aerial night",
+      "license_name": "Wikimedia Commons (Check Attribution)",
+      "commercial_allowed": true,
+      "checksum_sha256": "5f049dfb2ad0867641d17a3357ab8f0a8103cd193fc20914ce13a0a5b3ee614c",
+      "local_path": "clips\\scene_01.jpg",
+      "fetched_at": "2026-11-26T08:35:30.365636+00:00"
+    },
+    {
+      "scene_index": 2,
+      "source_provider": "nasa",
+      "source_url": "http://images-assets.nasa.gov/video/ksc_062504_acomet/ksc_062504_acomet~mobile.mp4",
+      "matched_query": "particle collision",
+      "license_name": "NASA Public Domain (No Copyright)",
+      "commercial_allowed": true,
+      "checksum_sha256": "613f17a697d39bbe90b0950fb3be1f05ec7c1d1c5206cb713bcb0bf677530c96",
+      "local_path": "clips\\scene_02.mp4",
+      "fetched_at": "2026-11-26T08:35:40.362934+00:00"
+    },
+    {
+      "scene_index": 3,
+      "source_provider": "wikimedia",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Animation_still_sequence_%28heic0515e%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "matched_query": "nuclear explosion shockwave",
+      "license_name": "Wikimedia Commons (Check Attribution)",
+      "commercial_allowed": true,
+      "checksum_sha256": "121f72eb190b05e3774c41c6f02ea2c072e974bd6f4ea43fb32f90513ed6968d",
+      "local_path": "clips\\scene_03.jpg",
+      "fetched_at": "2026-11-26T08:35:45.241367+00:00"
+    },
+    {
+      "scene_index": 4,
+      "source_provider": "nasa",
+      "source_url": "http://images-assets.nasa.gov/image/PIA15953/PIA15953~orig.jpg",
+      "matched_query": "molten metal",
+      "license_name": "NASA Public Domain (No Copyright)",
+      "commercial_allowed": true,
+      "checksum_sha256": "e7ec70f0109bd6b9c61c947885fe42b568147129be02dd223174c051a3193be4",
+      "local_path": "clips\\scene_04.jpg",
+      "fetched_at": "2026-11-26T08:35:51.505761+00:00"
+    },
+    {
+      "scene_index": 5,
+      "source_provider": "wikimedia",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Table_chamber_GWMorley.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "matched_query": "physics laboratory laser chamber",
+      "license_name": "Wikimedia Commons (Check Attribution)",
+      "commercial_allowed": true,
+      "checksum_sha256": "9cb08bf6bd25d7c5aa23503fbabf107aaf321945d9d3eb09aaa951192bd12d64",
+      "local_path": "clips\\scene_05.jpg",
+      "fetched_at": "2026-11-26T08:35:57.945028+00:00"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "job_id": "hist_03_polychrome_greek_statues",
+  "decision": "PASS",
+  "score": 100,
+  "reasons": [],
+  "script_hash": "ef1143db41210b52da452defef7350573381ad91ee6653ca388a25c4fd84ba13",
+  "render_hash": "c43bcf91615faa570813dae6420d6726587126904def6c80b0d52621c76d9fc8",
+  "fallback_detected": false
+}

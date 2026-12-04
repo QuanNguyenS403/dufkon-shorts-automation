@@ -1,0 +1,60 @@
+{
+  "job_id": "sci_29_europa_subsurface_ocean",
+  "assets": [
+    {
+      "scene_index": 1,
+      "source_provider": "nasa",
+      "source_url": "http://images-assets.nasa.gov/video/JPL-20240827-CLIPPRf-0001-Meet Europa Clipper Solar Array Wings/JPL-20240827-CLIPPRf-0001-Meet Europa Clipper Solar Array Wings~small.mp4",
+      "matched_query": "Europa ice crust space",
+      "license_name": "NASA Public Domain (No Copyright)",
+      "commercial_allowed": true,
+      "checksum_sha256": "2477f711af89ed754b7e499ccbb6a160000c664e0bb595278875ef366306eff2",
+      "local_path": "clips\\scene_01.mp4",
+      "fetched_at": "2026-12-03T23:33:43.209272+00:00"
+    },
+    {
+      "scene_index": 2,
+      "source_provider": "nasa",
+      "source_url": "http://images-assets.nasa.gov/image/KSC-99pp1036/KSC-99pp1036~orig.jpg",
+      "matched_query": "underwater ocean depth",
+      "license_name": "NASA Public Domain (No Copyright)",
+      "commercial_allowed": true,
+      "checksum_sha256": "57f07693fddf775fb624d6ab4f33d856f42415213ba2fd625e1ebf8cc6ae566b",
+      "local_path": "clips\\scene_02.jpg",
+      "fetched_at": "2026-12-03T23:33:47.777558+00:00"
+    },
+    {
+      "scene_index": 3,
+      "source_provider": "nasa",
+      "source_url": "http://images-assets.nasa.gov/image/PIA26491/PIA26491~orig.jpg",
+      "matched_query": "deep sea pressure",
+      "license_name": "NASA Public Domain (No Copyright)",
+      "commercial_allowed": true,
+      "checksum_sha256": "d55423255937a91dad2b397d0556f53bb6b14d93447f37b11668790545c1b953",
+      "local_path": "clips\\scene_03.jpg",
+      "fetched_at": "2026-12-03T23:33:52.093814+00:00"
+    },
+    {
+      "scene_index": 4,
+      "source_provider": "wikimedia",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/A_mussel%27s_life_around_deep-sea_hydrothermal_vents.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "matched_query": "hydrothermal vents deep sea",
+      "license_name": "Wikimedia Commons (Check Attribution)",
+      "commercial_allowed": true,
+      "checksum_sha256": "fa1e5bb9572a50d141c57daac87b3036c8bd6632198e1a31ae268301484243d9",
+      "local_path": "clips\\scene_04.jpg",
+      "fetched_at": "2026-12-03T23:33:57.880587+00:00"
+    },
+    {
+      "scene_index": 5,
+      "source_provider": "wikimedia",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Black_Pit_Spring_%2810_August_2011%29_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "matched_query": "extremophile bacteria",
+      "license_name": "Wikimedia Commons (Check Attribution)",
+      "commercial_allowed": true,
+      "checksum_sha256": "f43be907072154bf29d89bbf19552e443b5a5bb8b0b6650fd39e0410664b4d46",
+      "local_path": "clips\\scene_05.jpg",
+      "fetched_at": "2026-12-03T23:35:27.185006+00:00"
+    }
+  ]
+}

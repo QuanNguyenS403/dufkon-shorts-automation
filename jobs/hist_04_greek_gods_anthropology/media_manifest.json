@@ -1,0 +1,60 @@
+{
+  "job_id": "hist_04_greek_gods_anthropology",
+  "assets": [
+    {
+      "scene_index": 1,
+      "source_provider": "wikimedia",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Cleopatra_VII%2C_marble%2C_Vatican_Museums%2C_Pius-Clementine_Museum%2C_Room_of_the_Greek_Cross.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "matched_query": "Greek statue museum",
+      "license_name": "Wikimedia Commons (Check Attribution)",
+      "commercial_allowed": true,
+      "checksum_sha256": "fd47604c30b77a064eca5cc4748bf12bd772ce95aa310d3298bb2f8bcbceea29",
+      "local_path": "clips\\scene_01.jpg",
+      "fetched_at": "2026-12-03T12:30:41.057728+00:00"
+    },
+    {
+      "scene_index": 2,
+      "source_provider": "wikimedia",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/%28Venice%29_Ancient_Roman_busts_in_the_Museo_archeologico_nazionale_-_Female_little_bust_-_Greek_work_4th_century_BC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "matched_query": "Roman marble bust",
+      "license_name": "Wikimedia Commons (Check Attribution)",
+      "commercial_allowed": true,
+      "checksum_sha256": "ffe7825a75b0f8efce4b3369bd5ddb87b19f3f63a7eb495a387747cac21efc8d",
+      "local_path": "clips\\scene_02.jpg",
+      "fetched_at": "2026-12-03T12:30:49.034843+00:00"
+    },
+    {
+      "scene_index": 3,
+      "source_provider": "wikimedia",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Acropolis_Parthenon_Athens_Greece.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "matched_query": "Parthenon Athens",
+      "license_name": "Wikimedia Commons (Check Attribution)",
+      "commercial_allowed": true,
+      "checksum_sha256": "757ead809b536db77804084b2283a6d608213dff6d9e34aa2d688ff3a7dc97ab",
+      "local_path": "clips\\scene_03.jpg",
+      "fetched_at": "2026-12-03T12:30:51.310944+00:00"
+    },
+    {
+      "scene_index": 4,
+      "source_provider": "wikimedia",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Karnak_Temple_Complex%2C_Egypt01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "matched_query": "ancient Egypt temple",
+      "license_name": "Wikimedia Commons (Check Attribution)",
+      "commercial_allowed": true,
+      "checksum_sha256": "0f8a2f7e6d9861354611e489be906e8dd467d6cef93b10411f167a9ab46da982",
+      "local_path": "clips\\scene_04.jpg",
+      "fetched_at": "2026-12-03T12:30:52.820042+00:00"
+    },
+    {
+      "scene_index": 5,
+      "source_provider": "wikimedia",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Ancient_Sparta_ruins_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "matched_query": "ancient Greece ruins",
+      "license_name": "Wikimedia Commons (Check Attribution)",
+      "commercial_allowed": true,
+      "checksum_sha256": "cd2bae1a031b6a69d77b706aa7340d629b5facbce51c9bc045b82da2c44bd4a8",
+      "local_path": "clips\\scene_05.jpg",
+      "fetched_at": "2026-12-03T12:30:54.985606+00:00"
+    }
+  ]
+}

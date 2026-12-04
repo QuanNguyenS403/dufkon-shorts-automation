@@ -1,0 +1,60 @@
+{
+  "job_id": "batch_23_earth_rings_saturn",
+  "assets": [
+    {
+      "scene_index": 1,
+      "source_provider": "nasa",
+      "source_url": "http://images-assets.nasa.gov/video/ksc_020105_why_jpl/ksc_020105_why_jpl~mobile.mp4",
+      "matched_query": "Earth from space Saturn rings",
+      "license_name": "NASA Public Domain (No Copyright)",
+      "commercial_allowed": true,
+      "checksum_sha256": "33284139ed35da4e7b3f822f621547f93d192ba4c783b1d40a5794e967f02e9c",
+      "local_path": "clips\\scene_01.mp4",
+      "fetched_at": "2026-11-26T08:28:28.879800+00:00"
+    },
+    {
+      "scene_index": 2,
+      "source_provider": "nasa",
+      "source_url": "http://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001871/GSFC_20171208_Archive_e001871~orig.jpg",
+      "matched_query": "night sky glowing rings",
+      "license_name": "NASA Public Domain (No Copyright)",
+      "commercial_allowed": true,
+      "checksum_sha256": "8eeb73caecf531cc9ca53614a704d64fb13a14a836e3726fbd319d427ed0ddb1",
+      "local_path": "clips\\scene_02.jpg",
+      "fetched_at": "2026-11-26T08:28:32.724605+00:00"
+    },
+    {
+      "scene_index": 3,
+      "source_provider": "nasa",
+      "source_url": "http://images-assets.nasa.gov/video/A Spacecraft Changes Parking Spots at the Space Station on This Week @NASA – May 12, 2023/A Spacecraft Changes Parking Spots at the Space Station on This Week @NASA – May 12, 2023~small.mp4",
+      "matched_query": "asteroid debris orbit",
+      "license_name": "NASA Public Domain (No Copyright)",
+      "commercial_allowed": true,
+      "checksum_sha256": "476b98f80a2d4bda8430197b3d51f024ff68b3a2ed3380e78dbbb56278858dd2",
+      "local_path": "clips\\scene_03.mp4",
+      "fetched_at": "2026-11-26T08:28:40.830208+00:00"
+    },
+    {
+      "scene_index": 4,
+      "source_provider": "wikimedia",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Stunning_Lyrids_Over_Earth_at_Night.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "matched_query": "meteor shower city night",
+      "license_name": "Wikimedia Commons (Check Attribution)",
+      "commercial_allowed": true,
+      "checksum_sha256": "456e56e1303268bf33f4fcf81d19f9d074777037eb07c91e3b5203be5aaa9e42",
+      "local_path": "clips\\scene_04.jpg",
+      "fetched_at": "2026-11-26T08:28:45.292362+00:00"
+    },
+    {
+      "scene_index": 5,
+      "source_provider": "nasa",
+      "source_url": "http://images-assets.nasa.gov/video/GSFC_20180927_EPIC_m13056_Products/GSFC_20180927_EPIC_m13056_Products~small.mp4",
+      "matched_query": "epic planet",
+      "license_name": "NASA Public Domain (No Copyright)",
+      "commercial_allowed": true,
+      "checksum_sha256": "d832f78d324630e617075eb2b1399771712ac82dc3b3a40b5010333ea94d9686",
+      "local_path": "clips\\scene_05.mp4",
+      "fetched_at": "2026-11-26T08:28:55.622340+00:00"
+    }
+  ]
+}

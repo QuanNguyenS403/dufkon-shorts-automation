@@ -18,6 +18,7 @@ if hasattr(subprocess, "CREATE_NO_WINDOW") and not getattr(subprocess.run, "_no_
     _run_no_window._no_window = True
     subprocess.run = _run_no_window
 import sys
+import time
 from pathlib import Path
 from typing import Any
 
@@ -37,6 +38,58 @@ TARGET_FPS = 30
 IMAGE_EXTS = {".jpg", ".jpeg", ".png", ".webp"}
 VIDEO_EXTS = {".mp4", ".mov", ".mkv", ".webm"}
 AUTO_TRANSITIONS = ["smoothleft", "zoomin", "dissolve", "wipeup", "circleopen"]
+FFMPEG_THREADS = "2"
+FFMPEG_INTERRUPTED_CODES = {3221225786, -1073741510}
+
+
+def _cleanup_paths(paths: list[Path] | None) -> None:
+    """Remove partial/temporary output files after an FFmpeg failure."""
+    for p in paths or []:
+        try:
+            p.unlink(missing_ok=True)
+        except Exception:
+            pass
+
+
+def _run_ffmpeg(
+    cmd: list[str],
+    *,
+    cwd: Path | None = None,
+    temp_outputs: list[Path] | None = None,
+    check: bool = True,
+) -> subprocess.CompletedProcess[str]:
+    """Run FFmpeg with -threads 2, temp cleanup on error, and 1 retry on exit 3221225786."""
+    run_cmd = list(cmd)
+    if (
+        run_cmd
+        and run_cmd[0] == "ffmpeg"
+        and "-threads" not in run_cmd
+        and len(run_cmd) >= 2
+        and run_cmd[-1] != "-"
+    ):
+        run_cmd = [*run_cmd[:-1], "-threads", FFMPEG_THREADS, run_cmd[-1]]
+
+    for attempt in range(2):
+        try:
+            return subprocess.run(
+                run_cmd,
+                cwd=str(cwd) if cwd else None,
+                capture_output=True,
+                text=True,
+                check=check,
+            )
+        except subprocess.CalledProcessError as exc:
+            _cleanup_paths(temp_outputs)
+            code_u32 = exc.returncode & 0xFFFFFFFF
+            if attempt == 0 and (exc.returncode in FFMPEG_INTERRUPTED_CODES or code_u32 == 3221225786):
+                print(
+                    f"[FFmpeg Retry 1/1] Process interrupted (exit {code_u32}); "
+                    "cleaned temp files and retrying with -threads 2..."
+                )
+                time.sleep(2.0)
+                continue
+            raise
+    raise RuntimeError("Unreachable FFmpeg retry state")
 
 
 def resolve_scene_media(job_dir: Path, clip_rel: str) -> Path | None:
@@ -143,7 +196,7 @@ def normalize_scene_clip(
             "yuv420p",
             str(dst_clip),
         ]
-        subprocess.run(cmd, capture_output=True, check=True)
+        _run_ffmpeg(cmd, temp_outputs=[dst_clip])
         return
 
     info = probe_video(src_media)
@@ -185,7 +238,7 @@ def normalize_scene_clip(
             str(dst_clip),
         ]
     )
-    subprocess.run(cmd, capture_output=True, check=True)
+    _run_ffmpeg(cmd, temp_outputs=[dst_clip])
 
 
 def select_presenter_clip(
@@ -267,7 +320,7 @@ def render_presenter_segment(
 
     max_seek = max(0.5, info.duration - 1.0)
     loop_seek = (idx_pos * 1.1) % max_seek
-    subprocess.run(
+    _run_ffmpeg(
         [
             "ffmpeg",
             "-y",
@@ -294,8 +347,7 @@ def render_presenter_segment(
             "yuv420p",
             str(seg_path),
         ],
-        capture_output=True,
-        check=True,
+        temp_outputs=[seg_path],
     )
     return seg_path
 
@@ -311,10 +363,9 @@ def stitch_with_xfade(
     if len(norm_clips) == 1 or trans_dur <= 0:
         concat_txt = dst_video.parent / "video_concat.txt"
         concat_txt.write_text("".join(f"file '{p.name}'\n" for p in norm_clips), encoding="utf-8")
-        subprocess.run(
+        _run_ffmpeg(
             ["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", str(concat_txt), "-c", "copy", str(dst_video)],
-            capture_output=True,
-            check=True,
+            temp_outputs=[dst_video],
         )
         return
 
@@ -338,7 +389,7 @@ def stitch_with_xfade(
         prev_label = out_label
         cum_dur += scene_durations[idx]
 
-    subprocess.run(
+    _run_ffmpeg(
         [
             "ffmpeg",
             "-y",
@@ -359,8 +410,7 @@ def stitch_with_xfade(
             "yuv420p",
             str(dst_video),
         ],
-        capture_output=True,
-        check=True,
+        temp_outputs=[dst_video],
     )
 
 
@@ -465,7 +515,7 @@ def assemble_short(
             pres_src = select_presenter_clip(speaker, presenters_dir, pair_mode=pair_mode)
             bot_clip = build_dir / f"presenter_scene_{idx:02d}.mp4"
             render_presenter_segment(pres_src, bot_clip, clip_dur, speaker=speaker, idx_pos=idx_pos)
-            subprocess.run(
+            _run_ffmpeg(
                 [
                     "ffmpeg",
                     "-y",
@@ -490,8 +540,7 @@ def assemble_short(
                     "yuv420p",
                     str(norm_clip),
                 ],
-                capture_output=True,
-                check=True,
+                temp_outputs=[norm_clip],
             )
         else:
             normalize_scene_clip(
@@ -511,7 +560,7 @@ def assemble_short(
     voiceover_wav = job_dir / str(timeline["voiceover_file"])
     bed_wav = build_dir / "ambient_bed.wav"
     if bgm_path and bgm_path.exists():
-        subprocess.run(
+        _run_ffmpeg(
             [
                 "ffmpeg",
                 "-y",
@@ -529,8 +578,7 @@ def assemble_short(
                 "pcm_s16le",
                 str(bed_wav),
             ],
-            capture_output=True,
-            check=True,
+            temp_outputs=[bed_wav],
         )
     else:
         synthesize_ambient_bed(total_dur, bed_wav)
@@ -592,7 +640,7 @@ def assemble_short(
             "1:a:0",
         ]
 
-    render_threads = str(min(4, max(2, (os.cpu_count() or 4) // 2)))
+    render_threads = FFMPEG_THREADS
     tmp_final_mp4 = final_mp4.with_suffix(".part.mp4")
     tmp_final_mp4.unlink(missing_ok=True)
     cmd.extend(
@@ -624,10 +672,10 @@ def assemble_short(
         ]
     )
     try:
-        subprocess.run(cmd, cwd=str(job_dir), capture_output=True, text=True, check=True)
+        _run_ffmpeg(cmd, cwd=job_dir, temp_outputs=[tmp_final_mp4])
         tmp_final_mp4.replace(final_mp4)
     except subprocess.CalledProcessError as exc:
-        tmp_final_mp4.unlink(missing_ok=True)
+        _cleanup_paths([tmp_final_mp4])
         err_tail = (exc.stderr or "")[-600:]
         raise RuntimeError(f"FFmpeg assembly failed (exit {exc.returncode}): {err_tail}") from exc
 

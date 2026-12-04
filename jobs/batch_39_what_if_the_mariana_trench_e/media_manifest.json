@@ -1,0 +1,60 @@
+{
+  "job_id": "batch_39_what_if_the_mariana_trench_e",
+  "assets": [
+    {
+      "scene_index": 1,
+      "source_provider": "nasa",
+      "source_url": "http://images-assets.nasa.gov/image/iss025e014038/iss025e014038~orig.jpg",
+      "matched_query": "ocean trench",
+      "license_name": "NASA Public Domain (No Copyright)",
+      "commercial_allowed": true,
+      "checksum_sha256": "14edb0b48f5fc4a15244fef4cf2d51563e09a1fbb2fff70aecc4756ab0141c92",
+      "local_path": "clips\\scene_01.jpg",
+      "fetched_at": "2026-11-28T19:03:03.427770+00:00"
+    },
+    {
+      "scene_index": 2,
+      "source_provider": "nasa",
+      "source_url": "http://images-assets.nasa.gov/image/PIA25889/PIA25889~orig.jpg",
+      "matched_query": "earth interior cross section",
+      "license_name": "NASA Public Domain (No Copyright)",
+      "commercial_allowed": true,
+      "checksum_sha256": "c1cd7fb1fcf297cae7e4bc08830fbd85b69db8b7b4cbc3b3f39879214162f9c3",
+      "local_path": "clips\\scene_02.jpg",
+      "fetched_at": "2026-11-28T19:03:08.165383+00:00"
+    },
+    {
+      "scene_index": 3,
+      "source_provider": "nasa",
+      "source_url": "http://images-assets.nasa.gov/image/iss066e117997/iss066e117997~orig.jpg",
+      "matched_query": "underwater volcano eruption",
+      "license_name": "NASA Public Domain (No Copyright)",
+      "commercial_allowed": true,
+      "checksum_sha256": "1863907e6b02e15ef3f3e5e172292c9cc4611b13d5d21b7ce9dc278b0d466a5a",
+      "local_path": "clips\\scene_03.jpg",
+      "fetched_at": "2026-11-28T19:03:14.643221+00:00"
+    },
+    {
+      "scene_index": 4,
+      "source_provider": "nasa",
+      "source_url": "http://images-assets.nasa.gov/video/GSFC_20180322_GPM_m12897_LandslidesLHASA/GSFC_20180322_GPM_m12897_LandslidesLHASA~small.mp4",
+      "matched_query": "global volcanic eruption space",
+      "license_name": "NASA Public Domain (No Copyright)",
+      "commercial_allowed": true,
+      "checksum_sha256": "215aefd48fd32c3513501a1c7ffe9c4f508f1616c4b2f96fcfb7b3a9cb3d48e9",
+      "local_path": "clips\\scene_04.mp4",
+      "fetched_at": "2026-11-28T19:03:25.166958+00:00"
+    },
+    {
+      "scene_index": 5,
+      "source_provider": "nasa",
+      "source_url": "http://images-assets.nasa.gov/video/ksc_112304_shuttle_home/ksc_112304_shuttle_home~mobile.mp4",
+      "matched_query": "dried ocean",
+      "license_name": "NASA Public Domain (No Copyright)",
+      "commercial_allowed": true,
+      "checksum_sha256": "92fce5a1f260251f09600f82508599a1532e965ce9d8600633e7a512ce9ddb6b",
+      "local_path": "clips\\scene_05.mp4",
+      "fetched_at": "2026-11-28T19:03:36.359296+00:00"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "job_id": "hist_02_tutankhamun_ct_scan",
+  "decision": "PASS",
+  "score": 100,
+  "reasons": [],
+  "script_hash": "a0c8c8868edad08bd2aff07bbef05a1bdc4a076269c49ad23e6774c3c38c2429",
+  "render_hash": "2cb38e65228e5af59428d49a84e9925d599dba14d8d5aad05f4741baeeb2b9cb",
+  "fallback_detected": false
+}

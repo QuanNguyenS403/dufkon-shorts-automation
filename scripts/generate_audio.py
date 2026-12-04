@@ -165,8 +165,8 @@ async def synthesize_scene(
 
     # Offline Windows System.Speech fallback so production never stalls when Edge-TTS is unreachable
     print(f"[TTS Fallback] Edge-TTS failed ({last_err}); switching to offline Windows System.Speech...")
+    tmp_wav = out_mp3.with_suffix(".offline.wav")
     try:
-        tmp_wav = out_mp3.with_suffix(".offline.wav")
         safe_text = text.replace("'", "''")
         ps_cmd = (
             "Add-Type -AssemblyName System.Speech; "
@@ -177,16 +177,17 @@ async def synthesize_scene(
         )
         subprocess.run(["powershell", "-NoProfile", "-Command", ps_cmd], capture_output=True, check=True)
         subprocess.run(
-            ["ffmpeg", "-y", "-i", str(tmp_wav), "-c:a", "libmp3lame", "-q:a", "2", str(out_mp3)],
+            ["ffmpeg", "-y", "-i", str(tmp_wav), "-threads", "2", "-c:a", "libmp3lame", "-q:a", "2", str(out_mp3)],
             capture_output=True,
             check=True,
         )
-        tmp_wav.unlink(missing_ok=True)
         actual_duration = probe_duration(out_mp3)
         if actual_duration > 0.05:
             return actual_duration, build_fallback_word_events(text, actual_duration)
     except Exception as fb_exc:
         print(f"[TTS Fallback Error] Offline System.Speech failed: {fb_exc}")
+    finally:
+        tmp_wav.unlink(missing_ok=True)
 
     raise RuntimeError(f"edge-tts failed after {max_retries} attempts: {last_err}") from last_err
 

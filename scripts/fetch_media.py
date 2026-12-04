@@ -42,11 +42,11 @@ def _get_http_session() -> requests.Session:
     if _SESSION is None:
         session = requests.Session()
         retry_cfg = Retry(
-            total=3,
-            connect=3,
-            read=3,
-            status=3,
-            backoff_factor=1.0,
+            total=4,
+            connect=4,
+            read=4,
+            status=4,
+            backoff_factor=2,
             status_forcelist=(429, 500, 502, 503, 504),
             allowed_methods=frozenset({"GET", "HEAD"}),
             raise_on_status=False,
@@ -58,25 +58,38 @@ def _get_http_session() -> requests.Session:
     return _SESSION
 
 
+def _reset_http_session() -> None:
+    """Close and clear the shared session after TLS/EOF errors so next attempt opens a fresh connection."""
+    global _SESSION
+    if _SESSION is not None:
+        try:
+            _SESSION.close()
+        except Exception:
+            pass
+        _SESSION = None
+
+
 def _request_with_retry(
     method: str,
     url: str,
     *,
-    max_attempts: int = 3,
-    backoff_base: float = 1.5,
+    max_attempts: int = 4,
+    backoff_base: float = 2.0,
     **kwargs: Any,
 ) -> requests.Response | None:
     """Execute an HTTP request with exponential backoff on SSL/EOF/connection/timeout errors."""
-    session = _get_http_session()
     kwargs.setdefault("headers", HTTP_HEADERS)
     kwargs.setdefault("timeout", 20)
     last_exc: Exception | None = None
     for attempt in range(1, max_attempts + 1):
+        session = _get_http_session()
         try:
             resp = session.request(method, url, **kwargs)
             return resp
         except requests.exceptions.RequestException as exc:
             last_exc = exc
+            if isinstance(exc, requests.exceptions.SSLError):
+                _reset_http_session()
             if attempt < max_attempts:
                 sleep_s = backoff_base * (2 ** (attempt - 1))
                 print(f"[HTTP Retry {attempt}/{max_attempts}] {url[:80]} -> {exc}; sleeping {sleep_s:.1f}s")
@@ -123,10 +136,10 @@ def _download_file(url: str, dst_path: Path, headers: dict[str, str] | None = No
     dst_path.parent.mkdir(parents=True, exist_ok=True)
     safe_url = urllib.parse.quote(url, safe=":/%?=&")
     tmp_path = dst_path.with_suffix(dst_path.suffix + ".part")
-    session = _get_http_session()
     last_exc: Exception | None = None
 
     for attempt in range(1, max_attempts + 1):
+        session = _get_http_session()
         try:
             with session.get(safe_url, headers=headers or HTTP_HEADERS, stream=True, timeout=(15, 60)) as resp:
                 resp.raise_for_status()
@@ -141,6 +154,8 @@ def _download_file(url: str, dst_path: Path, headers: dict[str, str] | None = No
         except (requests.exceptions.RequestException, OSError, ValueError) as exc:
             last_exc = exc
             tmp_path.unlink(missing_ok=True)
+            if isinstance(exc, requests.exceptions.SSLError):
+                _reset_http_session()
             if attempt < max_attempts:
                 sleep_s = 1.5 * (2 ** (attempt - 1))
                 print(f"[Download Retry {attempt}/{max_attempts}] {safe_url[:80]} -> {exc}; sleeping {sleep_s:.1f}s")

@@ -1,0 +1,9 @@
+{
+  "job_id": "batch_24_antimatter_gram",
+  "decision": "PASS",
+  "score": 100,
+  "reasons": [],
+  "script_hash": "ff9a34d10e23030e494126c90499b17349ac2ee596aa10afbba91e89446eb780",
+  "render_hash": "b7fc1aa0c8349a5f39fa3baf8fed9502a10b010a7525a6569bf7a72d0959f2e8",
+  "fallback_detected": false
+}

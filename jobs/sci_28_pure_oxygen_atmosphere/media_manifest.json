@@ -1,0 +1,60 @@
+{
+  "job_id": "sci_28_pure_oxygen_atmosphere",
+  "assets": [
+    {
+      "scene_index": 1,
+      "source_provider": "nasa",
+      "source_url": "http://images-assets.nasa.gov/image/iss063e058236/iss063e058236~orig.jpg",
+      "matched_query": "earth from space oxygen glow",
+      "license_name": "NASA Public Domain (No Copyright)",
+      "commercial_allowed": true,
+      "checksum_sha256": "3574b47644800b220d1992d53ae7583acbb3ebb8c1b6f3638832b9e0d151077f",
+      "local_path": "clips\\scene_01.jpg",
+      "fetched_at": "2026-12-02T02:34:50.211823+00:00"
+    },
+    {
+      "scene_index": 2,
+      "source_provider": "wikimedia",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Aerobic_pathways.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "matched_query": "oxygen molecules cellular respiration",
+      "license_name": "Wikimedia Commons (Check Attribution)",
+      "commercial_allowed": true,
+      "checksum_sha256": "1d918d66ea4da034dd9653e2503c3c44de5319db9aa9283b3f1b8bf33afae3dc",
+      "local_path": "clips\\scene_02.png",
+      "fetched_at": "2026-12-02T02:34:56.081112+00:00"
+    },
+    {
+      "scene_index": 3,
+      "source_provider": "nasa",
+      "source_url": "http://images-assets.nasa.gov/video/GSFC_20131108_AACS_m11377_Extremes/GSFC_20131108_AACS_m11377_Extremes~small.mp4",
+      "matched_query": "extreme fire",
+      "license_name": "NASA Public Domain (No Copyright)",
+      "commercial_allowed": true,
+      "checksum_sha256": "cffcee12ba468783150ffdcef7a35dca542451836ded89c24279d745ef0462f9",
+      "local_path": "clips\\scene_03.mp4",
+      "fetched_at": "2026-12-02T02:35:04.722634+00:00"
+    },
+    {
+      "scene_index": 4,
+      "source_provider": "nasa",
+      "source_url": "http://images-assets.nasa.gov/video/ksc_030405_et_srb/ksc_030405_et_srb~mobile.mp4",
+      "matched_query": "steel burning",
+      "license_name": "NASA Public Domain (No Copyright)",
+      "commercial_allowed": true,
+      "checksum_sha256": "5551cf0a525611578d97ce027328cd2de1fb192dbebd72e48b325220928dee02",
+      "local_path": "clips\\scene_04.mp4",
+      "fetched_at": "2026-12-02T02:35:11.284780+00:00"
+    },
+    {
+      "scene_index": 5,
+      "source_provider": "nasa",
+      "source_url": "http://images-assets.nasa.gov/image/PIA04321/PIA04321~orig.jpg",
+      "matched_query": "city fire",
+      "license_name": "NASA Public Domain (No Copyright)",
+      "commercial_allowed": true,
+      "checksum_sha256": "59f7b119eafadfcff7838a7f7fe5e798b99623cb759e32dd133e68171fd0d705",
+      "local_path": "clips\\scene_05.jpg",
+      "fetched_at": "2026-12-02T02:35:17.172595+00:00"
+    }
+  ]
+}

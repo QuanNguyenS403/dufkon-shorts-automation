@@ -1,0 +1,9 @@
+{
+  "job_id": "batch_37_what_if_a_needle_hit_earth_a",
+  "decision": "PASS",
+  "score": 100,
+  "reasons": [],
+  "script_hash": "9906fa71e17a69f338202822b80fc5881eada87ce737e76cc6dc5297602809ab",
+  "render_hash": "78b92cd9e4d3f129db2db6f90d188459a6bdcfb2ad220e13cc45e8265ad36b7c",
+  "fallback_detected": false
+}

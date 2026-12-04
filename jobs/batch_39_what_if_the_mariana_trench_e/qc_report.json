@@ -1,0 +1,9 @@
+{
+  "job_id": "batch_39_what_if_the_mariana_trench_e",
+  "decision": "PASS",
+  "score": 100,
+  "reasons": [],
+  "script_hash": "be28d069dc05a46ccc47123a3b3ff1211bb6c37b2adcc64a22a905797fc71cc3",
+  "render_hash": "a5592dfbeea6bee018850b5c5d1df04d4b3afe2e8b98a6973b4bd2a8aa2dd1ac",
+  "fallback_detected": false
+}

@@ -1,0 +1,85 @@
+{
+  "id": "hist_06_ramesses_ii_forensic",
+  "niche": "ancient_history_mythology",
+  "language": "en",
+  "category_id": "27",
+  "contains_synthetic_media": true,
+  "voice": "en-US-AndrewMultilingualNeural",
+  "voices": {
+    "host": "en-US-AndrewMultilingualNeural",
+    "guest": "en-US-AvaMultilingualNeural"
+  },
+  "voice_rate": "+6%",
+  "character_setting_bible": "Ultra-detailed photorealistic ancient Egyptian artifacts and forensic facial reconstructions, dramatic museum lighting, deep amber and lapis lazuli color palette, 8k resolution, cinematic composition",
+  "title": "What Ramesses II REALLY Looked Like At Age 90",
+  "description": "Forget the idealized marble and gold statues—forensic scientists reveal the actual face of Egypt's greatest pharaoh at age 90 using CT scans and mummified remains. (AI-assisted historical & archaeological inquiry). Would you have recognized the Great Pharaoh on the streets of Pi-Ramesses? #RamessesII #AncientEgypt #History #Forensics #Shorts",
+  "tags": [
+    "Ramesses II",
+    "Ancient Egypt",
+    "Forensic Reconstruction",
+    "Pharaoh",
+    "Archaeology",
+    "History",
+    "Mummy",
+    "Shorts"
+  ],
+  "scenes": [
+    {
+      "index": 1,
+      "speaker": "host",
+      "clip_file": "clips/scene_01.mp4",
+      "narration": "That golden statue of Ramesses the Great is a total lie.",
+      "flow_prompt": "Cinematic close-up of a polished golden pharaonic statue reflecting stark museum spotlight, high contrast rim lighting, photorealistic 8k, no text, no watermark",
+      "stock_query": "ancient Egypt temple",
+      "source_citation": "Egyptian Museum Cairo exhibition standards",
+      "transition": "auto",
+      "show_presenter": true
+    },
+    {
+      "index": 2,
+      "speaker": "guest",
+      "clip_file": "clips/scene_02.mp4",
+      "narration": "In 2005, a joint French and Egyptian team used CT scans of his actual mummy to rebuild his skull structure.",
+      "flow_prompt": "Scientific CT scan data rendering a glowing 3D digital human skull rotating in a dark laboratory, cinematic blue and white lighting, no text, no watermark",
+      "stock_query": "Tutankhamun gold mask",
+      "source_citation": "2005 CT-scan craniofacial reconstruction study by Caroline Wilkinson",
+      "transition": "dissolve",
+      "show_presenter": false
+    },
+    {
+      "index": 3,
+      "speaker": "host",
+      "clip_file": "clips/scene_03.mp4",
+      "narration": "And the results completely shatter our Hollywood mental image.",
+      "flow_prompt": "Forensic sculptor workstation with clay modeling tools and detailed anatomical casts under dramatic overhead lighting, no text, no watermark",
+      "stock_query": "Roman marble bust",
+      "source_citation": "Anthropological analysis of royal Egyptian skeletal remains",
+      "transition": "zoomin",
+      "show_presenter": false
+    },
+    {
+      "index": 4,
+      "speaker": "guest",
+      "clip_file": "clips/scene_04.mp4",
+      "narration": "At ninety years old, he had a pronounced hooked nose, a strong jaw, and fiery red hair showing his Berber ancestry.",
+      "flow_prompt": "Photorealistic forensic facial reconstruction of an elderly man with weathered skin, strong hooked nose, and reddish hair, dramatic side lighting, no text, no watermark",
+      "stock_query": "ancient Egypt pharaoh statue",
+      "source_citation": "Bioarchaeological analysis of Ramesses II hair pigment and bone structure",
+      "transition": "smoothleft",
+      "show_presenter": false
+    },
+    {
+      "index": 5,
+      "speaker": "host",
+      "clip_file": "clips/scene_05.mp4",
+      "narration": "Drop a comment: Would you trust this battle-scarred ruler to lead your empire?",
+      "flow_prompt": "Dramatic cinematic shot of the Valley of the Kings at dusk with deep amber glow casting long shadows over ancient stone tombs, no text, no watermark",
+      "stock_query": "Valley of the Kings",
+      "source_citation": "Historical timeline of the 19th Dynasty of Egypt",
+      "transition": "wipeup",
+      "show_presenter": true
+    }
+  ],
+  "resolved_presenter_layout": "hybrid",
+  "presenter_pair": "real_camera"
+}

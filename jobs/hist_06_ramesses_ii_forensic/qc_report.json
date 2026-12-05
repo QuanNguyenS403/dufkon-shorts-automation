@@ -1,0 +1,9 @@
+{
+  "job_id": "hist_06_ramesses_ii_forensic",
+  "decision": "PASS",
+  "score": 100,
+  "reasons": [],
+  "script_hash": "78739811d02b08b3e36bfe312467303476bf63873b04e7a828d0396548192730",
+  "render_hash": "0fde924da5fd94466fc11b0539b2dd42f9587530cad4260f7c92b708567b5a0e",
+  "fallback_detected": false
+}

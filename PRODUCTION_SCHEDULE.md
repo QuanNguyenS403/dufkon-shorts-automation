@@ -1,6 +1,6 @@
 # BẢNG ĐỐI CHIẾU SẢN XUẤT & LỊCH ĐĂNG YOUTUBE SHORTS (Dufkon)
 
-- **Cập nhật lần cuối:** `2026-12-06T20:35:42.267263+07:00`
+- **Cập nhật lần cuối:** `2026-12-06T20:38:08.354290+07:00`
 - **Kênh YouTube:** `Dufkon` (`UCVEH1Fr34ceSw4FY27i656A`)
 - **Khung giờ đăng cố định:** `02:00, 19:00` hàng ngày (`2 video/ngày`, Múi giờ `+07:00`)
 - **Tổng số Job đã tạo:** `52` | **Đã Render MP4:** `52` | **Đã Upload & Lên lịch:** `52`
@@ -25,7 +25,7 @@
 | 14 | `batch_19_venus_terraforming` | [`T5d7QMiqMqc`](https://www.youtube.com/shorts/T5d7QMiqMqc) | **PUBLIC_LIVE** | `2026-12-05T02:00:00+07:00` | 36.67s / 35.36 MB | 1094 views / 22 likes | What Happens on Venus Without a Spacesuit? 🌋 |
 | 15 | `batch_20_false_vacuum_decay` | [`TNf64bODNdo`](https://www.youtube.com/shorts/TNf64bODNdo) | **PUBLIC_LIVE** | `2026-12-05T19:00:00+07:00` | 32.2s / 22.19 MB | 205 views / 0 likes | The Quantum Bubble That Can Delete Reality Instantly |
 | 16 | `batch_21_supervolcano_yellowstone` | [`WDMskU04FYg`](https://www.youtube.com/shorts/WDMskU04FYg) | **PUBLIC_LIVE** | `2026-12-06T02:00:00+07:00` | 31.72s / 33.12 MB | 91 views / 1 likes | What If Yellowstone Erupted Today? |
-| 17 | `batch_22_time_stops_1_minute` | [`twJxJMbkvqA`](https://www.youtube.com/shorts/twJxJMbkvqA) | **PUBLIC_LIVE** | `2026-12-06T19:00:00+07:00` | 32.33s / 39.09 MB | 215 views / 0 likes | What Happens If Time Stops For Everyone But You? (Physics Explains) |
+| 17 | `batch_22_time_stops_1_minute` | [`twJxJMbkvqA`](https://www.youtube.com/shorts/twJxJMbkvqA) | **PUBLIC_LIVE** | `2026-12-06T19:00:00+07:00` | 32.33s / 39.09 MB | 212 views / 0 likes | What Happens If Time Stops For Everyone But You? (Physics Explains) |
 | 18 | `batch_23_earth_rings_saturn` | [`00l3KpApDNg`](https://www.youtube.com/shorts/00l3KpApDNg) | **SCHEDULED_ON_YOUTUBE** | `2026-12-07T02:00:00+07:00` | 27.31s / 20.97 MB | 0 views / 0 likes | What If Earth Had Giant Rings Like Saturn? |
 | 19 | `batch_24_antimatter_gram` | [`pM7KyaovmZY`](https://www.youtube.com/shorts/pM7KyaovmZY) | **SCHEDULED_ON_YOUTUBE** | `2026-12-07T19:00:00+07:00` | 30.47s / 27.2 MB | 0 views / 0 likes | What If One Gram of Antimatter Dropped in Your City? |
 | 20 | `batch_25_titan_methane_rain` | [`_G2UGXZ8Bro`](https://www.youtube.com/shorts/_G2UGXZ8Bro) | **SCHEDULED_ON_YOUTUBE** | `2026-12-08T02:00:00+07:00` | 26.17s / 28.94 MB | 0 views / 0 likes | What If It Rained Gasoline on Titan? 🌧️🧊 #Shorts |

@@ -4,57 +4,57 @@
     {
       "scene_index": 1,
       "source_provider": "nasa",
-      "source_url": "http://images-assets.nasa.gov/image/PIA22084/PIA22084~orig.jpg",
-      "matched_query": "white dwarf gravity star",
+      "source_url": "http://images-assets.nasa.gov/video/GSFC_20190107_TESS_m12853_1stPlanet4k/GSFC_20190107_TESS_m12853_1stPlanet4k~small.mp4",
+      "matched_query": "white dwarf star surface",
       "license_name": "NASA Public Domain (No Copyright)",
       "commercial_allowed": true,
-      "checksum_sha256": "cafff82b5f8072aab497553a717077d512323e972ddd43d2a4a39e15852415f2",
-      "local_path": "clips/scene_01.jpg",
-      "fetched_at": "2026-12-04T23:45:31.892144+00:00"
+      "checksum_sha256": "daec65f142040fab0379d75ebe1f4499fc1abf7e10c5f1886c501d32566b79e0",
+      "local_path": "clips\\scene_01.mp4",
+      "fetched_at": "2026-12-05T00:05:01.163895+00:00"
     },
     {
       "scene_index": 2,
-      "source_provider": "wikimedia",
-      "source_url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Artist%E2%80%99s_impression_of_crystallisation_in_white_dwarf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "matched_query": "electron degeneracy pressure",
-      "license_name": "Wikimedia Commons (Check Attribution)",
+      "source_provider": "nasa",
+      "source_url": "http://images-assets.nasa.gov/video/GSFC_20100126_Nova_m10547_SuperNova/GSFC_20100126_Nova_m10547_SuperNova~small.mp4",
+      "matched_query": "atomic matter crushing",
+      "license_name": "NASA Public Domain (No Copyright)",
       "commercial_allowed": true,
-      "checksum_sha256": "b219964c9e642fb25d4f7ca047486219e3750f7f686ab5e933eb17e03bde25c7",
-      "local_path": "clips/scene_02.jpg",
-      "fetched_at": "2026-12-04T23:45:32.657963+00:00"
+      "checksum_sha256": "746f3fcb1df1958ddc4d5b54b772d166af302f8d39b1e207ceae5762a50308a5",
+      "local_path": "clips\\scene_02.mp4",
+      "fetched_at": "2026-12-05T00:05:05.599772+00:00"
     },
     {
       "scene_index": 3,
       "source_provider": "nasa",
-      "source_url": "http://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001916/GSFC_20171208_Archive_e001916~orig.jpg",
-      "matched_query": "stellar surface plasma",
+      "source_url": "http://images-assets.nasa.gov/video/GSFC_20100126_Nova_m10547_SuperNova/GSFC_20100126_Nova_m10547_SuperNova~small.mp4",
+      "matched_query": "gravity crushes atoms",
       "license_name": "NASA Public Domain (No Copyright)",
       "commercial_allowed": true,
-      "checksum_sha256": "83c30715cf141bc7ce3a2b564b940c3a6c3d647619890199e77c85da5a3937b8",
-      "local_path": "clips/scene_03.jpg",
-      "fetched_at": "2026-12-04T23:45:33.121668+00:00"
+      "checksum_sha256": "746f3fcb1df1958ddc4d5b54b772d166af302f8d39b1e207ceae5762a50308a5",
+      "local_path": "clips\\scene_03.mp4",
+      "fetched_at": "2026-12-05T00:05:30.817728+00:00"
     },
     {
       "scene_index": 4,
-      "source_provider": "nasa",
-      "source_url": "http://images-assets.nasa.gov/image/PIA00519/PIA00519~orig.jpg",
-      "matched_query": "dense metal",
-      "license_name": "NASA Public Domain (No Copyright)",
+      "source_provider": "wikimedia",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/6/60/Degeneracy_1898_14.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "matched_query": "quantum degeneracy",
+      "license_name": "Wikimedia Commons (Check Attribution)",
       "commercial_allowed": true,
-      "checksum_sha256": "5cc9e03df2ba778c16175c6da116e7008b0f7f52c2b80926e58312bfa1538358",
-      "local_path": "clips/scene_04.jpg",
-      "fetched_at": "2026-12-04T23:45:34.145881+00:00"
+      "checksum_sha256": "986fdab62090cb53514430315a1bd475eb5bff5728e4cf281cd7d3404e7683b0",
+      "local_path": "clips\\scene_04.png",
+      "fetched_at": "2026-12-05T00:05:39.329191+00:00"
     },
     {
       "scene_index": 5,
-      "source_provider": "wikimedia",
-      "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Sun-like_Star_with_a_White_Dwarf_%2814482884687%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "matched_query": "white dwarf star cosmos",
-      "license_name": "Wikimedia Commons (Check Attribution)",
+      "source_provider": "nasa",
+      "source_url": "http://images-assets.nasa.gov/video/GSFC_20130405_SEXTANT_m10857_B_Roll/GSFC_20130405_SEXTANT_m10857_B_Roll~small.mp4",
+      "matched_query": "dense star",
+      "license_name": "NASA Public Domain (No Copyright)",
       "commercial_allowed": true,
-      "checksum_sha256": "1cd3f71982c84a41d1f3b8036a1c2f314e34b013ef9607ba1405e89b195904a9",
-      "local_path": "clips/scene_05.jpg",
-      "fetched_at": "2026-12-04T23:45:34.663462+00:00"
+      "checksum_sha256": "7bcf2e7d7df073947fcd9234c67122e89d80c6a7f20740e2f31a198e1528dd3a",
+      "local_path": "clips\\scene_05.mp4",
+      "fetched_at": "2026-12-05T00:05:59.177911+00:00"
     }
   ]
 }

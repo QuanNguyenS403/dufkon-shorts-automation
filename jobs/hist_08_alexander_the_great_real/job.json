@@ -1,0 +1,86 @@
+{
+  "id": "hist_08_alexander_the_great_real",
+  "niche": "ancient_history_mythology",
+  "language": "en",
+  "category_id": "27",
+  "contains_synthetic_media": true,
+  "voice": "en-US-AndrewMultilingualNeural",
+  "voices": {
+    "host": "en-US-AndrewMultilingualNeural",
+    "guest": "en-US-AvaMultilingualNeural"
+  },
+  "voice_rate": "+6%",
+  "character_setting_bible": "Photorealistic cinematic historical forensic aesthetic, dramatic museum lighting, ultra-detailed textures, bronze patina and marble mineral traces, rich earth tones with high-contrast rim lighting, photorealistic 8k resolution, no text, no watermark",
+  "title": "Alexander The Great's Real Face: Heterochromia & Battle Scars",
+  "description": "Forget the pristine white marble busts—Alexander the Great looked drastically different in real life. Discover his true facial asymmetry, heterochromia eyes, and forensic reconstruction based on primary accounts and ancient coinage. (AI-assisted historical & archaeological inquiry) What ancient ruler's real face shocks you the most? Let us know below! #AlexanderTheGreat #AncientHistory #HistoryShorts #Archaeology #HistoricalMystery",
+  "tags": [
+    "Alexander the Great",
+    "Ancient History",
+    "Historical Forensic",
+    "Ancient Greece",
+    "Heterochromia",
+    "Archaeology",
+    "Historical Mysteries",
+    "Plutarch",
+    "Hellenistic"
+  ],
+  "scenes": [
+    {
+      "index": 1,
+      "speaker": "host",
+      "clip_file": "clips/scene_01.mp4",
+      "narration": "Hollywood lied to you. That pristine white marble bust of Alexander the Great is a total myth.",
+      "flow_prompt": "Cinematic macro shot of an ancient Greek marble bust glowing under museum spotlight, vibrant traces of red and blue polychrome pigment fading on stone, sharp focus, high-contrast rim lighting, no text, no watermark",
+      "stock_query": "Greek statue museum",
+      "source_citation": "Plutarch, Life of Alexander",
+      "transition": "auto",
+      "show_presenter": true
+    },
+    {
+      "index": 2,
+      "speaker": "guest",
+      "clip_file": "clips/scene_02.mp4",
+      "narration": "According to Plutarch and contemporary silver tetradrachms, Alexander had distinct facial asymmetry and heterochromia.",
+      "flow_prompt": "Extreme close up of an ancient silver Hellenistic tetradrachm coin showing profile of Alexander the Great with detailed high relief, metallic sheen, dramatic side lighting, no text, no watermark",
+      "stock_query": "ancient coin",
+      "source_citation": "Contemporary silver coinage minted under Lysimachus",
+      "transition": "dissolve",
+      "show_presenter": true
+    },
+    {
+      "index": 3,
+      "speaker": "host",
+      "clip_file": "clips/scene_03.mp4",
+      "narration": "He didn't just stare straight ahead. Historical records prove he literally tilted his neck upward toward the heavens.",
+      "flow_prompt": "Photorealistic 3D forensic facial reconstruction of Alexander the Great looking upward with intense gaze, golden leonine hair, realistic skin pores, cinematic museum lighting, no text, no watermark",
+      "stock_query": "Roman marble bust",
+      "source_citation": "Plutarch, Moralia 335a",
+      "transition": "zoomin",
+      "show_presenter": true
+    },
+    {
+      "index": 4,
+      "speaker": "guest",
+      "clip_file": "clips/scene_04.mp4",
+      "narration": "Plus, his skin tone was ruddy and fair, contrasting sharply with the deep battle scars carved across his body.",
+      "flow_prompt": "Cinematic macro shot of an ornate ancient bronze cuirass breastplate with intricate embossing, battle-worn patina, dramatic directional lighting, no text, no watermark",
+      "stock_query": "bronze armor museum",
+      "source_citation": "Aelian, Varia Historia 12.14",
+      "transition": "smoothleft",
+      "show_presenter": true
+    },
+    {
+      "index": 5,
+      "speaker": "host",
+      "clip_file": "clips/scene_05.mp4",
+      "narration": "History isn't shaped by flawless gods, but by scarred mortals. Drop a comment with which historical figure we should decode next!",
+      "flow_prompt": "Dramatic wide cinematic shot of a ruined Hellenistic Greek temple at golden hour, weathered stone columns, dust particles floating in light beams, no text, no watermark",
+      "stock_query": "ancient Greece temple",
+      "source_citation": "Archaeological Institute of America forensic standards",
+      "transition": "dissolve",
+      "show_presenter": true
+    }
+  ],
+  "resolved_presenter_layout": "split",
+  "presenter_pair": "real_camera"
+}

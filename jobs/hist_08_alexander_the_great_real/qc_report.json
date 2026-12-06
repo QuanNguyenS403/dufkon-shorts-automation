@@ -1,0 +1,11 @@
+{
+  "job_id": "hist_08_alexander_the_great_real",
+  "decision": "PASS",
+  "score": 97,
+  "reasons": [
+    "Missing #Shorts tag in title/description."
+  ],
+  "script_hash": "bdd83ffcfc65b8f7436faa13149608cbe0298666523f7433a33f9cd2a4567684",
+  "render_hash": "6d95d32886ea799ac419bc4c4db70c32daed4333c81390460ba7a7a1ca19ab11",
+  "fallback_detected": false
+}

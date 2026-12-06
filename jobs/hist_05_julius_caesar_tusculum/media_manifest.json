@@ -4,57 +4,57 @@
     {
       "scene_index": 1,
       "source_provider": "wikimedia",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Bust_of_Julius_Caesar-Uffizi_Gallery.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "matched_query": "Julius Caesar bust",
+      "license_name": "Wikimedia Commons (Check Attribution)",
+      "commercial_allowed": true,
+      "checksum_sha256": "2aa4333a124e8dafcaf312da46ccf6d9942608181fc7609284deae91970ae883",
+      "local_path": "clips\\scene_01.jpg",
+      "fetched_at": "2026-12-04T15:02:44.631699+00:00"
+    },
+    {
+      "scene_index": 2,
+      "source_provider": "wikimedia",
       "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/%28Venice%29_Ancient_Roman_busts_in_the_Museo_archeologico_nazionale_-_Female_little_bust_-_Greek_work_4th_century_BC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
       "matched_query": "Roman marble bust",
       "license_name": "Wikimedia Commons (Check Attribution)",
       "commercial_allowed": true,
       "checksum_sha256": "ffe7825a75b0f8efce4b3369bd5ddb87b19f3f63a7eb495a387747cac21efc8d",
-      "local_path": "clips/scene_01.jpg",
-      "fetched_at": "2026-12-04T23:38:57.677592+00:00"
+      "local_path": "clips\\scene_02.jpg",
+      "fetched_at": "2026-12-04T15:03:20.589400+00:00"
     },
     {
-      "scene_index": 2,
+      "scene_index": 3,
       "source_provider": "wikimedia",
       "source_url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/%28Venice%29_Ancient_Roman_busts_in_the_Museo_archeologico_nazionale_-_Funerary_female_statue.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
       "matched_query": "ancient Roman sculpture",
       "license_name": "Wikimedia Commons (Check Attribution)",
       "commercial_allowed": true,
       "checksum_sha256": "b86341cae7619d88631a704c80694ef89c5c5e6b20c5f4f055495b40f277ba6c",
-      "local_path": "clips/scene_02.jpg",
-      "fetched_at": "2026-12-04T23:38:58.884080+00:00"
-    },
-    {
-      "scene_index": 3,
-      "source_provider": "wikimedia",
-      "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Caerleon%2C_Roman_Legionary_Museum%2C_Coin_hoard_purchased_through_the_1996_Treasure_Act_-_geograph.org.uk_-_7604416.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "matched_query": "Roman coin profile",
-      "license_name": "Wikimedia Commons (Check Attribution)",
-      "commercial_allowed": true,
-      "checksum_sha256": "5ba977ffef501a47cf2598e8c9bcbe87cd5eade8912075ed5f8de2ea07cf87db",
-      "local_path": "clips/scene_03.jpg",
-      "fetched_at": "2026-12-04T23:38:59.414688+00:00"
+      "local_path": "clips\\scene_03.jpg",
+      "fetched_at": "2026-12-04T15:03:27.046013+00:00"
     },
     {
       "scene_index": 4,
       "source_provider": "wikimedia",
-      "source_url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/02021_Roman_Denarius_coin_as_pendant_jewelry.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "matched_query": "ancient Roman coin",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/0/05/020220320_Ancient_Roman_coins_found_from_time_of_Przeworsk_Culture.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "matched_query": "ancient Roman coins",
       "license_name": "Wikimedia Commons (Check Attribution)",
       "commercial_allowed": true,
-      "checksum_sha256": "e0aa9762ded0935d4b4123e72e2853c5690075c34aa90394980e331f4944e458",
-      "local_path": "clips/scene_04.jpg",
-      "fetched_at": "2026-12-04T23:39:00.037051+00:00"
+      "checksum_sha256": "ebbda611e751f4d8b0b0ef1b707d8a5b0dae6c2137450444bf2bf6cdc571af89",
+      "local_path": "clips\\scene_04.jpg",
+      "fetched_at": "2026-12-04T15:03:34.808667+00:00"
     },
     {
       "scene_index": 5,
       "source_provider": "wikimedia",
-      "source_url": "https://upload.wikimedia.org/wikipedia/commons/6/60/Maxentius_Aquileia_nummus_follis_Rome_temple_louve_romulus_remus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "matched_query": "ancient Rome temple",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/A_rusted_historic_artifact_at_the_Chieftains_Museum%2C_Major_Ridge_Home_in_Rome%2C_Georgia_%285b56e45a-79b3-4975-bec0-83a9771d0642%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "matched_query": "Rome museum artifact",
       "license_name": "Wikimedia Commons (Check Attribution)",
       "commercial_allowed": true,
-      "checksum_sha256": "7713a5129a669b09c15b9cfcfe21083765eeeb228ad65864ccb8e2b994ddb940",
-      "local_path": "clips/scene_05.jpg",
-      "fetched_at": "2026-12-04T23:39:00.767917+00:00"
+      "checksum_sha256": "7f57dc566a1129e6d3781b428e6e8c8f9f982d136ac748ba4ac03c54e5b5449e",
+      "local_path": "clips\\scene_05.jpg",
+      "fetched_at": "2026-12-04T15:03:43.461012+00:00"
     }
   ]
 }

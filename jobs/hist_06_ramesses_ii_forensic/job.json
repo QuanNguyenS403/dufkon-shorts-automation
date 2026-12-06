@@ -10,28 +10,28 @@
     "guest": "en-US-AvaMultilingualNeural"
   },
   "voice_rate": "+6%",
-  "character_setting_bible": "Ultra-detailed photorealistic ancient Egyptian artifacts and forensic facial reconstructions, dramatic museum lighting, deep amber and lapis lazuli color palette, 8k resolution, cinematic composition",
-  "title": "What Ramesses II REALLY Looked Like At Age 90",
-  "description": "Forget the idealized marble and gold statues—forensic scientists reveal the actual face of Egypt's greatest pharaoh at age 90 using CT scans and mummified remains. (AI-assisted historical & archaeological inquiry). Would you have recognized the Great Pharaoh on the streets of Pi-Ramesses? #RamessesII #AncientEgypt #History #Forensics #Shorts",
+  "character_setting_bible": "Ultra-detailed archaeological forensic style, cinematic museum lighting, deep shadows, amber and gold highlights, photorealistic 8k, highly accurate historical textures, no text, no watermark",
+  "title": "What Ramesses II Actually Looked Like at 90",
+  "description": "Forget Hollywood's idealized statues—forensic CT scans and facial reconstruction reveal the true face of Egypt's most powerful Pharaoh at age 90. (AI-assisted historical & archaeological inquiry) Would you have feared him in battle? Drop your thoughts below! #RamessesII #AncientEgypt #History #Archaeology #Shorts",
   "tags": [
     "Ramesses II",
     "Ancient Egypt",
-    "Forensic Reconstruction",
     "Pharaoh",
-    "Archaeology",
+    "Forensic Reconstruction",
     "History",
-    "Mummy",
-    "Shorts"
+    "Archaeology",
+    "Ancient History",
+    "Mummies"
   ],
   "scenes": [
     {
       "index": 1,
       "speaker": "host",
       "clip_file": "clips/scene_01.mp4",
-      "narration": "That golden statue of Ramesses the Great is a total lie.",
-      "flow_prompt": "Cinematic close-up of a polished golden pharaonic statue reflecting stark museum spotlight, high contrast rim lighting, photorealistic 8k, no text, no watermark",
+      "narration": "Hollywood sold you a sculpted god, but the real Ramesses the Great at ninety looked completely different.",
+      "flow_prompt": "Cinematic close-up of a weathered stone sarcophagus lid under dramatic museum spotlight, high contrast rim lighting, no text, no watermark",
       "stock_query": "ancient Egypt temple",
-      "source_citation": "Egyptian Museum Cairo exhibition standards",
+      "source_citation": "Egyptian Museum Cairo skeletal archives",
       "transition": "auto",
       "show_presenter": true
     },
@@ -39,47 +39,47 @@
       "index": 2,
       "speaker": "guest",
       "clip_file": "clips/scene_02.mp4",
-      "narration": "In 2005, a joint French and Egyptian team used CT scans of his actual mummy to rebuild his skull structure.",
-      "flow_prompt": "Scientific CT scan data rendering a glowing 3D digital human skull rotating in a dark laboratory, cinematic blue and white lighting, no text, no watermark",
+      "narration": "The two thousand five CT scan and craniofacial reconstruction revealed a hooked nose, severe dental wear, and a weak chin.",
+      "flow_prompt": "Forensic digital wireframe turning into a photorealistic 3d facial reconstruction of an elderly Egyptian pharaoh with pale ginger hair, museum lighting, no text, no watermark",
       "stock_query": "Tutankhamun gold mask",
-      "source_citation": "2005 CT-scan craniofacial reconstruction study by Caroline Wilkinson",
-      "transition": "dissolve",
-      "show_presenter": false
+      "source_citation": "The 2005 CT Scan & Craniofacial Reconstruction Project by Swiss and Egyptian teams",
+      "transition": "smoothleft",
+      "show_presenter": true
     },
     {
       "index": 3,
       "speaker": "host",
       "clip_file": "clips/scene_03.mp4",
-      "narration": "And the results completely shatter our Hollywood mental image.",
-      "flow_prompt": "Forensic sculptor workstation with clay modeling tools and detailed anatomical casts under dramatic overhead lighting, no text, no watermark",
-      "stock_query": "Roman marble bust",
-      "source_citation": "Anthropological analysis of royal Egyptian skeletal remains",
+      "narration": "Yet this frail, arthritis ridden nonagenarian still commanded absolute terror across the ancient Near East.",
+      "flow_prompt": "Cinematic battle chariots kicking up desert dust at sunset, dramatic golden hour rim lighting, photorealistic historical action, no text, no watermark",
+      "stock_query": "ancient Egypt artifact",
+      "source_citation": "Battle of Kadesh historical records",
       "transition": "zoomin",
-      "show_presenter": false
+      "show_presenter": true
     },
     {
       "index": 4,
       "speaker": "guest",
       "clip_file": "clips/scene_04.mp4",
-      "narration": "At ninety years old, he had a pronounced hooked nose, a strong jaw, and fiery red hair showing his Berber ancestry.",
-      "flow_prompt": "Photorealistic forensic facial reconstruction of an elderly man with weathered skin, strong hooked nose, and reddish hair, dramatic side lighting, no text, no watermark",
-      "stock_query": "ancient Egypt pharaoh statue",
-      "source_citation": "Bioarchaeological analysis of Ramesses II hair pigment and bone structure",
-      "transition": "smoothleft",
-      "show_presenter": false
+      "narration": "Analysis of his mummified strands proved his natural hair was bright red, marking him as a supposed devotee of Set.",
+      "flow_prompt": "Extreme macro shot of ancient reddish-brown hair fibers under laboratory microscope light, sharp focus, no text, no watermark",
+      "stock_query": "Egyptian museum exhibit",
+      "source_citation": "Balabanova et al. 1992 analysis of Egyptian mummy hair pigments",
+      "transition": "dissolve",
+      "show_presenter": true
     },
     {
       "index": 5,
       "speaker": "host",
       "clip_file": "clips/scene_05.mp4",
-      "narration": "Drop a comment: Would you trust this battle-scarred ruler to lead your empire?",
-      "flow_prompt": "Dramatic cinematic shot of the Valley of the Kings at dusk with deep amber glow casting long shadows over ancient stone tombs, no text, no watermark",
-      "stock_query": "Valley of the Kings",
-      "source_citation": "Historical timeline of the 19th Dynasty of Egypt",
+      "narration": "Science strips away the myth to show a fragile mortal who simply refused to die. Who should we reconstruct next?",
+      "flow_prompt": "Cinematic wide shot of the Abu Simbel temple facade at night illuminated by dramatic torchlight, high contrast, no text, no watermark",
+      "stock_query": "ancient Egypt monument",
+      "source_citation": "Archaeological survey of Abu Simbel",
       "transition": "wipeup",
       "show_presenter": true
     }
   ],
-  "resolved_presenter_layout": "hybrid",
-  "presenter_pair": "real_camera"
+  "resolved_presenter_layout": "split",
+  "presenter_pair": "mixed_real_first"
 }

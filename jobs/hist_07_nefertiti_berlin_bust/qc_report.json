@@ -3,7 +3,7 @@
   "decision": "PASS",
   "score": 100,
   "reasons": [],
-  "script_hash": "79aaf64a0cf346ee7ecc7ec65fbe7c5aaaa8b8388df9614c7d42d5dc6f178ba0",
-  "render_hash": "593f1e2a0f6f785efe9c6a8cfbebf2ba77c1d8a85cfa7f6c58e71e2ea4d528b6",
+  "script_hash": "5db7a440412e28d5e27f8cf0c67658c0977f8e8e7fd22eb6779640232a439158",
+  "render_hash": "a8db14b4f77325d93c80f96337bb6e045f0a67f1806d04b2d512a7eee05b84e8",
   "fallback_detected": false
 }

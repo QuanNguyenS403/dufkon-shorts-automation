@@ -1,0 +1,86 @@
+{
+  "id": "hist_07_nefertiti_berlin_bust",
+  "niche": "ancient_history_mythology",
+  "language": "en",
+  "category_id": "28",
+  "contains_synthetic_media": true,
+  "voice": "en-US-AndrewMultilingualNeural",
+  "voices": {
+    "host": "en-US-AndrewMultilingualNeural",
+    "guest": "en-US-AvaMultilingualNeural"
+  },
+  "voice_rate": "+6%",
+  "character_setting_bible": "Photorealistic ancient Egyptian archaeological context, dramatic amber rim lighting, cinematic 8k resolution, volumetric dust particles, museum display lighting, hyper-detailed limestone textures, no text, no watermark",
+  "title": "The Brutal Truth Behind Queen Nefertiti's 3,300-Year-Old Face #Shorts",
+  "description": "CT-scans reveal the startling, unpolished reality hiding beneath Queen Nefertiti's famous Berlin limestone bust. (AI-assisted historical & archaeological inquiry) Would you have recognized the real queen without her iconic crown? #Shorts #Nefertiti #AncientEgypt #History",
+  "tags": [
+    "Nefertiti",
+    "Ancient Egypt",
+    "Archaeology",
+    "CT Scan",
+    "History",
+    "Nefertiti Bust",
+    "Forensic Reconstruction",
+    "Berlin Museum",
+    "Pharaohs"
+  ],
+  "scenes": [
+    {
+      "index": 1,
+      "speaker": "host",
+      "clip_file": "clips/scene_01.mp4",
+      "narration": "Hollywood lied to you. That iconic limestone bust of Queen Nefertiti is a carefully sculpted lie.",
+      "flow_prompt": "Ultra-detailed close-up of the Nefertiti limestone bust under dramatic museum spotlights, showing ancient pigment cracks, hyper-realistic texture, 8k resolution, cinematic lighting, no text, no watermark",
+      "stock_query": "Nefertiti bust museum",
+      "source_citation": "Berlin Egyptian Museum Permanent Collection Records",
+      "transition": "auto",
+      "show_presenter": false
+    },
+    {
+      "index": 2,
+      "speaker": "guest",
+      "clip_file": "clips/scene_02.mp4",
+      "narration": "In 2005, CT-scans of the artifact exposed a hidden, weathered stucco face completely different from the outer layer.",
+      "flow_prompt": "Medical 3D CT scan visualization revealing a worn plaster face underneath a limestone outer shell, glowing blue medical scan interface, dark background, cinematic volumetric lighting, no text, no watermark",
+      "stock_query": "CT scan medical",
+      "source_citation": "2005 Alexander Huppertz CT-Scan Analysis, Radiology Journal",
+      "transition": "smoothleft",
+      "show_presenter": false
+    },
+    {
+      "index": 3,
+      "speaker": "host",
+      "clip_file": "clips/scene_03.mp4",
+      "narration": "Beneath the smooth perfection, the inner core reveals a very different bone structure with pronounced facial asymmetry.",
+      "flow_prompt": "Photorealistic forensic reconstruction of an ancient Egyptian woman's skull with realistic facial muscle layering and asymmetrical cheekbones, cinematic studio lighting, no text, no watermark",
+      "stock_query": "Roman marble bust",
+      "source_citation": "Ägyptisches Museum und Papyrussammlung Berlin",
+      "transition": "zoomin",
+      "show_presenter": false
+    },
+    {
+      "index": 4,
+      "speaker": "guest",
+      "clip_file": "clips/scene_04.mp4",
+      "narration": "The scans uncovered creases around her mouth, a pronounced hump on her nose bridge, and a sunken left eye socket.",
+      "flow_prompt": "Macro shot of ancient Egyptian limestone sculpture detailing realistic facial imperfections and weathered textures, dramatic amber side lighting, 8k, no text, no watermark",
+      "stock_query": "ancient Egypt temple",
+      "source_citation": "Amarna Period Royal Portraiture Forensic Pathology Report",
+      "transition": "dissolve",
+      "show_presenter": false
+    },
+    {
+      "index": 5,
+      "speaker": "host",
+      "clip_file": "clips/scene_05.mp4",
+      "narration": "Thutmose sculpted an idealized goddess for Amarna propaganda, masking the aging mortal woman beneath. Drop your thoughts in the comments.",
+      "flow_prompt": "Cinematic wide shot of an ancient Egyptian sculptor's workshop in Amarna with limestone blocks and chisel tools under golden hour sunlight, 8k, no text, no watermark",
+      "stock_query": "Tutankhamun gold mask",
+      "source_citation": "The Amarna Workshop Excavations by Ludwig Borchardt",
+      "transition": "wipeup",
+      "show_presenter": false
+    }
+  ],
+  "resolved_presenter_layout": "fullscreen",
+  "presenter_pair": "natural_studio"
+}

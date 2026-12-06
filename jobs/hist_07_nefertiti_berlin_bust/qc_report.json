@@ -1,0 +1,9 @@
+{
+  "job_id": "hist_07_nefertiti_berlin_bust",
+  "decision": "PASS",
+  "score": 100,
+  "reasons": [],
+  "script_hash": "79aaf64a0cf346ee7ecc7ec65fbe7c5aaaa8b8388df9614c7d42d5dc6f178ba0",
+  "render_hash": "593f1e2a0f6f785efe9c6a8cfbebf2ba77c1d8a85cfa7f6c58e71e2ea4d528b6",
+  "fallback_detected": false
+}

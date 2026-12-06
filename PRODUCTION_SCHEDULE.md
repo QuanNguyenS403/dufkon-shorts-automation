@@ -1,6 +1,6 @@
 # BẢNG ĐỐI CHIẾU SẢN XUẤT & LỊCH ĐĂNG YOUTUBE SHORTS (Dufkon)
 
-- **Cập nhật lần cuối:** `2026-12-06T20:38:08.354290+07:00`
+- **Cập nhật lần cuối:** `2026-12-07T00:36:59.370176+07:00`
 - **Kênh YouTube:** `Dufkon` (`UCVEH1Fr34ceSw4FY27i656A`)
 - **Khung giờ đăng cố định:** `02:00, 19:00` hàng ngày (`2 video/ngày`, Múi giờ `+07:00`)
 - **Tổng số Job đã tạo:** `52` | **Đã Render MP4:** `52` | **Đã Upload & Lên lịch:** `52`
@@ -19,13 +19,13 @@
 | 8 | `batch_14_jupiter_swallows_earth` | [`pssnsDhAaI0`](https://www.youtube.com/shorts/pssnsDhAaI0) | **PUBLIC_LIVE** | `2026-12-01T02:00:00+07:00` | 31.1s / 28.29 MB | 22 views / 0 likes | What Would You See If You Fell Inside Jupiter's Atmosphere? (Metallic  |
 | 9 | `batch_08_rogue_planet` | [`OL_neHGj6nQ`](https://www.youtube.com/shorts/OL_neHGj6nQ) | **PUBLIC_LIVE** | `2026-12-01T19:00:00+07:00` | 29.43s / 32.31 MB | 1013 views / 9 likes | What If A Rogue Planet Entered Our Solar System? (Gravitational Catast |
 | 10 | `batch_15_sun_becomes_black_hole` | [`dGJyI4AWhgk`](https://www.youtube.com/shorts/dGJyI4AWhgk) | **PUBLIC_LIVE** | `2026-12-02T02:00:00+07:00` | 31.52s / 27.54 MB | 939 views / 7 likes | What Happens If You Fall Into a Black Hole? #Shorts |
-| 11 | `batch_16_ocean_drains_mariana` | [`qL4nBbT4iTs`](https://www.youtube.com/shorts/qL4nBbT4iTs) | **PUBLIC_LIVE** | `2026-12-03T19:00:00+07:00` | 29.43s / 34.3 MB | 43 views / 0 likes | What If A 10-Meter Drain Opened At The Bottom Of The Mariana Trench? # |
-| 12 | `batch_17_gamma_ray_burst` | [`yYs2sREt-W0`](https://www.youtube.com/shorts/yYs2sREt-W0) | **PUBLIC_LIVE** | `2026-12-04T02:00:00+07:00` | 29.66s / 23.39 MB | 186 views / 4 likes | What If A Gamma-Ray Burst Hit Earth From 1,000 Light-Years Away? #Shor |
-| 13 | `batch_18_gravity_doubles` | [`E1PLlGkpAUI`](https://www.youtube.com/shorts/E1PLlGkpAUI) | **PUBLIC_LIVE** | `2026-12-04T19:00:00+07:00` | 30.77s / 25.15 MB | 264 views / 0 likes | What If Earth's Gravity Suddenly Doubled Right Now? (Structural & Huma |
-| 14 | `batch_19_venus_terraforming` | [`T5d7QMiqMqc`](https://www.youtube.com/shorts/T5d7QMiqMqc) | **PUBLIC_LIVE** | `2026-12-05T02:00:00+07:00` | 36.67s / 35.36 MB | 1094 views / 22 likes | What Happens on Venus Without a Spacesuit? 🌋 |
-| 15 | `batch_20_false_vacuum_decay` | [`TNf64bODNdo`](https://www.youtube.com/shorts/TNf64bODNdo) | **PUBLIC_LIVE** | `2026-12-05T19:00:00+07:00` | 32.2s / 22.19 MB | 205 views / 0 likes | The Quantum Bubble That Can Delete Reality Instantly |
-| 16 | `batch_21_supervolcano_yellowstone` | [`WDMskU04FYg`](https://www.youtube.com/shorts/WDMskU04FYg) | **PUBLIC_LIVE** | `2026-12-06T02:00:00+07:00` | 31.72s / 33.12 MB | 91 views / 1 likes | What If Yellowstone Erupted Today? |
-| 17 | `batch_22_time_stops_1_minute` | [`twJxJMbkvqA`](https://www.youtube.com/shorts/twJxJMbkvqA) | **PUBLIC_LIVE** | `2026-12-06T19:00:00+07:00` | 32.33s / 39.09 MB | 212 views / 0 likes | What Happens If Time Stops For Everyone But You? (Physics Explains) |
+| 11 | `batch_16_ocean_drains_mariana` | [`qL4nBbT4iTs`](https://www.youtube.com/shorts/qL4nBbT4iTs) | **PUBLIC_LIVE** | `2026-12-03T19:00:00+07:00` | 29.27s / 27.75 MB | 43 views / 0 likes | What If A 10-Meter Drain Opened At The Bottom Of The Mariana Trench? # |
+| 12 | `batch_17_gamma_ray_burst` | [`yYs2sREt-W0`](https://www.youtube.com/shorts/yYs2sREt-W0) | **PUBLIC_LIVE** | `2026-12-04T02:00:00+07:00` | 29.33s / 23.21 MB | 186 views / 4 likes | What If A Gamma-Ray Burst Hit Earth From 1,000 Light-Years Away? #Shor |
+| 13 | `batch_18_gravity_doubles` | [`E1PLlGkpAUI`](https://www.youtube.com/shorts/E1PLlGkpAUI) | **PUBLIC_LIVE** | `2026-12-04T19:00:00+07:00` | 31.0s / 24.7 MB | 264 views / 0 likes | What If Earth's Gravity Suddenly Doubled Right Now? (Structural & Huma |
+| 14 | `batch_19_venus_terraforming` | [`T5d7QMiqMqc`](https://www.youtube.com/shorts/T5d7QMiqMqc) | **PUBLIC_LIVE** | `2026-12-05T02:00:00+07:00` | 36.67s / 35.36 MB | 1095 views / 22 likes | What Happens on Venus Without a Spacesuit? 🌋 |
+| 15 | `batch_20_false_vacuum_decay` | [`TNf64bODNdo`](https://www.youtube.com/shorts/TNf64bODNdo) | **PUBLIC_LIVE** | `2026-12-05T19:00:00+07:00` | 32.2s / 22.19 MB | 179 views / 0 likes | The Quantum Bubble That Can Delete Reality Instantly |
+| 16 | `batch_21_supervolcano_yellowstone` | [`WDMskU04FYg`](https://www.youtube.com/shorts/WDMskU04FYg) | **PUBLIC_LIVE** | `2026-12-06T02:00:00+07:00` | 31.72s / 33.12 MB | 106 views / 1 likes | What If Yellowstone Erupted Today? |
+| 17 | `batch_22_time_stops_1_minute` | [`twJxJMbkvqA`](https://www.youtube.com/shorts/twJxJMbkvqA) | **PUBLIC_LIVE** | `2026-12-06T19:00:00+07:00` | 32.33s / 39.09 MB | 215 views / 0 likes | What Happens If Time Stops For Everyone But You? (Physics Explains) |
 | 18 | `batch_23_earth_rings_saturn` | [`00l3KpApDNg`](https://www.youtube.com/shorts/00l3KpApDNg) | **SCHEDULED_ON_YOUTUBE** | `2026-12-07T02:00:00+07:00` | 27.31s / 20.97 MB | 0 views / 0 likes | What If Earth Had Giant Rings Like Saturn? |
 | 19 | `batch_24_antimatter_gram` | [`pM7KyaovmZY`](https://www.youtube.com/shorts/pM7KyaovmZY) | **SCHEDULED_ON_YOUTUBE** | `2026-12-07T19:00:00+07:00` | 30.47s / 27.2 MB | 0 views / 0 likes | What If One Gram of Antimatter Dropped in Your City? |
 | 20 | `batch_25_titan_methane_rain` | [`_G2UGXZ8Bro`](https://www.youtube.com/shorts/_G2UGXZ8Bro) | **SCHEDULED_ON_YOUTUBE** | `2026-12-08T02:00:00+07:00` | 26.17s / 28.94 MB | 0 views / 0 likes | What If It Rained Gasoline on Titan? 🌧️🧊 #Shorts |

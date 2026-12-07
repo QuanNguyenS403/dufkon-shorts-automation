@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T16:42:47.724819+07:00",
+  "updated_at": "2026-12-07T19:00:27.310976+07:00",
   "channel_id": "UCVEH1Fr34ceSw4FY27i656A",
   "channel_title": "Dufkon",
   "daily_slots": [
@@ -10,9 +10,9 @@
   "total_jobs": 54,
   "total_rendered_mp4": 54,
   "total_uploaded_to_youtube": 54,
-  "public_live_count": 16,
-  "future_scheduled_slots": 29,
-  "future_scheduled_buffer_days": 14.5,
+  "public_live_count": 17,
+  "future_scheduled_slots": 28,
+  "future_scheduled_buffer_days": 14.0,
   "unscheduled_orphan_jobs": [],
   "videos": [
     {
@@ -249,7 +249,7 @@
       "privacy_status": "public",
       "publish_at_local": "2026-12-06T02:00:00+07:00",
       "uploaded_at": "2026-11-26T15:04:05.422345+07:00",
-      "views": 136,
+      "views": 138,
       "likes": 1,
       "comments": 0
     },
@@ -283,7 +283,7 @@
       "privacy_status": "public",
       "publish_at_local": "2026-12-07T02:00:00+07:00",
       "uploaded_at": "2026-11-26T15:32:30.288399+07:00",
-      "views": 116,
+      "views": 117,
       "likes": 0,
       "comments": 0
     },
@@ -296,8 +296,8 @@
       "mp4_duration_s": 30.47,
       "video_id": "pM7KyaovmZY",
       "youtube_url": "https://www.youtube.com/shorts/pM7KyaovmZY",
-      "state": "SCHEDULED_ON_YOUTUBE",
-      "privacy_status": "private",
+      "state": "PUBLIC_LIVE",
+      "privacy_status": "public",
       "publish_at_local": "2026-12-07T19:00:00+07:00",
       "uploaded_at": "2026-11-26T15:41:55.188463+07:00",
       "views": 0,

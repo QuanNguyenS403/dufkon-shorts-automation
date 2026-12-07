@@ -1,0 +1,84 @@
+{
+  "id": "hist_09_spartan_warriors_armor",
+  "niche": "ancient_history_mythology",
+  "language": "en",
+  "category_id": "28",
+  "contains_synthetic_media": true,
+  "voice": "en-US-AndrewMultilingualNeural",
+  "voices": {
+    "host": "en-US-AndrewMultilingualNeural",
+    "guest": "en-US-AvaMultilingualNeural"
+  },
+  "voice_rate": "+6%",
+  "character_setting_bible": "Photorealistic cinematic 8k, dramatic museum lighting, deep shadows, high-contrast copper and bronze metallic sheens, authentic UV polychrome pigment remnants, no text, no watermark",
+  "title": "Spartan 300: Hollywood vs. Real Bronze Armor",
+  "description": "Forget oiled Hollywood abs and leather straps—archaeological bronze armor and skeletal data reveal the brutal, terrifying truth of Spartan warriors in battle. (AI-assisted historical & archaeological inquiry) Drop a comment: Would you survive a Spartan phalanx charge? #Spartans #AncientHistory #HistoryFacts #Shorts",
+  "tags": [
+    "Spartan warriors",
+    "Ancient history",
+    "Greek armor",
+    "Archaeology",
+    "300 movie",
+    "History facts",
+    "Bronze age"
+  ],
+  "scenes": [
+    {
+      "index": 1,
+      "speaker": "host",
+      "clip_file": "clips/scene_01.mp4",
+      "narration": "Hollywood lied to you about the Spartan 300. They wore fifty pounds of solid bronze, not leather underwear.",
+      "flow_prompt": "Cinematic close-up of a heavy archaic Greek Corinthian bronze helmet with intricate hammered details under dramatic museum spotlight, no text, no watermark",
+      "stock_query": "Greek bronze helmet",
+      "source_citation": "Herodotus Histories Book 7",
+      "transition": "auto",
+      "show_presenter": true
+    },
+    {
+      "index": 2,
+      "speaker": "guest",
+      "clip_file": "clips/scene_02.mp4",
+      "narration": "CT scans of Laconian skeletal remains prove Sparta's hoplites possessed extreme bone density and severe spinal asymmetry from childhood shield training.",
+      "flow_prompt": "Ultra-detailed archaeological CT scan visualization of an ancient human skeletal clavicle and ribcage showing heavy biomechanical stress fractures, no text, no watermark",
+      "stock_query": "ancient human skeleton museum",
+      "source_citation": "Plutarch Life of Lycurgus",
+      "transition": "smoothleft",
+      "show_presenter": false
+    },
+    {
+      "index": 3,
+      "speaker": "host",
+      "clip_file": "clips/scene_03.mp4",
+      "narration": "And their iconic red cloaks weren't meant to look stylish. They served a terrifying medical purpose.",
+      "flow_prompt": "Dramatic cinematic shot of a deep crimson woolen military cloak draped over jagged bronze greaves in a dark Spartan barracks, no text, no watermark",
+      "stock_query": "red ancient cloak",
+      "source_citation": "Xenophon Constitution of the Lacedaemonians",
+      "transition": "dissolve",
+      "show_presenter": false
+    },
+    {
+      "index": 4,
+      "speaker": "guest",
+      "clip_file": "clips/scene_04.mp4",
+      "narration": "Ultraviolet polychrome analysis confirms Spartan bronze armor was originally painted in blinding geometric patterns with real animal blood pigments.",
+      "flow_prompt": "Macro shot of ancient bronze shield rim glowing under UV laboratory light revealing hidden crimson painted pigments, no text, no watermark",
+      "stock_query": "ancient Greek shield",
+      "source_citation": "Archaeological Institute of America UV analysis reports",
+      "transition": "wipeup",
+      "show_presenter": false
+    },
+    {
+      "index": 5,
+      "speaker": "host",
+      "clip_file": "clips/scene_05.mp4",
+      "narration": "They were not cinematic bodybuilders. They were heavily armored human tanks. Drop your thoughts in the comments!",
+      "flow_prompt": "Cinematic wide shot of a full Spartan phalanx wall in deep battle formation pushing forward with massive round hoplon shields, no text, no watermark",
+      "stock_query": "Greek statue museum",
+      "source_citation": "Thucydides History of the Peloponnesian War",
+      "transition": "circleopen",
+      "show_presenter": false
+    }
+  ],
+  "resolved_presenter_layout": "hybrid",
+  "presenter_pair": "natural_studio"
+}

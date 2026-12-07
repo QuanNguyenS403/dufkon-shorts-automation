@@ -1,10 +1,10 @@
 # BẢNG ĐỐI CHIẾU SẢN XUẤT & LỊCH ĐĂNG YOUTUBE SHORTS (Dufkon)
 
-- **Cập nhật lần cuối:** `2026-12-07T16:24:07.991450+07:00`
+- **Cập nhật lần cuối:** `2026-12-07T16:42:47.724819+07:00`
 - **Kênh YouTube:** `Dufkon` (`UCVEH1Fr34ceSw4FY27i656A`)
 - **Khung giờ đăng cố định:** `02:00, 19:00` hàng ngày (`2 video/ngày`, Múi giờ `+07:00`)
-- **Tổng số Job đã tạo:** `53` | **Đã Render MP4:** `53` | **Đã Upload & Lên lịch:** `53`
-- **Số video đã Công khai (Public):** `16` | **Quỹ dự trữ đã hẹn giờ:** `28 video (14.0 ngày)`
+- **Tổng số Job đã tạo:** `54` | **Đã Render MP4:** `54` | **Đã Upload & Lên lịch:** `54`
+- **Số video đã Công khai (Public):** `16` | **Quỹ dự trữ đã hẹn giờ:** `29 video (14.5 ngày)`
 - **Số video bỏ sót chưa lên lịch (Orphans):** `0` (Không có - 0% bỏ sót)
 
 | STT | Mã Job (`job_id`) | Video ID | Trạng thái YouTube | Lịch phát sóng (`+07:00`) | Thời lượng / Size | Views / Likes | Tiêu đề |
@@ -17,9 +17,9 @@
 | 6 | `batch_13_speed_of_light_needle` | [`Bv87HOx6xcc`](https://www.youtube.com/shorts/Bv87HOx6xcc) | **PUBLIC_LIVE** | `2026-11-30T02:00:00+07:00` | 31.63s / 35.08 MB | 102 views / 2 likes | What If A Sewing Needle Hit Earth At 99% The Speed Of Light? (Relativi |
 | 7 | `batch_14_jupiter_swallows_earth` | [`pssnsDhAaI0`](https://www.youtube.com/shorts/pssnsDhAaI0) | **PUBLIC_LIVE** | `2026-12-01T02:00:00+07:00` | 31.1s / 28.29 MB | 22 views / 0 likes | What Would You See If You Fell Inside Jupiter's Atmosphere? (Metallic  |
 | 8 | `batch_15_sun_becomes_black_hole` | [`dGJyI4AWhgk`](https://www.youtube.com/shorts/dGJyI4AWhgk) | **PUBLIC_LIVE** | `2026-12-02T02:00:00+07:00` | 31.52s / 27.54 MB | 939 views / 7 likes | What Happens If You Fall Into a Black Hole? #Shorts |
-| 9 | `batch_16_ocean_drains_mariana` | [`qL4nBbT4iTs`](https://www.youtube.com/shorts/qL4nBbT4iTs) | **PUBLIC_LIVE** | `2026-12-03T19:00:00+07:00` | 29.27s / 27.75 MB | 43 views / 0 likes | What If A 10-Meter Drain Opened At The Bottom Of The Mariana Trench? # |
-| 10 | `batch_17_gamma_ray_burst` | [`yYs2sREt-W0`](https://www.youtube.com/shorts/yYs2sREt-W0) | **PUBLIC_LIVE** | `2026-12-04T02:00:00+07:00` | 29.33s / 23.21 MB | 186 views / 4 likes | What If A Gamma-Ray Burst Hit Earth From 1,000 Light-Years Away? #Shor |
-| 11 | `batch_18_gravity_doubles` | [`E1PLlGkpAUI`](https://www.youtube.com/shorts/E1PLlGkpAUI) | **PUBLIC_LIVE** | `2026-12-04T19:00:00+07:00` | 31.0s / 24.7 MB | 264 views / 0 likes | What If Earth's Gravity Suddenly Doubled Right Now? (Structural & Huma |
+| 9 | `batch_16_ocean_drains_mariana` | [`qL4nBbT4iTs`](https://www.youtube.com/shorts/qL4nBbT4iTs) | **PUBLIC_LIVE** | `2026-12-03T19:00:00+07:00` | 29.43s / 34.3 MB | 43 views / 0 likes | What If A 10-Meter Drain Opened At The Bottom Of The Mariana Trench? # |
+| 10 | `batch_17_gamma_ray_burst` | [`yYs2sREt-W0`](https://www.youtube.com/shorts/yYs2sREt-W0) | **PUBLIC_LIVE** | `2026-12-04T02:00:00+07:00` | 29.66s / 23.39 MB | 186 views / 4 likes | What If A Gamma-Ray Burst Hit Earth From 1,000 Light-Years Away? #Shor |
+| 11 | `batch_18_gravity_doubles` | [`E1PLlGkpAUI`](https://www.youtube.com/shorts/E1PLlGkpAUI) | **PUBLIC_LIVE** | `2026-12-04T19:00:00+07:00` | 30.77s / 25.15 MB | 264 views / 0 likes | What If Earth's Gravity Suddenly Doubled Right Now? (Structural & Huma |
 | 12 | `batch_19_venus_terraforming` | [`T5d7QMiqMqc`](https://www.youtube.com/shorts/T5d7QMiqMqc) | **PUBLIC_LIVE** | `2026-12-05T02:00:00+07:00` | 36.67s / 35.36 MB | 1094 views / 22 likes | What Happens on Venus Without a Spacesuit? 🌋 |
 | 13 | `batch_20_false_vacuum_decay` | [`TNf64bODNdo`](https://www.youtube.com/shorts/TNf64bODNdo) | **PUBLIC_LIVE** | `2026-12-05T19:00:00+07:00` | 32.2s / 22.19 MB | 179 views / 0 likes | The Quantum Bubble That Can Delete Reality Instantly |
 | 14 | `batch_21_supervolcano_yellowstone` | [`WDMskU04FYg`](https://www.youtube.com/shorts/WDMskU04FYg) | **PUBLIC_LIVE** | `2026-12-06T02:00:00+07:00` | 31.72s / 33.12 MB | 136 views / 1 likes | What If Yellowstone Erupted Today? |
@@ -52,13 +52,14 @@
 | 41 | `hist_06_ramesses_ii_forensic` | [`dhl70TV4qkg`](https://www.youtube.com/shorts/dhl70TV4qkg) | **SCHEDULED_ON_YOUTUBE** | `2026-12-21T02:00:00+07:00` | 36.08s / 40.96 MB | 0 views / 0 likes | What Ramesses II Actually Looked Like at 90 |
 | 42 | `hist_07_nefertiti_berlin_bust` | [`RHKgMsS6Rd0`](https://www.youtube.com/shorts/RHKgMsS6Rd0) | **SCHEDULED_ON_YOUTUBE** | `2026-12-22T02:00:00+07:00` | 38.07s / 37.24 MB | 0 views / 0 likes | The Real Face of Nefertiti Revealed By CT Scan |
 | 43 | `hist_08_alexander_the_great_real` | [`VuD3rvWD4Ak`](https://www.youtube.com/shorts/VuD3rvWD4Ak) | **SCHEDULED_ON_YOUTUBE** | `2026-12-23T02:00:00+07:00` | 36.47s / 40.75 MB | 0 views / 0 likes | Alexander The Great's Real Face: Heterochromia & Battle Scars |
-| 44 | `hist_09_spartan_warriors_armor` | [`xaBu5XVLwEU`](https://www.youtube.com/shorts/xaBu5XVLwEU) | **SCHEDULED_ON_YOUTUBE** | `2026-12-24T02:00:00+07:00` | 35.71s / 30.46 MB | 0 views / 0 likes | Spartan 300 Lies: What They Actually Looked Like |
-| 45 | `batch_01_deepest_ocean` | [`1T7rliOWtgA`](https://www.youtube.com/shorts/1T7rliOWtgA) | **PRIVATE** | `2026-11-24T19:00:00+07:00` | 31.83s / 94.44 MB | 0 views / 0 likes | What Happens to Your Body in the Mariana Trench? |
-| 46 | `batch_02_stop_sleeping` | [`jVqiVT4H49k`](https://www.youtube.com/shorts/jVqiVT4H49k) | **PRIVATE** | `2026-11-25T19:00:00+07:00` | 34.26s / 75.01 MB | 0 views / 0 likes | What Happens If You Don't Sleep for 11 Days? |
-| 47 | `batch_09_lightning_strike` | [`ViiwCQhNU4I`](https://www.youtube.com/shorts/ViiwCQhNU4I) | **PRIVATE** | `2026-11-26T02:00:00+07:00` | 29.22s / 23.53 MB | 0 views / 0 likes | What Actually Happens When Lightning Strikes An Airplane? (Faraday Shi |
-| 48 | `batch_03_earth_stops_spinning` | [`tkOHse5M3xM`](https://www.youtube.com/shorts/tkOHse5M3xM) | **PRIVATE** | `2026-11-26T19:00:00+07:00` | 31.94s / 73.36 MB | 0 views / 0 likes | What If Earth Stopped Spinning for 1 Second? |
-| 49 | `batch_04_sun_goes_dark` | [`8aaZnVgNDE8`](https://www.youtube.com/shorts/8aaZnVgNDE8) | **PRIVATE** | `2026-11-27T19:00:00+07:00` | 29.35s / 61.49 MB | 0 views / 0 likes | What If The Sun Just Turned Off For 24 Hours? |
-| 50 | `batch_05_black_hole_fall` | [`oQ3hyk5x4wU`](https://www.youtube.com/shorts/oQ3hyk5x4wU) | **PRIVATE** | `2026-11-28T19:00:00+07:00` | 31.47s / 45.02 MB | 0 views / 0 likes | What Happens If You Fall Into a Black Hole? #Shorts |
-| 51 | `batch_06_absolute_zero` | [`M9lyuv1pEN8`](https://www.youtube.com/shorts/M9lyuv1pEN8) | **PRIVATE** | `2026-11-29T19:00:00+07:00` | 30.67s / 50.2 MB | 0 views / 0 likes | What Happens When Matter Reaches Absolute Zero? (Superfluids & Quantum |
-| 52 | `batch_07_neutron_star` | [`MQfUBewDgyY`](https://www.youtube.com/shorts/MQfUBewDgyY) | **PRIVATE** | `2026-11-30T19:00:00+07:00` | 30.49s / 74.31 MB | 0 views / 0 likes | What If A Teaspoon of Neutron Star Landed On Earth? (Massive Gravitati |
-| 53 | `batch_08_rogue_planet` | [`OL_neHGj6nQ`](https://www.youtube.com/shorts/OL_neHGj6nQ) | **PRIVATE** | `2026-12-01T19:00:00+07:00` | 29.43s / 32.31 MB | 0 views / 0 likes | What If A Rogue Planet Entered Our Solar System? (Gravitational Catast |
+| 44 | `hist_09_spartan_warriors_armor_local` | [`0rPVzNM8V1s`](https://www.youtube.com/shorts/0rPVzNM8V1s) | **SCHEDULED_ON_YOUTUBE** | `2026-12-23T19:00:00+07:00` | 37.8s / 42.95 MB | 0 views / 0 likes | Spartan 300: Hollywood vs. Real Bronze Armor |
+| 45 | `hist_09_spartan_warriors_armor` | [`xaBu5XVLwEU`](https://www.youtube.com/shorts/xaBu5XVLwEU) | **SCHEDULED_ON_YOUTUBE** | `2026-12-24T02:00:00+07:00` | 37.8s / 42.95 MB | 0 views / 0 likes | Spartan 300 Lies: What They Actually Looked Like |
+| 46 | `batch_01_deepest_ocean` | [`1T7rliOWtgA`](https://www.youtube.com/shorts/1T7rliOWtgA) | **PRIVATE** | `2026-11-24T19:00:00+07:00` | 31.83s / 94.44 MB | 0 views / 0 likes | What Happens to Your Body in the Mariana Trench? |
+| 47 | `batch_02_stop_sleeping` | [`jVqiVT4H49k`](https://www.youtube.com/shorts/jVqiVT4H49k) | **PRIVATE** | `2026-11-25T19:00:00+07:00` | 34.26s / 75.01 MB | 0 views / 0 likes | What Happens If You Don't Sleep for 11 Days? |
+| 48 | `batch_09_lightning_strike` | [`ViiwCQhNU4I`](https://www.youtube.com/shorts/ViiwCQhNU4I) | **PRIVATE** | `2026-11-26T02:00:00+07:00` | 29.22s / 23.53 MB | 0 views / 0 likes | What Actually Happens When Lightning Strikes An Airplane? (Faraday Shi |
+| 49 | `batch_03_earth_stops_spinning` | [`tkOHse5M3xM`](https://www.youtube.com/shorts/tkOHse5M3xM) | **PRIVATE** | `2026-11-26T19:00:00+07:00` | 31.94s / 73.36 MB | 0 views / 0 likes | What If Earth Stopped Spinning for 1 Second? |
+| 50 | `batch_04_sun_goes_dark` | [`8aaZnVgNDE8`](https://www.youtube.com/shorts/8aaZnVgNDE8) | **PRIVATE** | `2026-11-27T19:00:00+07:00` | 29.35s / 61.49 MB | 0 views / 0 likes | What If The Sun Just Turned Off For 24 Hours? |
+| 51 | `batch_05_black_hole_fall` | [`oQ3hyk5x4wU`](https://www.youtube.com/shorts/oQ3hyk5x4wU) | **PRIVATE** | `2026-11-28T19:00:00+07:00` | 31.47s / 45.02 MB | 0 views / 0 likes | What Happens If You Fall Into a Black Hole? #Shorts |
+| 52 | `batch_06_absolute_zero` | [`M9lyuv1pEN8`](https://www.youtube.com/shorts/M9lyuv1pEN8) | **PRIVATE** | `2026-11-29T19:00:00+07:00` | 30.67s / 50.2 MB | 0 views / 0 likes | What Happens When Matter Reaches Absolute Zero? (Superfluids & Quantum |
+| 53 | `batch_07_neutron_star` | [`MQfUBewDgyY`](https://www.youtube.com/shorts/MQfUBewDgyY) | **PRIVATE** | `2026-11-30T19:00:00+07:00` | 30.49s / 74.31 MB | 0 views / 0 likes | What If A Teaspoon of Neutron Star Landed On Earth? (Massive Gravitati |
+| 54 | `batch_08_rogue_planet` | [`OL_neHGj6nQ`](https://www.youtube.com/shorts/OL_neHGj6nQ) | **PRIVATE** | `2026-12-01T19:00:00+07:00` | 29.43s / 32.31 MB | 0 views / 0 likes | What If A Rogue Planet Entered Our Solar System? (Gravitational Catast |

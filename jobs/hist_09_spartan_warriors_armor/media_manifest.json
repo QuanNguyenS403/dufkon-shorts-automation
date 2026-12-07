@@ -1,0 +1,60 @@
+{
+  "job_id": "hist_09_spartan_warriors_armor",
+  "assets": [
+    {
+      "scene_index": 1,
+      "source_provider": "wikimedia",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Cleopatra_VII%2C_marble%2C_Vatican_Museums%2C_Pius-Clementine_Museum%2C_Room_of_the_Greek_Cross.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "matched_query": "Greek statue museum",
+      "license_name": "Wikimedia Commons (Check Attribution)",
+      "commercial_allowed": true,
+      "checksum_sha256": "fd47604c30b77a064eca5cc4748bf12bd772ce95aa310d3298bb2f8bcbceea29",
+      "local_path": "clips/scene_01.jpg",
+      "fetched_at": "2026-12-07T09:22:07.487957+00:00"
+    },
+    {
+      "scene_index": 2,
+      "source_provider": "wikimedia",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Ancient_Greece_Marble_Statue_Armor_Detail_%2828498619625%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "matched_query": "ancient Greek armor",
+      "license_name": "Wikimedia Commons (Check Attribution)",
+      "commercial_allowed": true,
+      "checksum_sha256": "1b122eb1af6038cc792d673194df63f26951b3364b5dd5387b9873583a2cca93",
+      "local_path": "clips/scene_02.jpg",
+      "fetched_at": "2026-12-07T09:22:08.097502+00:00"
+    },
+    {
+      "scene_index": 3,
+      "source_provider": "wikimedia",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Air_Force%27s_Parker_Brown_and_Mason_McCormick.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "matched_query": "Spartan warrior helmet",
+      "license_name": "Wikimedia Commons (Check Attribution)",
+      "commercial_allowed": true,
+      "checksum_sha256": "8a6fe5b805890b9cd30d305a7ddb55758c756a3e1cb913a940c4f7a3de5889ae",
+      "local_path": "clips/scene_03.jpg",
+      "fetched_at": "2026-12-07T09:22:08.532228+00:00"
+    },
+    {
+      "scene_index": 4,
+      "source_provider": "wikimedia",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/A_plastered_skull_from_the_ancient_city_of_Jericho_in_Palestine_7000_BCE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "matched_query": "ancient skull archaeological",
+      "license_name": "Wikimedia Commons (Check Attribution)",
+      "commercial_allowed": true,
+      "checksum_sha256": "40f0a23dc31a4a8d2ee04257719f47bbcaaba6ee66c89123483d16da56ca8be6",
+      "local_path": "clips/scene_04.jpg",
+      "fetched_at": "2026-12-07T09:22:09.080226+00:00"
+    },
+    {
+      "scene_index": 5,
+      "source_provider": "wikimedia",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Athenian_hoplite_transparent_bg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "matched_query": "Greek hoplite phalanx",
+      "license_name": "Wikimedia Commons (Check Attribution)",
+      "commercial_allowed": true,
+      "checksum_sha256": "7e747fc0f449afbd968a986947f6d3ef426678ff9642d0706e9f1fbc9942abfd",
+      "local_path": "clips/scene_05.png",
+      "fetched_at": "2026-12-07T09:22:09.565412+00:00"
+    }
+  ]
+}

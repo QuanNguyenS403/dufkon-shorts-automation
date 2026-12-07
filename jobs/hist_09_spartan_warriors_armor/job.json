@@ -1,0 +1,85 @@
+{
+  "id": "hist_09_spartan_warriors_armor",
+  "niche": "ancient_history_mythology",
+  "language": "en",
+  "category_id": "28",
+  "contains_synthetic_media": true,
+  "voice": "en-US-AndrewMultilingualNeural",
+  "voices": {
+    "host": "en-US-AndrewMultilingualNeural",
+    "guest": "en-US-AvaMultilingualNeural"
+  },
+  "voice_rate": "+6%",
+  "character_setting_bible": "Cinematic historical documentary style, dark museum lighting with warm golden key lights, hyper-detailed textures of weathered bronze, iron, and ancient pigments, high-contrast rim lighting, photorealistic 8k, no text, no watermark",
+  "title": "Spartan 300 Lies: What They Actually Looked Like",
+  "description": "Hollywood lied to you about Spartan warriors. Forensic archaeology reveals their actual appearance in battle, stripping away the cinematic oil and abs. (AI-assisted historical & archaeological inquiry) Would you survive the Spartan agoge? Drop your thoughts below! #Spartan #AncientHistory #HistoryShorts #Archaeology #300",
+  "tags": [
+    "Spartan warriors",
+    "ancient history",
+    "archaeology",
+    "300 movie",
+    "bronze armor",
+    "history myths",
+    "Spartan reality",
+    "historical forensics"
+  ],
+  "scenes": [
+    {
+      "index": 1,
+      "speaker": "host",
+      "clip_file": "clips/scene_01.mp4",
+      "narration": "Hollywood told you Spartan warriors fought shirtless with oiled abs. That is completely false.",
+      "flow_prompt": "Cinematic side-by-side comparison of a oiled Hollywood movie warrior and a heavily armored Greek hoplite in bronze armor, high contrast rim lighting, ultra-detailed textures, no text, no watermark",
+      "stock_query": "Greek statue museum",
+      "source_citation": "Herodotus Histories Book VII",
+      "transition": "auto",
+      "show_presenter": false
+    },
+    {
+      "index": 2,
+      "speaker": "guest",
+      "clip_file": "clips/scene_02.mp4",
+      "narration": "Archaeological finds and contemporary vase paintings prove they wore heavy bronze panoplies weighing over seventy pounds.",
+      "flow_prompt": "An authentic ancient Greek Corinthian bronze helmet and heavy hoplite chest plate displayed in a dark museum showcase with dramatic amber lighting, no text, no watermark",
+      "stock_query": "ancient Greek armor",
+      "source_citation": "Archaeological Museum of Athens artifact records",
+      "transition": "dissolve",
+      "show_presenter": false
+    },
+    {
+      "index": 3,
+      "speaker": "host",
+      "clip_file": "clips/scene_03.mp4",
+      "narration": "And their famous red capes wasn't for fashion. The crimson dye specifically masked blood loss during brutal close-quarters combat.",
+      "flow_prompt": "Close up of a weathered crimson woolen military cloak fastened with a bronze fibula pin, blowing in the wind against a rocky Spartan landscape, no text, no watermark",
+      "stock_query": "Spartan warrior helmet",
+      "source_citation": "Plutarch Life of Lycurgus",
+      "transition": "smoothleft",
+      "show_presenter": false
+    },
+    {
+      "index": 4,
+      "speaker": "guest",
+      "clip_file": "clips/scene_04.mp4",
+      "narration": "Skeletal remains from the Peloponnese reveal severe cranial trauma and bone fusion, proving their lethal frontline phalanx tactics.",
+      "flow_prompt": "Forensic anthropologist examining an ancient bronze spearhead and weathered human skull on a dark wooden table, dramatic cinematic lighting, no text, no watermark",
+      "stock_query": "ancient skull archaeological",
+      "source_citation": "Anthropological analysis of Peloponnesian battle graves",
+      "transition": "zoomin",
+      "show_presenter": false
+    },
+    {
+      "index": 5,
+      "speaker": "host",
+      "clip_file": "clips/scene_05.mp4",
+      "narration": "They were heavily armored industrial killing machines, not runway models. Which historical myth should we shatter next?",
+      "flow_prompt": "A phalanx of Spartan hoplites holding interlocking bronze shields forming an impenetrable wall under a stormy sky, hyper-detailed, no text, no watermark",
+      "stock_query": "Greek hoplite phalanx",
+      "source_citation": "Thucydides History of the Peloponnesian War",
+      "transition": "circleopen",
+      "show_presenter": false
+    }
+  ],
+  "resolved_presenter_layout": "fullscreen",
+  "presenter_pair": "mixed_real_first"
+}

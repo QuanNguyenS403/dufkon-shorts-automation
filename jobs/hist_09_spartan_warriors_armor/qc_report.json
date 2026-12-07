@@ -1,0 +1,11 @@
+{
+  "job_id": "hist_09_spartan_warriors_armor",
+  "decision": "PASS",
+  "score": 97,
+  "reasons": [
+    "Missing #Shorts tag in title/description."
+  ],
+  "script_hash": "4fdc81892bdac4290637cf9fda3904918b6fc50c33b446c566d285c8ec1801cf",
+  "render_hash": "56a53c4c58ec9d8af9dbcec5f7a65038242b6d5088e0517e55086c45ff153eff",
+  "fallback_detected": false
+}

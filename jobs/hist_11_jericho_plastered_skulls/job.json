@@ -1,0 +1,84 @@
+{
+  "id": "hist_11_jericho_plastered_skulls",
+  "niche": "ancient_history_mythology",
+  "language": "en",
+  "category_id": "28",
+  "contains_synthetic_media": true,
+  "voice": "en-US-AndrewMultilingualNeural",
+  "voices": {
+    "host": "en-US-AndrewMultilingualNeural",
+    "guest": "en-US-AvaMultilingualNeural"
+  },
+  "voice_rate": "+6%",
+  "character_setting_bible": "Cinematic documentary style, moody warm museum lighting, ultra-detailed micro-CT scans, hyper-realistic forensic modeling, dramatic contrast, warm terracotta and dusty ochre palette, ultra-sharp focus, cinematic shallow depth of field.",
+  "title": "Reconstructing the 9,000-Year-Old Jericho Skulls",
+  "description": "9,000 years ago, inhabitants of Neolithic Jericho sculpted faces out of plaster directly onto human skulls. Modern micro-CT scans allowed forensic artists to rebuild their real faces without damaging the bone. What do you think of this ancient ancestral ritual? (AI-assisted historical & archaeological inquiry) #Shorts #Archaeology #History #Jericho #Forensics",
+  "tags": [
+    "Jericho skulls",
+    "forensic reconstruction",
+    "Neolithic history",
+    "archaeology",
+    "British Museum",
+    "micro CT scan",
+    "ancient history"
+  ],
+  "scenes": [
+    {
+      "index": 1,
+      "speaker": "host",
+      "clip_file": "clips/scene_01.mp4",
+      "narration": "Think ancient humans left no real portraits? 9,000 years ago, people in Jericho sculpted plaster faces over real skulls.",
+      "flow_prompt": "Cinematic close-up of an authentic Neolithic plastered skull from Jericho embedded with polished cowrie shell eyes, warm directional museum spot lighting, moody dust particles, photorealistic ancient artifact texture, 8k resolution, no text, no watermark",
+      "stock_query": "Jericho skull museum",
+      "source_citation": "Kathleen Kenyon excavations at Tell es-Sultan (1953)",
+      "transition": "auto",
+      "show_presenter": false
+    },
+    {
+      "index": 2,
+      "speaker": "guest",
+      "clip_file": "clips/scene_02.mp4",
+      "narration": "British Museum scientists used micro-CT scans to peer beneath the plaster layer without damaging the fragile bone inside.",
+      "flow_prompt": "High-tech volumetric 3D micro-CT scan of an ancient human skull revealing bone density and cross-sectional facial structures in glowing amber light, photorealistic scientific visual, no text, no watermark",
+      "stock_query": "CT scan skull",
+      "source_citation": "British Museum Micro-CT Scan & Forensic Imaging (2016)",
+      "transition": "zoomin",
+      "show_presenter": false
+    },
+    {
+      "index": 3,
+      "speaker": "host",
+      "clip_file": "clips/scene_03.mp4",
+      "narration": "The scans revealed broken teeth, abscesses, and intentional head binding performed during early infancy.",
+      "flow_prompt": "Forensic anatomical rendering of cranial deformation and ancient dental wear on a Neolithic skull, cinematic warm rim light, ultra-detailed bone texture, photorealistic scientific visualization, no text, no watermark",
+      "stock_query": "ancient skull bone",
+      "source_citation": "Physical Anthropology Analysis of Tell es-Sultan Remains",
+      "transition": "smoothleft",
+      "show_presenter": false
+    },
+    {
+      "index": 4,
+      "speaker": "guest",
+      "clip_file": "clips/scene_04.mp4",
+      "narration": "By layering digital muscle and skin over the scanned cranium, forensic artists unveiled a middle-aged man's genuine face.",
+      "flow_prompt": "Step-by-step forensic facial reconstruction showing muscle tissue layers building up to a realistic lifelike portrait of a Neolithic Levant man, dramatic studio lighting, photorealistic 8k detail, no text, no watermark",
+      "stock_query": "forensic facial reconstruction",
+      "source_citation": "RN-NS forensic facial reconstruction methodology",
+      "transition": "dissolve",
+      "show_presenter": false
+    },
+    {
+      "index": 5,
+      "speaker": "host",
+      "clip_file": "clips/scene_05.mp4",
+      "narration": "This wasn't just art—it was ancestor worship. Would you preserve your ancestor's skull like this?",
+      "flow_prompt": "Hyper-realistic forensic portrait of a 9,000-year-old Jericho man looking into camera with realistic eyes, atmospheric cinematic lighting, moody dusty background, museum showcase aesthetic, no text, no watermark",
+      "stock_query": "ancient human portrait",
+      "source_citation": "Pre-Pottery Neolithic B Mortuary Ritual Studies",
+      "transition": "wipeup",
+      "show_presenter": false
+    }
+  ],
+  "resolved_presenter_layout": "fullscreen",
+  "presenter_pair": "natural_studio"
+}

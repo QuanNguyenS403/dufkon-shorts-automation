@@ -1,0 +1,86 @@
+{
+  "id": "hist_10_roman_gladiator_bones",
+  "niche": "ancient_history_mythology",
+  "language": "en",
+  "category_id": "28",
+  "contains_synthetic_media": true,
+  "voice": "en-US-AndrewMultilingualNeural",
+  "voices": {
+    "host": "en-US-AndrewMultilingualNeural",
+    "guest": "en-US-AvaMultilingualNeural"
+  },
+  "voice_rate": "+6%",
+  "character_setting_bible": "Cinematic historical documentary style, photorealistic dramatic museum lighting, rich dramatic shadows, golden hour rim lighting, highly detailed textures, no text, no watermark",
+  "title": "What A Real Roman Gladiator Actually Looked Like",
+  "description": "Forget Russell Crowe. Forensic bone analysis from the 2005 Ephesus graveyard excavation reveals the surprising, heavy-set physical reality of ancient Roman gladiators. (AI-assisted historical & archaeological inquiry). Would you survive the arena? Let us know in the comments. #Gladiator #AncientRome #History #Archaeology #Shorts",
+  "tags": [
+    "Roman Gladiator",
+    "Ancient Rome",
+    "Archaeology",
+    "Ephesus Graveyard",
+    "History",
+    "Forensic Reconstruction",
+    "Gladiator Diet",
+    "Ancient History",
+    "Shorts"
+  ],
+  "scenes": [
+    {
+      "index": 1,
+      "speaker": "host",
+      "clip_file": "clips/scene_01.mp4",
+      "narration": "Hollywood lied to you. Gladiator bodies were nothing like shredded modern bodybuilders.",
+      "flow_prompt": "Cinematic side-by-side comparison of a lean modern action star versus a dense, muscular ancient Roman statue under dramatic rim lighting, photorealistic, 8k resolution, no text, no watermark",
+      "stock_query": "Roman marble bust",
+      "source_citation": "Ephesus Archaeological Excavation Project",
+      "transition": "auto",
+      "show_presenter": true
+    },
+    {
+      "index": 2,
+      "speaker": "guest",
+      "clip_file": "clips/scene_02.mp4",
+      "narration": "The 2005 forensic excavation of a gladiator graveyard in Ephesus proved they carried heavy abdominal fat.",
+      "flow_prompt": "Forensic anthropologist examining ancient human skeletal remains in a dimly lit archaeological laboratory, detailed bones and measurement calipers, hyper-realistic, no text, no watermark",
+      "stock_query": "archaeology museum skeleton",
+      "source_citation": "Grossschmidt et al., Institute of Forensic Medicine, Medical University of Vienna",
+      "transition": "dissolve",
+      "show_presenter": true
+    },
+    {
+      "index": 3,
+      "speaker": "host",
+      "clip_file": "clips/scene_03.mp4",
+      "narration": "Why carry extra weight? That thick layer of fat was actually armor for their vital organs.",
+      "flow_prompt": "Extreme close-up macro view of dense subcutaneous tissue layer over muscle fibers in dramatic cross-section medical illustration style, photorealistic, no text, no watermark",
+      "stock_query": "ancient Roman armor",
+      "source_citation": "Pliny the Elder, Naturalis Historia",
+      "transition": "zoomin",
+      "show_presenter": true
+    },
+    {
+      "index": 4,
+      "speaker": "guest",
+      "clip_file": "clips/scene_04.mp4",
+      "narration": "Their diet consisted almost entirely of barley and beans, giving them the nickname hordearii, or barley-men.",
+      "flow_prompt": "A rustic clay bowl filled with ancient Roman coarse barley grains and dried legumes on a weathered wooden table, dramatic warm lighting, photorealistic, no text, no watermark",
+      "stock_query": "ancient Roman pottery",
+      "source_citation": "Galen of Pergamon, De Alimentorum Facultatibus",
+      "transition": "smoothleft",
+      "show_presenter": true
+    },
+    {
+      "index": 5,
+      "speaker": "host",
+      "clip_file": "clips/scene_05.mp4",
+      "narration": "So their thick bodies absorbed brutal slash wounds while keeping fatal internal injuries to a minimum.",
+      "flow_prompt": "Dramatic bronze Roman gladiator helmet resting on dusty stone ground inside an ancient amphitheater arena, moody sunset lighting, photorealistic, no text, no watermark",
+      "stock_query": "Colosseum Rome",
+      "source_citation": "Corpus Inscriptionum Latinarum",
+      "transition": "circleopen",
+      "show_presenter": true
+    }
+  ],
+  "resolved_presenter_layout": "split",
+  "presenter_pair": "mixed_real_first"
+}

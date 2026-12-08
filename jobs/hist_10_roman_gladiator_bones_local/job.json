@@ -1,0 +1,85 @@
+{
+  "id": "hist_10_roman_gladiator_bones",
+  "niche": "ancient_history_mythology",
+  "language": "en",
+  "category_id": "28",
+  "contains_synthetic_media": true,
+  "voice": "en-US-AndrewMultilingualNeural",
+  "voices": {
+    "host": "en-US-AndrewMultilingualNeural",
+    "guest": "en-US-AvaMultilingualNeural"
+  },
+  "voice_rate": "+6%",
+  "character_setting_bible": "Cinematic museum lighting, dramatic high-contrast rim illumination, photorealistic 8k detail, volumetric atmospheric dust, rich historical earth tones with copper and charcoal highlights.",
+  "title": "What Roman Gladiators REALLY Looked Like: Bone Proof",
+  "description": "Gladiators weren't shredded bodybuilders like Russell Crowe in Gladiator. Forensic bone analysis from the Ephesus graveyard reveals their shocking true diets and physiques. (AI-assisted historical & archaeological inquiry) #Gladiator #AncientRome #Archaeology #History #Shorts",
+  "tags": [
+    "Gladiator",
+    "Ancient Rome",
+    "Ephesus Graveyard",
+    "Forensic Archaeology",
+    "Roman History",
+    "Bone Analysis",
+    "History",
+    "Shorts"
+  ],
+  "scenes": [
+    {
+      "index": 1,
+      "speaker": "host",
+      "clip_file": "clips/scene_01.mp4",
+      "narration": "Forget Hollywood. Real Roman gladiators were not lean, shredded athletes.",
+      "flow_prompt": "Cinematic extreme close-up of a weather-beaten ancient Roman gladiator helmet resting on a dusty stone pedestal, dramatic museum spotlighting, sharp focus, no text, no watermark",
+      "stock_query": "Roman marble bust",
+      "source_citation": "Ephesus Archaeological Excavation Reports",
+      "transition": "auto",
+      "show_presenter": false
+    },
+    {
+      "index": 2,
+      "speaker": "guest",
+      "clip_file": "clips/scene_02.mp4",
+      "narration": "Forensic analysis of the Ephesus graveyard skeletons proves they had thick bones and heavy fat layers.",
+      "flow_prompt": "Macro shot of ancient excavated human skeletal remains in an archaeological dig site, scattered bone fragments, scientific laboratory lighting, no text, no watermark",
+      "stock_query": "Roman museum artifact",
+      "source_citation": "Grossschmidt & Kirchengast 2006, Anthropological Analysis of Gladiators",
+      "transition": "dissolve",
+      "show_presenter": false
+    },
+    {
+      "index": 3,
+      "speaker": "host",
+      "clip_file": "clips/scene_03.mp4",
+      "narration": "Why did elite fighters carry a thick layer of subcutaneous body fat?",
+      "flow_prompt": "Dramatic hyper-realistic re-creation of a gladiator standing in a sunlit Roman arena, intense muscle mass covered by a protective fat layer, ultra-detailed skin texture, no text, no watermark",
+      "stock_query": "Roman colosseum ruins",
+      "source_citation": "Pliny the Elder Natural History Book XXVIII",
+      "transition": "zoomin",
+      "show_presenter": false
+    },
+    {
+      "index": 4,
+      "speaker": "guest",
+      "clip_file": "clips/scene_04.mp4",
+      "narration": "Their barley and bean diet created an armor of fat to protect vital organs from slash wounds.",
+      "flow_prompt": "Cinematic overhead shot of ancient Roman ceramic bowls filled with dried barley grains and faba beans on a rustic wooden table, warm ambient lighting, no text, no watermark",
+      "stock_query": "ancient Roman coin",
+      "source_citation": "Athenaeus Deipnosophistae I.40",
+      "transition": "smoothleft",
+      "show_presenter": false
+    },
+    {
+      "index": 5,
+      "speaker": "host",
+      "clip_file": "clips/scene_05.mp4",
+      "narration": "They were essentially professional sumo wrestlers of the ancient world. Drop a comment below.",
+      "flow_prompt": "Wide cinematic shot of the towering stone arches of the Flavian Amphitheatre at sunset, dramatic golden hour sky, no text, no watermark",
+      "stock_query": "Roman colosseum arena",
+      "source_citation": "Juvenal Satires Satire II",
+      "transition": "dissolve",
+      "show_presenter": false
+    }
+  ],
+  "resolved_presenter_layout": "fullscreen",
+  "presenter_pair": "natural_studio"
+}

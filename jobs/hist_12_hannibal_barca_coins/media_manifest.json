@@ -1,0 +1,60 @@
+{
+  "job_id": "hist_12_hannibal_barca_coins",
+  "assets": [
+    {
+      "scene_index": 1,
+      "source_provider": "wikimedia",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Carthaginian_hoplite_-_Oplita_cartaginese.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "matched_query": "Carthaginian ancient coin",
+      "license_name": "Wikimedia Commons (Check Attribution)",
+      "commercial_allowed": true,
+      "checksum_sha256": "61d1ea5909eca83ce8465391ffc78c44963bb5778cebbbfbba9b16c54d5a3676",
+      "local_path": "clips/scene_01.jpg",
+      "fetched_at": "2026-12-09T12:16:58.236587+00:00"
+    },
+    {
+      "scene_index": 2,
+      "source_provider": "wikimedia",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/A_collection_of_Ancient_Greek_silver_coins.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "matched_query": "ancient silver coin",
+      "license_name": "Wikimedia Commons (Check Attribution)",
+      "commercial_allowed": true,
+      "checksum_sha256": "f976170bb223b01054c7a951982dd419110f941907eb9539b6bc71cfb732c185",
+      "local_path": "clips/scene_02.jpg",
+      "fetched_at": "2026-12-09T12:16:58.674416+00:00"
+    },
+    {
+      "scene_index": 3,
+      "source_provider": "wikimedia",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/%28Venice%29_Ancient_Roman_busts_in_the_Museo_archeologico_nazionale_-_Female_little_bust_-_Greek_work_4th_century_BC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "matched_query": "Roman marble bust",
+      "license_name": "Wikimedia Commons (Check Attribution)",
+      "commercial_allowed": true,
+      "checksum_sha256": "ffe7825a75b0f8efce4b3369bd5ddb87b19f3f63a7eb495a387747cac21efc8d",
+      "local_path": "clips/scene_03.jpg",
+      "fetched_at": "2026-12-09T12:16:59.691635+00:00"
+    },
+    {
+      "scene_index": 4,
+      "source_provider": "wikimedia",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Ancient_Greek_Terracotta_Figurine_%2828360267132%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "matched_query": "ancient terracotta sculpture",
+      "license_name": "Wikimedia Commons (Check Attribution)",
+      "commercial_allowed": true,
+      "checksum_sha256": "f85fdb9408e7e814742034d8b0573059bb4bb86f3a320ba46ccc636b20d29ae2",
+      "local_path": "clips/scene_04.jpg",
+      "fetched_at": "2026-12-09T12:17:00.266981+00:00"
+    },
+    {
+      "scene_index": 5,
+      "source_provider": "wikimedia",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/A_collection_of_Ancient_Greek_silver_coins.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "matched_query": "ancient coin collection",
+      "license_name": "Wikimedia Commons (Check Attribution)",
+      "commercial_allowed": true,
+      "checksum_sha256": "f976170bb223b01054c7a951982dd419110f941907eb9539b6bc71cfb732c185",
+      "local_path": "clips/scene_05.jpg",
+      "fetched_at": "2026-12-09T12:17:00.869318+00:00"
+    }
+  ]
+}

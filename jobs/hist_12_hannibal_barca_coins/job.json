@@ -1,0 +1,85 @@
+{
+  "id": "hist_12_hannibal_barca_coins",
+  "niche": "ancient_history_mythology",
+  "language": "en",
+  "category_id": "28",
+  "contains_synthetic_media": true,
+  "voice": "en-US-AndrewMultilingualNeural",
+  "voices": {
+    "host": "en-US-AndrewMultilingualNeural",
+    "guest": "en-US-AvaMultilingualNeural"
+  },
+  "voice_rate": "+6%",
+  "character_setting_bible": "Cinematic historical documentary style, photorealistic 8k, moody high-contrast museum lighting, dramatic rim light, rich textures of ancient metals, stone, and pigment, consistent warm ochre and bronze color grading, no text, no watermark",
+  "title": "What Hannibal Barca REALLY Looked Like From Coins",
+  "description": "Forget the Hollywood fantasy—here is the forensic archaeological truth about Rome's greatest rival based on surviving Carthaginian currency. (AI-assisted historical & archaeological inquiry) Drop a comment: Would you trust this face across a battlefield? #HannibalBarca #AncientRome #History #Shorts",
+  "tags": [
+    "Hannibal Barca",
+    "Ancient Carthage",
+    "Roman History",
+    "Historical Forensic",
+    "Ancient Coins",
+    "Punic Wars",
+    "Archaeology",
+    "Shorts"
+  ],
+  "scenes": [
+    {
+      "index": 1,
+      "speaker": "host",
+      "clip_file": "clips/scene_01.mp4",
+      "narration": "Hollywood portrays Hannibal Barca as a generic Mediterranean general, but that is entirely wrong.",
+      "flow_prompt": "Close up cinematic shot of a weathered Carthaginian silver shekel coin resting on dark obsidian stone, dramatic side lighting highlighting the sharp profile of a bearded Semitic warlord, hyper-detailed metal texture, 8k resolution, no text, no watermark",
+      "stock_query": "Carthaginian ancient coin",
+      "source_citation": "Polybius Histories, Book III",
+      "transition": "auto",
+      "show_presenter": false
+    },
+    {
+      "index": 2,
+      "speaker": "guest",
+      "clip_file": "clips/scene_02.mp4",
+      "narration": "Numismatic evidence struck in Iberia during the Second Punic War reveals distinct Semitic facial features and tightly curled hair.",
+      "flow_prompt": "Extreme macro photography of ancient Carthaginian minting detail on silver bullion, showing high relief portrait of Hannibal with distinct hooked nose and curled locks, moody museum atmosphere, no text, no watermark",
+      "stock_query": "ancient silver coin",
+      "source_citation": "Sylloge Nummorum Graecorum: Carthaginian Coinage",
+      "transition": "dissolve",
+      "show_presenter": false
+    },
+    {
+      "index": 3,
+      "speaker": "host",
+      "clip_file": "clips/scene_03.mp4",
+      "narration": "So why do modern statues give him a generic European look completely disconnected from Punic ancestry?",
+      "flow_prompt": "Cinematic wide shot of neoclassical European museum gallery with marble statues under dramatic spotlight shadows, rich bronze tones, photorealistic, no text, no watermark",
+      "stock_query": "Roman marble bust",
+      "source_citation": "Livy Ab Urbe Condita Libri",
+      "transition": "zoomin",
+      "show_presenter": false
+    },
+    {
+      "index": 4,
+      "speaker": "guest",
+      "clip_file": "clips/scene_04.mp4",
+      "narration": "Because 19th-century historians projected their own racial ideals onto classical figures, ignoring contemporary Punic artifacts.",
+      "flow_prompt": "Dramatic museum lighting illuminating an ancient Punic terracotta warrior head with authentic polychrome pigments and sharp Semitic features, dark background, 8k, no text, no watermark",
+      "stock_query": "ancient terracotta sculpture",
+      "source_citation": "Carthaginian Terracotta Masks and Artifacts Museum Archive",
+      "transition": "dissolve",
+      "show_presenter": false
+    },
+    {
+      "index": 5,
+      "speaker": "host",
+      "clip_file": "clips/scene_05.mp4",
+      "narration": "The real face of Rome's worst nightmare was preserved in silver. Subscribe for more forensic history.",
+      "flow_prompt": "Cinematic slow pan across multiple ancient Carthaginian silver coins glowing softly under warm museum spotlights, shallow depth of field, high-end documentary aesthetic, no text, no watermark",
+      "stock_query": "ancient coin collection",
+      "source_citation": "British Museum Ancient Near East Collection",
+      "transition": "circleopen",
+      "show_presenter": false
+    }
+  ],
+  "resolved_presenter_layout": "fullscreen",
+  "presenter_pair": "natural_studio"
+}

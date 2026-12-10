@@ -1,0 +1,85 @@
+{
+  "id": "batch_59_what_if_a_single_speck_of_st",
+  "niche": "extreme_science",
+  "language": "en",
+  "category_id": "28",
+  "contains_synthetic_media": true,
+  "voice": "en-US-AndrewMultilingualNeural",
+  "voices": {
+    "host": "en-US-AndrewMultilingualNeural",
+    "guest": "en-US-AvaMultilingualNeural"
+  },
+  "voice_rate": "+6%",
+  "character_setting_bible": "Cinematic laboratory and cosmic visualization aesthetic, high-contrast rim lighting, deep space dark blue and vibrant quark-gluon plasma magenta color palette, photorealistic, ultra-detailed 8k, dramatic shadows.",
+  "title": "What If a Speck of Strange Matter Hit Earth?",
+  "description": "A single microscopic speck of strange matter could convert our entire planet into a hyper-dense quark star in seconds. Would Earth survive contact with the universe's most dangerous substance? Drop your survival theories in the comments below! #Shorts #Science #Cosmos #Physics",
+  "tags": [
+    "strange matter",
+    "quark star",
+    "physics what if",
+    "extreme science",
+    "neutron stars",
+    "cosmic dangers",
+    "space mysteries",
+    "astrophysics"
+  ],
+  "scenes": [
+    {
+      "index": 1,
+      "speaker": "host",
+      "clip_file": "clips/scene_01.mp4",
+      "narration": "If just one microscopic speck of strange matter touched Earth, our planet would completely cease to exist in forty-eight hours.",
+      "flow_prompt": "A microscopic glowing magenta speck of strange matter resting on the Earth crust, emitting intense radiation waves, dark cinematic lighting, highly detailed surface texture, no text, no watermark",
+      "stock_query": "glowing particle macro",
+      "source_citation": "Bodmer-Witten hypothesis on strange quark matter stability at high densities",
+      "transition": "auto",
+      "show_presenter": true
+    },
+    {
+      "index": 2,
+      "speaker": "guest",
+      "clip_file": "clips/scene_02.mp4",
+      "narration": "That is correct. Strange matter consists of up, down, and strange quarks freely bound together, making it vastly more stable than normal matter.",
+      "flow_prompt": "Subatomic particle interaction visualization, quarks bonding together in a dense lattice, vibrant blue and magenta energy fields, photorealistic macro render, no text, no watermark",
+      "stock_query": "subatomic particles physics",
+      "source_citation": "Quantum chromodynamics binding energy calculations",
+      "transition": "smoothleft",
+      "show_presenter": false
+    },
+    {
+      "index": 3,
+      "speaker": "host",
+      "clip_file": "clips/scene_03.mp4",
+      "narration": "So when it touches ordinary rock, it instantly forces atomic nuclei to collapse into degenerate quark matter on contact.",
+      "flow_prompt": "Earth ground shattering violently as a downward beam of strange matter converts rock into glowing degenerate matter, high speed impact shockwave, no text, no watermark",
+      "stock_query": "rock shattering explosion",
+      "source_citation": "Conservation of baryon number in catalyzed quark conversion",
+      "transition": "zoomin",
+      "show_presenter": false
+    },
+    {
+      "index": 4,
+      "speaker": "guest",
+      "clip_file": "clips/scene_04.mp4",
+      "narration": "Exactly. It acts as a catalytic infection, swallowing surrounding protons and neutrons at hypersonic speeds and releasing immense thermal energy exceeding ten to the twelfth Kelvin.",
+      "flow_prompt": "A growing core of ultra-dense matter eating through the layers of the Earth towards the core, intense thermal radiation, glowing plasma, no text, no watermark",
+      "stock_query": "magma core earth",
+      "source_citation": "Astrophysical limits on strange star accretion rates",
+      "transition": "dissolve",
+      "show_presenter": false
+    },
+    {
+      "index": 5,
+      "speaker": "host",
+      "clip_file": "clips/scene_05.mp4",
+      "narration": "Earth would transform into a smoking, hundred-meter-wide neutron star remnant. Could humanity escape this fate? Let us know in the comments.",
+      "flow_prompt": "Planet Earth collapsing into a tiny, intensely glowing neutron star in deep space, dramatic implosion, cinematic lighting, no text, no watermark",
+      "stock_query": "neutron star collapse",
+      "source_citation": "Tolman-Oppenheimer-Volkoff limit for degenerate matter objects",
+      "transition": "circleopen",
+      "show_presenter": true
+    }
+  ],
+  "resolved_presenter_layout": "hybrid",
+  "presenter_pair": "real_camera"
+}

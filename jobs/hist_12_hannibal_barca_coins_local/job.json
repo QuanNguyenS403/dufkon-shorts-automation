@@ -1,0 +1,85 @@
+{
+  "id": "hist_12_hannibal_barca_coins",
+  "niche": "ancient_history_mythology",
+  "language": "en",
+  "category_id": "28",
+  "contains_synthetic_media": true,
+  "voice": "en-US-AndrewMultilingualNeural",
+  "voices": {
+    "host": "en-US-AndrewMultilingualNeural",
+    "guest": "en-US-AvaMultilingualNeural"
+  },
+  "voice_rate": "+6%",
+  "character_setting_bible": "Cinematic historical documentary style, dark museum atmosphere with moody volumetric amber rim lighting, hyper-realistic textures of ancient metal and stone, dramatic chiaroscuro contrast, 8k resolution, photorealistic archaeological fidelity.",
+  "title": "What Hannibal Barca ACTUALLY Looked Like",
+  "description": "We finally know the true face of Rome's greatest nightmare based on surviving Carthaginian mints. Drop a comment: Would you trust this face across the Alps? (AI-assisted historical & archaeological inquiry) #Shorts #HannibalBarca #AncientHistory #Carthage #HistoryFacts",
+  "tags": [
+    "Hannibal Barca",
+    "Ancient History",
+    "Carthage",
+    "Roman Republic",
+    "Archaeology",
+    "Historical Reconstruction",
+    "Punic Wars",
+    "Shorts"
+  ],
+  "scenes": [
+    {
+      "index": 1,
+      "speaker": "host",
+      "clip_file": "clips/scene_01.mp4",
+      "narration": "Forget every Hollywood movie. That bearded Caucasian warlord is completely historically inaccurate.",
+      "flow_prompt": "Cinematic macro shot of a weathered Carthaginian silver coin resting on dark velvet, dramatic rim lighting catching the metallic relief, no text, no watermark",
+      "stock_query": "Carthaginian silver coin",
+      "source_citation": "Polybius Histories III",
+      "transition": "auto",
+      "show_presenter": true
+    },
+    {
+      "index": 2,
+      "speaker": "guest",
+      "clip_file": "clips/scene_02.mp4",
+      "narration": "Numismatic evidence from 221 BC shows a clean-shaven Phoenician nobleman with distinct Semitic facial features.",
+      "flow_prompt": "Extreme close-up macro photography of an ancient silver shekel profile showing a sharp hooked nose and tightly curled short hair, dark museum display lighting, no text, no watermark",
+      "stock_query": "ancient silver coin",
+      "source_citation": "Sylloge Nummorum Graecorum Spain",
+      "transition": "dissolve",
+      "show_presenter": true
+    },
+    {
+      "index": 3,
+      "speaker": "host",
+      "clip_file": "clips/scene_03.mp4",
+      "narration": "Minted during his Italian campaign, these rare silver shekels capture his authentic youth and military haircut.",
+      "flow_prompt": "Dramatic side-lighting on a pristine ancient bronze artifact in a dark gallery, volumetric dust motes in light beams, no text, no watermark",
+      "stock_query": "ancient bronze artifact",
+      "source_citation": "Livy Ab Urbe Condita XXI",
+      "transition": "zoomin",
+      "show_presenter": true
+    },
+    {
+      "index": 4,
+      "speaker": "guest",
+      "clip_file": "clips/scene_04.mp4",
+      "narration": "Livy notes he possessed deep-set piercing eyes, olive skin tones typical of North Africa, and compact athletic muscle.",
+      "flow_prompt": "Hyper-realistic forensic clay sculpture in progress under harsh spotlight, showing Mediterranean facial bone structure, dark background, no text, no watermark",
+      "stock_query": "forensic facial reconstruction",
+      "source_citation": "Livy XXII.50",
+      "transition": "smoothleft",
+      "show_presenter": true
+    },
+    {
+      "index": 5,
+      "speaker": "host",
+      "clip_file": "clips/scene_05.mp4",
+      "narration": "Rome feared a shadow, but history remembers an actual man. Hit subscribe for more true ancient faces.",
+      "flow_prompt": "Dramatic cinematic pan across ancient Punic ruins at dusk, glowing embers and deep shadows, photorealistic 8k, no text, no watermark",
+      "stock_query": "ancient Carthage ruins",
+      "source_citation": "Archaeological Institute of America",
+      "transition": "dissolve",
+      "show_presenter": true
+    }
+  ],
+  "resolved_presenter_layout": "split",
+  "presenter_pair": "natural_studio"
+}

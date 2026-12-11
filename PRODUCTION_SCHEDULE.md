@@ -1,19 +1,19 @@
 # BẢNG ĐỐI CHIẾU SẢN XUẤT & LỊCH ĐĂNG YOUTUBE SHORTS (Dufkon)
 
-- **Cập nhật lần cuối:** `2026-12-11T01:08:17.443365+07:00`
+- **Cập nhật lần cuối:** `2026-12-11T09:16:22.979401+07:00`
 - **Kênh YouTube:** `Dufkon` (`UCVEH1Fr34ceSw4FY27i656A`)
 - **Khung giờ đăng cố định:** `02:00, 19:00` hàng ngày (`2 video/ngày`, Múi giờ `+07:00`)
 - **Tổng số Job đã tạo:** `60` | **Đã Render MP4:** `60` | **Đã Upload & Lên lịch:** `60`
-- **Số video đã Công khai (Public):** `16` | **Quỹ dự trữ đã hẹn giờ:** `29 video (14.5 ngày)`
+- **Số video đã Công khai (Public):** `17` | **Quỹ dự trữ đã hẹn giờ:** `28 video (14.0 ngày)`
 - **Số video bỏ sót chưa lên lịch (Orphans):** `0` (Không có - 0% bỏ sót)
 
 | STT | Mã Job (`job_id`) | Video ID | Trạng thái YouTube | Lịch phát sóng (`+07:00`) | Thời lượng / Size | Views / Likes | Tiêu đề |
 | :-: | :--- | :--- | :--- | :--- | :---: | :---: | :--- |
 | 1 | `moon_disappears` | [`iBe7_YBvpOM`](https://www.youtube.com/shorts/iBe7_YBvpOM) | **PUBLIC_LIVE** | `2026-11-24T00:20:37 (Đăng ngay)` | 35.17s / 28.78 MB | 0 views / 0 likes | What If the Moon Vanished Right Now? |
 | 2 | `pilot_01_zero_gravity` | [`-HDcafQhDxY`](https://www.youtube.com/shorts/-HDcafQhDxY) | **PUBLIC_LIVE** | `2026-11-24T00:22:59 (Đăng ngay)` | 32.4s / 40.09 MB | 0 views / 0 likes | What Happens to Your Brain in 60 Seconds of Zero Gravity? 🧠 |
-| 3 | `batch_16_ocean_drains_mariana` | [`qL4nBbT4iTs`](https://www.youtube.com/shorts/qL4nBbT4iTs) | **PUBLIC_LIVE** | `2026-12-03T19:00:00+07:00` | 29.43s / 34.3 MB | 43 views / 0 likes | What If A 10-Meter Drain Opened At The Bottom Of The Mariana Trench? # |
-| 4 | `batch_17_gamma_ray_burst` | [`yYs2sREt-W0`](https://www.youtube.com/shorts/yYs2sREt-W0) | **PUBLIC_LIVE** | `2026-12-04T02:00:00+07:00` | 29.66s / 23.39 MB | 186 views / 4 likes | What If A Gamma-Ray Burst Hit Earth From 1,000 Light-Years Away? #Shor |
-| 5 | `batch_18_gravity_doubles` | [`E1PLlGkpAUI`](https://www.youtube.com/shorts/E1PLlGkpAUI) | **PUBLIC_LIVE** | `2026-12-04T19:00:00+07:00` | 30.77s / 25.15 MB | 262 views / 0 likes | What If Earth's Gravity Suddenly Doubled Right Now? (Structural & Huma |
+| 3 | `batch_16_ocean_drains_mariana` | [`qL4nBbT4iTs`](https://www.youtube.com/shorts/qL4nBbT4iTs) | **PUBLIC_LIVE** | `2026-12-03T19:00:00+07:00` | 29.27s / 27.75 MB | 43 views / 0 likes | What If A 10-Meter Drain Opened At The Bottom Of The Mariana Trench? # |
+| 4 | `batch_17_gamma_ray_burst` | [`yYs2sREt-W0`](https://www.youtube.com/shorts/yYs2sREt-W0) | **PUBLIC_LIVE** | `2026-12-04T02:00:00+07:00` | 29.33s / 23.21 MB | 186 views / 4 likes | What If A Gamma-Ray Burst Hit Earth From 1,000 Light-Years Away? #Shor |
+| 5 | `batch_18_gravity_doubles` | [`E1PLlGkpAUI`](https://www.youtube.com/shorts/E1PLlGkpAUI) | **PUBLIC_LIVE** | `2026-12-04T19:00:00+07:00` | 31.0s / 24.7 MB | 262 views / 0 likes | What If Earth's Gravity Suddenly Doubled Right Now? (Structural & Huma |
 | 6 | `batch_19_venus_terraforming` | [`T5d7QMiqMqc`](https://www.youtube.com/shorts/T5d7QMiqMqc) | **PUBLIC_LIVE** | `2026-12-05T02:00:00+07:00` | 36.67s / 35.36 MB | 1096 views / 22 likes | What Happens on Venus Without a Spacesuit? 🌋 |
 | 7 | `batch_20_false_vacuum_decay` | [`TNf64bODNdo`](https://www.youtube.com/shorts/TNf64bODNdo) | **PUBLIC_LIVE** | `2026-12-05T19:00:00+07:00` | 32.2s / 22.19 MB | 181 views / 0 likes | The Quantum Bubble That Can Delete Reality Instantly |
 | 8 | `batch_21_supervolcano_yellowstone` | [`WDMskU04FYg`](https://www.youtube.com/shorts/WDMskU04FYg) | **PUBLIC_LIVE** | `2026-12-06T02:00:00+07:00` | 31.72s / 33.12 MB | 151 views / 1 likes | What If Yellowstone Erupted Today? |
@@ -22,10 +22,10 @@
 | 11 | `batch_24_antimatter_gram` | [`pM7KyaovmZY`](https://www.youtube.com/shorts/pM7KyaovmZY) | **PUBLIC_LIVE** | `2026-12-07T19:00:00+07:00` | 30.47s / 27.2 MB | 674 views / 5 likes | What If One Gram of Antimatter Dropped in Your City? |
 | 12 | `batch_25_titan_methane_rain` | [`_G2UGXZ8Bro`](https://www.youtube.com/shorts/_G2UGXZ8Bro) | **PUBLIC_LIVE** | `2026-12-08T02:00:00+07:00` | 26.17s / 28.94 MB | 710 views / 3 likes | What If It Rained Gasoline on Titan? 🌧️🧊 #Shorts |
 | 13 | `batch_28_what_if_humans_had_biologica` | [`FXVGcUNLv5g`](https://www.youtube.com/shorts/FXVGcUNLv5g) | **PUBLIC_LIVE** | `2026-12-08T19:00:00+07:00` | 29.48s / 38.21 MB | 80 views / 2 likes | What If You Could See Through Walls With Sound? |
-| 14 | `batch_29_what_if_earth_had_rings_like` | [`a-eAlrwfiVc`](https://www.youtube.com/shorts/a-eAlrwfiVc) | **PUBLIC_LIVE** | `2026-12-09T02:00:00+07:00` | 31.47s / 25.55 MB | 68 views / 1 likes | What If Earth Had Rings Like Saturn? |
-| 15 | `batch_30_what_if_the_speed_of_light_w` | [`Iu_n1XJQXTE`](https://www.youtube.com/shorts/Iu_n1XJQXTE) | **PUBLIC_LIVE** | `2026-12-09T19:00:00+07:00` | 23.92s / 27.2 MB | 186 views / 0 likes | What If Light Moved at the Speed of Sound? |
-| 16 | `batch_29_what_if_a_needle_hit_earth_a` | [`IAe4BF9P0jk`](https://www.youtube.com/shorts/IAe4BF9P0jk) | **PUBLIC_LIVE** | `2026-12-10T19:00:00+07:00` | 43.13s / 36.13 MB | 901 views / 15 likes | What If A Needle Hit Earth At Light Speed? |
-| 17 | `batch_30_what_if_a_needle_hit_earth_a` | [`6386ZQiVYHo`](https://www.youtube.com/shorts/6386ZQiVYHo) | **SCHEDULED_ON_YOUTUBE** | `2026-12-11T02:00:00+07:00` | 37.07s / 30.73 MB | 0 views / 0 likes | What If A Needle Hit Earth At Light Speed? |
+| 14 | `batch_29_what_if_earth_had_rings_like` | [`a-eAlrwfiVc`](https://www.youtube.com/shorts/a-eAlrwfiVc) | **PUBLIC_LIVE** | `2026-12-09T02:00:00+07:00` | 31.47s / 25.55 MB | 79 views / 1 likes | What If Earth Had Rings Like Saturn? |
+| 15 | `batch_30_what_if_the_speed_of_light_w` | [`Iu_n1XJQXTE`](https://www.youtube.com/shorts/Iu_n1XJQXTE) | **PUBLIC_LIVE** | `2026-12-09T19:00:00+07:00` | 23.92s / 27.2 MB | 184 views / 0 likes | What If Light Moved at the Speed of Sound? |
+| 16 | `batch_29_what_if_a_needle_hit_earth_a` | [`IAe4BF9P0jk`](https://www.youtube.com/shorts/IAe4BF9P0jk) | **PUBLIC_LIVE** | `2026-12-10T19:00:00+07:00` | 43.13s / 36.13 MB | 1062 views / 14 likes | What If A Needle Hit Earth At Light Speed? |
+| 17 | `batch_30_what_if_a_needle_hit_earth_a` | [`6386ZQiVYHo`](https://www.youtube.com/shorts/6386ZQiVYHo) | **PUBLIC_LIVE** | `2026-12-11T02:00:00+07:00` | 37.07s / 30.73 MB | 487 views / 5 likes | What If A Needle Hit Earth At Light Speed? |
 | 18 | `batch_31_what_if_a_single_needle_hit_` | [`vPxTZONEWqI`](https://www.youtube.com/shorts/vPxTZONEWqI) | **SCHEDULED_ON_YOUTUBE** | `2026-12-11T19:00:00+07:00` | 34.16s / 28.64 MB | 0 views / 0 likes | What If A Needle Hit Earth At Light Speed? |
 | 19 | `batch_32_what_if_a_single_needle_hit_` | [`32oyM8eII54`](https://www.youtube.com/shorts/32oyM8eII54) | **SCHEDULED_ON_YOUTUBE** | `2026-12-12T02:00:00+07:00` | 29.96s / 34.31 MB | 0 views / 0 likes | What If a Needle Hit Earth at Light Speed? |
 | 20 | `batch_33_what_if_a_needle_hit_earth_a` | [`G4KtQb-wqJU`](https://www.youtube.com/shorts/G4KtQb-wqJU) | **SCHEDULED_ON_YOUTUBE** | `2026-12-12T19:00:00+07:00` | 34.28s / 20.66 MB | 0 views / 0 likes | What If A Needle Hit Earth At 99.99% The Speed Of Light? |
@@ -47,11 +47,11 @@
 | 36 | `hist_07_nefertiti_berlin_bust` | [`RHKgMsS6Rd0`](https://www.youtube.com/shorts/RHKgMsS6Rd0) | **SCHEDULED_ON_YOUTUBE** | `2026-12-22T02:00:00+07:00` | 38.07s / 37.24 MB | 0 views / 0 likes | The Real Face of Nefertiti Revealed By CT Scan |
 | 37 | `hist_08_alexander_the_great_real` | [`VuD3rvWD4Ak`](https://www.youtube.com/shorts/VuD3rvWD4Ak) | **SCHEDULED_ON_YOUTUBE** | `2026-12-23T02:00:00+07:00` | 36.47s / 40.75 MB | 0 views / 0 likes | Alexander The Great's Real Face: Heterochromia & Battle Scars |
 | 38 | `hist_09_spartan_warriors_armor_local` | [`0rPVzNM8V1s`](https://www.youtube.com/shorts/0rPVzNM8V1s) | **SCHEDULED_ON_YOUTUBE** | `2026-12-23T19:00:00+07:00` | 37.8s / 42.95 MB | 0 views / 0 likes | Spartan 300: Hollywood vs. Real Bronze Armor |
-| 39 | `hist_09_spartan_warriors_armor` | [`xaBu5XVLwEU`](https://www.youtube.com/shorts/xaBu5XVLwEU) | **SCHEDULED_ON_YOUTUBE** | `2026-12-24T02:00:00+07:00` | 37.8s / 42.95 MB | 0 views / 0 likes | Spartan 300 Lies: What They Actually Looked Like |
+| 39 | `hist_09_spartan_warriors_armor` | [`xaBu5XVLwEU`](https://www.youtube.com/shorts/xaBu5XVLwEU) | **SCHEDULED_ON_YOUTUBE** | `2026-12-24T02:00:00+07:00` | 35.71s / 30.46 MB | 0 views / 0 likes | Spartan 300 Lies: What They Actually Looked Like |
 | 40 | `hist_10_roman_gladiator_bones_local` | [`8tVOBNfiYuY`](https://www.youtube.com/shorts/8tVOBNfiYuY) | **SCHEDULED_ON_YOUTUBE** | `2026-12-24T19:00:00+07:00` | 25.6s / 34.95 MB | 0 views / 0 likes | What Roman Gladiators REALLY Looked Like: Bone Proof |
-| 41 | `hist_10_roman_gladiator_bones` | [`rQYkZu0e0o0`](https://www.youtube.com/shorts/rQYkZu0e0o0) | **SCHEDULED_ON_YOUTUBE** | `2026-12-25T02:00:00+07:00` | 25.6s / 34.95 MB | 0 views / 0 likes | What A Real Roman Gladiator Actually Looked Like |
+| 41 | `hist_10_roman_gladiator_bones` | [`rQYkZu0e0o0`](https://www.youtube.com/shorts/rQYkZu0e0o0) | **SCHEDULED_ON_YOUTUBE** | `2026-12-25T02:00:00+07:00` | 30.3s / 47.7 MB | 0 views / 0 likes | What A Real Roman Gladiator Actually Looked Like |
 | 42 | `hist_11_jericho_plastered_skulls` | [`kuiVB9hihjs`](https://www.youtube.com/shorts/kuiVB9hihjs) | **SCHEDULED_ON_YOUTUBE** | `2026-12-25T19:00:00+07:00` | 35.03s / 26.16 MB | 0 views / 0 likes | Reconstructing the 9,000-Year-Old Jericho Skulls |
-| 43 | `hist_12_hannibal_barca_coins` | [`AcN62r3-KD8`](https://www.youtube.com/shorts/AcN62r3-KD8) | **SCHEDULED_ON_YOUTUBE** | `2026-12-26T02:00:00+07:00` | 34.87s / 49.35 MB | 0 views / 0 likes | What Hannibal Barca REALLY Looked Like From Coins |
+| 43 | `hist_12_hannibal_barca_coins` | [`AcN62r3-KD8`](https://www.youtube.com/shorts/AcN62r3-KD8) | **SCHEDULED_ON_YOUTUBE** | `2026-12-26T02:00:00+07:00` | 34.23s / 37.73 MB | 0 views / 0 likes | What Hannibal Barca REALLY Looked Like From Coins |
 | 44 | `hist_12_hannibal_barca_coins_local` | [`ppxVCagvkW4`](https://www.youtube.com/shorts/ppxVCagvkW4) | **SCHEDULED_ON_YOUTUBE** | `2026-12-26T19:00:00+07:00` | 34.87s / 49.35 MB | 0 views / 0 likes | What Hannibal Barca ACTUALLY Looked Like |
 | 45 | `batch_59_what_if_a_single_speck_of_st` | [`83lzAH6J7_8`](https://www.youtube.com/shorts/83lzAH6J7_8) | **SCHEDULED_ON_YOUTUBE** | `2026-12-27T02:00:00+07:00` | 43.87s / 41.76 MB | 0 views / 0 likes | What If a Speck of Strange Matter Hit Earth? |
 | 46 | `batch_01_deepest_ocean` | [`1T7rliOWtgA`](https://www.youtube.com/shorts/1T7rliOWtgA) | **PRIVATE** | `2026-11-24T19:00:00+07:00` | 31.83s / 94.44 MB | 0 views / 0 likes | What Happens to Your Body in the Mariana Trench? |

@@ -1,0 +1,9 @@
+{
+  "job_id": "batch_62_what_if_a_sewing_needle_hit_",
+  "decision": "PASS",
+  "score": 100,
+  "reasons": [],
+  "script_hash": "61e7984e4cb8b8293eafd1e7babb8aa3c14ca4d1d3ccb59650061f735afbe406",
+  "render_hash": "109b77ce36ddbd4ce1582343bd8b0ba82ba0b5c354e4af2cf37c8bfcf6f01f36",
+  "fallback_detected": false
+}

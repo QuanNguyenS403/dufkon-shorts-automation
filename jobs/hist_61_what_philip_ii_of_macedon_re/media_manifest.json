@@ -1,0 +1,60 @@
+{
+  "job_id": "hist_61_what_philip_ii_of_macedon_re",
+  "assets": [
+    {
+      "scene_index": 1,
+      "source_provider": "wikimedia",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Cleopatra_VII%2C_marble%2C_Vatican_Museums%2C_Pius-Clementine_Museum%2C_Room_of_the_Greek_Cross.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "matched_query": "Greek statue museum",
+      "license_name": "Wikimedia Commons (Check Attribution)",
+      "commercial_allowed": true,
+      "checksum_sha256": "fd47604c30b77a064eca5cc4748bf12bd772ce95aa310d3298bb2f8bcbceea29",
+      "local_path": "clips/scene_01.jpg",
+      "fetched_at": "2026-12-12T02:06:46.081936+00:00"
+    },
+    {
+      "scene_index": 2,
+      "source_provider": "wikimedia",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Ancient_rock_cut_tomb_2_-_Santorini_-_Greece_-_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "matched_query": "ancient Greece tomb",
+      "license_name": "Wikimedia Commons (Check Attribution)",
+      "commercial_allowed": true,
+      "checksum_sha256": "ca83c7769c0f648da8bae2dce478d3bf2de798770d3b8cc69eb7daa3f05beec6",
+      "local_path": "clips/scene_02.jpg",
+      "fetched_at": "2026-12-12T02:06:47.111811+00:00"
+    },
+    {
+      "scene_index": 3,
+      "source_provider": "wikimedia",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Ancient_Greece_Marble_Statue_Armor_Detail_%2828498619625%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "matched_query": "ancient Greek armor",
+      "license_name": "Wikimedia Commons (Check Attribution)",
+      "commercial_allowed": true,
+      "checksum_sha256": "1b122eb1af6038cc792d673194df63f26951b3364b5dd5387b9873583a2cca93",
+      "local_path": "clips/scene_03.jpg",
+      "fetched_at": "2026-12-12T02:06:47.850815+00:00"
+    },
+    {
+      "scene_index": 4,
+      "source_provider": "wikimedia",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/6/66/Chemurchek_sanctuary_Hulagash_%28Bayan-Ulgii_aimag%2C_Mongolia%29_Burial%2C_forensic_reconstruction_of_the_skull%2C_circa_2500_BCE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "matched_query": "forensic skull reconstruction",
+      "license_name": "Wikimedia Commons (Check Attribution)",
+      "commercial_allowed": true,
+      "checksum_sha256": "8e3675037c97f321a5e90c52cd6bf61b674ec9529db68fd0307929d4ff6d2775",
+      "local_path": "clips/scene_04.jpg",
+      "fetched_at": "2026-12-12T02:06:48.534222+00:00"
+    },
+    {
+      "scene_index": 5,
+      "source_provider": "wikimedia",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Ancient_Chinese_Writing_on_a_Circular_Coin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "matched_query": "ancient coin museum",
+      "license_name": "Wikimedia Commons (Check Attribution)",
+      "commercial_allowed": true,
+      "checksum_sha256": "39035c99f2986f816e15b2f59ff48bef811ec849b328b23b95b33141bfc439a9",
+      "local_path": "clips/scene_05.jpg",
+      "fetched_at": "2026-12-12T02:06:49.206157+00:00"
+    }
+  ]
+}

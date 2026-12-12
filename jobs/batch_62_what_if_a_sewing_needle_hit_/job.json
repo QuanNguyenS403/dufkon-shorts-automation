@@ -1,0 +1,85 @@
+{
+  "id": "batch_62_what_if_a_sewing_needle_hit_",
+  "niche": "extreme_science",
+  "language": "en",
+  "category_id": "28",
+  "contains_synthetic_media": true,
+  "voice": "en-US-AndrewMultilingualNeural",
+  "voices": {
+    "host": "en-US-AndrewMultilingualNeural",
+    "guest": "en-US-AvaMultilingualNeural"
+  },
+  "voice_rate": "+6%",
+  "character_setting_bible": "Cinematic 8K dark sci-fi aesthetic, high-contrast neon rim lighting, dramatic volumetric smoke, ultra-detailed textures, photorealistic scientific rendering, no text, no watermark",
+  "title": "What If a Sewing Needle Hit Earth at Light Speed?",
+  "description": "A single sewing needle traveling at 99.999999% the speed of light packs the kinetic energy of a multi-megaton nuclear bomb. Drop your theory in the comments: would humanity survive the initial shockwave? #Shorts #Science #Physics #CosmicWhatIf",
+  "tags": [
+    "speed of light",
+    "extreme physics",
+    "relativistic kinetic energy",
+    "science what if",
+    "orbital impact",
+    "high energy physics",
+    "cosmic impact",
+    "shorts"
+  ],
+  "scenes": [
+    {
+      "index": 1,
+      "speaker": "host",
+      "clip_file": "clips/scene_01.mp4",
+      "narration": "What happens if an ordinary steel sewing needle strikes Earth at ninety-nine point nine percent the speed of light?",
+      "flow_prompt": "An extreme close-up of a glowing steel sewing needle hurtling through the upper thermosphere, leaving a blazing plasma wake of compressed air molecules, high-contrast rim lighting, photorealistic CGI, no text, no watermark",
+      "stock_query": "meteor burning atmosphere",
+      "source_citation": "Special Relativity and Relativistic Kinetic Energy Formula",
+      "transition": "auto",
+      "show_presenter": false
+    },
+    {
+      "index": 2,
+      "speaker": "guest",
+      "clip_file": "clips/scene_02.mp4",
+      "narration": "Due to the Lorentz factor, its relativistic mass skyrockets, packing roughly forty-three kilotons of TNT equivalent kinetic energy.",
+      "flow_prompt": "A microscopic view of atomic nuclei fracturing under extreme relativistic pressure, glowing particle tracks in dark vacuum, volumetric blue and orange plasma lighting, no text, no watermark",
+      "stock_query": "particle collision physics",
+      "source_citation": "Lorentz Factor Calculation at v = 0.99999999c",
+      "transition": "zoomin",
+      "show_presenter": false
+    },
+    {
+      "index": 3,
+      "speaker": "host",
+      "clip_file": "clips/scene_03.mp4",
+      "narration": "Upon atmospheric entry, it doesn't just burn up. It compresses nitrogen and oxygen molecules instantly to over ten million megapascals.",
+      "flow_prompt": "A massive hypervelocity shockwave erupting across the stratosphere, atmospheric compression glowing with blinding white-hot plasma, cinematic scale, no text, no watermark",
+      "stock_query": "atmospheric shockwave explosion",
+      "source_citation": "Rankine-Hugoniot Jump Conditions for Hypersonic Shocks",
+      "transition": "dissolve",
+      "show_presenter": false
+    },
+    {
+      "index": 4,
+      "speaker": "guest",
+      "clip_file": "clips/scene_04.mp4",
+      "narration": "The resulting thermonuclear-grade fireball vaporizes everything within a two-kilometer radius before the needle even hits solid ground.",
+      "flow_prompt": "A violent pillar of atomic fire punching through the clouds down to the Earth's crust, radioactive debris swirling in a glowing mushroom cloud, no text, no watermark",
+      "stock_query": "nuclear explosion fireball",
+      "source_citation": "NIST Thermal Radiation and Blast Effects Models",
+      "transition": "smoothleft",
+      "show_presenter": false
+    },
+    {
+      "index": 5,
+      "speaker": "host",
+      "clip_file": "clips/scene_05.mp4",
+      "narration": "Physics turns a tiny sewing tool into an extinction-level projectile. Tell us in the comments what object we should launch next!",
+      "flow_prompt": "A fractured Earth glowing from orbit with a bright impact scar on the surface, dark space backdrop with distant stars, dramatic cinematic lighting, no text, no watermark",
+      "stock_query": "earth impact crater orbit",
+      "source_citation": "Impact Cratering Mechanics and Kinetic Energy Transfer",
+      "transition": "circleopen",
+      "show_presenter": false
+    }
+  ],
+  "resolved_presenter_layout": "fullscreen",
+  "presenter_pair": "mixed_real_first"
+}

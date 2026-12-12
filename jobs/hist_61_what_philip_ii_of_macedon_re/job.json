@@ -1,0 +1,85 @@
+{
+  "id": "hist_61_what_philip_ii_of_macedon_re",
+  "niche": "ancient_history_mythology",
+  "language": "en",
+  "category_id": "27",
+  "contains_synthetic_media": true,
+  "voice": "en-US-AndrewMultilingualNeural",
+  "voices": {
+    "host": "en-US-AndrewMultilingualNeural",
+    "guest": "en-US-AvaMultilingualNeural"
+  },
+  "voice_rate": "+6%",
+  "character_setting_bible": "Cinematic dark museum lighting, volumetric smoke, high-contrast amber rim light, photorealistic 8k detail, ultra-sharp focus, cinematic composition, no text, no watermark",
+  "title": "Philip II of Macedon's Real Face Revealed by Forensics",
+  "description": "Forget the sanitized white marble statues and Hollywood myths. We uncover what Philip II of Macedon actually looked like through forensic facial reconstruction. (AI-assisted historical & archaeological inquiry) Would you recognize history's greatest conqueror if he walked past you today? Drop your thoughts below! #PhilipII #AncientHistory #ForensicReconstruction #HistoryShorts #Shorts",
+  "tags": [
+    "Philip II of Macedon",
+    "ancient history",
+    "forensic facial reconstruction",
+    "Alexander the Great",
+    "archaeology",
+    "historical mystery",
+    "ancient Greece",
+    "skull reconstruction"
+  ],
+  "scenes": [
+    {
+      "index": 1,
+      "speaker": "host",
+      "clip_file": "clips/scene_01.mp4",
+      "narration": "That pristine white marble statue of Philip II of Macedon is a total historical lie.",
+      "flow_prompt": "Ancient white marble Greek bust shattered into dramatic fragments under stark studio lighting, dramatic shadows, photorealistic 8k, cinematic composition, no text, no watermark",
+      "stock_query": "Greek statue museum",
+      "source_citation": "Plutarch, Life of Alexander",
+      "transition": "auto",
+      "show_presenter": false
+    },
+    {
+      "index": 2,
+      "speaker": "guest",
+      "clip_file": "clips/scene_02.mp4",
+      "narration": "Anthropological analysis of Tomb Two at Vergina reveals brutal skeletal trauma and exact facial dimensions.",
+      "flow_prompt": "An ancient royal Macedonian golden larnax and ivory carvings resting inside a dark stone tomb, dramatic rim lighting, highly detailed, no text, no watermark",
+      "stock_query": "ancient Greece tomb",
+      "source_citation": "Manolis Papagrigorakis et al., 2015 Anthropological Study of Tomb II",
+      "transition": "smoothleft",
+      "show_presenter": false
+    },
+    {
+      "index": 3,
+      "speaker": "host",
+      "clip_file": "clips/scene_03.mp4",
+      "narration": "His eye socket was violently smashed by a hostile war arrow during the siege of Methone.",
+      "flow_prompt": "A heavy ancient bronze arrow piercing a bronze combat helmet, dark moody atmosphere, sparks and smoke, hyper-realistic, no text, no watermark",
+      "stock_query": "ancient Greek armor",
+      "source_citation": "Diodorus Siculus, Bibliotheca historica 16.34",
+      "transition": "zoomin",
+      "show_presenter": false
+    },
+    {
+      "index": 4,
+      "speaker": "guest",
+      "clip_file": "clips/scene_04.mp4",
+      "narration": "The 2005 CT-scan reconstruction proves he had a heavy brow, crooked nose, and severe facial scarring.",
+      "flow_prompt": "Forensic facial reconstruction clay model of an ancient warlord skull, intricate muscle structure, medical lighting, hyper-detailed, no text, no watermark",
+      "stock_query": "forensic skull reconstruction",
+      "source_citation": "Richard Neave, Medical Artists Association, Vergina Skull Analysis",
+      "transition": "dissolve",
+      "show_presenter": false
+    },
+    {
+      "index": 5,
+      "speaker": "host",
+      "clip_file": "clips/scene_05.mp4",
+      "narration": "Alexander inherited his father's fierce battlefield gaze, not a Hollywood actor's face.",
+      "flow_prompt": "Ancient gold coin profile of King Philip II of Macedon gleaming in the dark, extreme macro detail, metallic texture, no text, no watermark",
+      "stock_query": "ancient coin museum",
+      "source_citation": "Numismatic collection, British Museum - Philip II Stater",
+      "transition": "wipeup",
+      "show_presenter": false
+    }
+  ],
+  "resolved_presenter_layout": "fullscreen",
+  "presenter_pair": "real_camera"
+}

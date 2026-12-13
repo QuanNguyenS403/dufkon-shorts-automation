@@ -1,0 +1,9 @@
+{
+  "job_id": "hist_63_what_king_akhenaten_really_l",
+  "decision": "PASS",
+  "score": 100,
+  "reasons": [],
+  "script_hash": "9cfb625f0c78609f0b9f525784fc9923d20c0dba2cd73fcd829d1e3b75299a73",
+  "render_hash": "dc186a0af991afc9ec63555e09399b19b22dc5f85176b76dd52ca790f5bc5f62",
+  "fallback_detected": false
+}

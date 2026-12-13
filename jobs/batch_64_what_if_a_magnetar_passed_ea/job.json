@@ -1,0 +1,85 @@
+{
+  "id": "batch_64_what_if_a_magnetar_passed_ea",
+  "niche": "extreme_science",
+  "language": "en",
+  "category_id": "28",
+  "contains_synthetic_media": true,
+  "voice": "en-US-AndrewMultilingualNeural",
+  "voices": {
+    "host": "en-US-AndrewMultilingualNeural",
+    "guest": "en-US-AvaMultilingualNeural"
+  },
+  "voice_rate": "+6%",
+  "character_setting_bible": "Cinematic 8K documentary aesthetic, deep cosmic void contrasting with brilliant blue-white magnetic energy lines, high-contrast rim lighting, hyper-realistic textures, volumetric nebula gas, no text, no watermark",
+  "title": "What If a Magnetar Passed Earth at the Moon's Distance?",
+  "description": "If a magnetar replaced the Moon, every credit card on Earth would instantly wipe clean and your body's water molecules would distort. Would humanity survive the approach? Drop your survival theory in the comments! #Shorts #Space #Science #Magnetar #Cosmos",
+  "tags": [
+    "magnetar",
+    "neutron star",
+    "astronomy",
+    "space science",
+    "what if",
+    "astrophysics",
+    "earth and moon",
+    "extreme science"
+  ],
+  "scenes": [
+    {
+      "index": 1,
+      "speaker": "host",
+      "clip_file": "clips/scene_01.mp4",
+      "narration": "What happens if a dead star with a quadrillion gauss magnetic field parks right where the Moon is?",
+      "flow_prompt": "Cinematic extreme close-up of a hyper-dense glowing neutron star emitting violent magnetic flares against a starry void, high-contrast rim lighting, photorealistic, 8k, no text, no watermark",
+      "stock_query": "neutron star space",
+      "source_citation": "NASA Goddard Space Flight Center Magnetar Physics",
+      "transition": "auto",
+      "show_presenter": true
+    },
+    {
+      "index": 2,
+      "speaker": "guest",
+      "clip_file": "clips/scene_02.mp4",
+      "narration": "At three hundred eighty thousand kilometers, its magnetic field would exceed one hundred thousand teslas.",
+      "flow_prompt": "Immense pulsing magnetic field lines crackling in deep space between Earth and a glowing stellar remnant, photorealistic cosmic visualization, no text, no watermark",
+      "stock_query": "magnetic field space",
+      "source_citation": "Maxwell's Equations and Ultra-Strong Magnetic Field Limits",
+      "transition": "zoomin",
+      "show_presenter": true
+    },
+    {
+      "index": 3,
+      "speaker": "host",
+      "clip_file": "clips/scene_03.mp4",
+      "narration": "Forget electronics. Every credit card, hard drive, and power grid on Earth would instantly fry to ash.",
+      "flow_prompt": "Dramatic close-up of electronic circuit boards sparking and shorting out under intense invisible electromagnetic radiation waves, hyper-realistic, no text, no watermark",
+      "stock_query": "electrical sparks tech",
+      "source_citation": "Faraday's Law of Electromagnetic Induction",
+      "transition": "dissolve",
+      "show_presenter": true
+    },
+    {
+      "index": 4,
+      "speaker": "guest",
+      "clip_file": "clips/scene_04.mp4",
+      "narration": "Worse, the Lorentz force would distort the water molecules inside your own body tissue within milliseconds.",
+      "flow_prompt": "Macro visualization of water molecules physically stretching and deforming under extreme magnetic stress, scientific 3D render, no text, no watermark",
+      "stock_query": "water molecule science",
+      "source_citation": "Diamagnetic Levitation and Biological Tissue Limits",
+      "transition": "smoothleft",
+      "show_presenter": true
+    },
+    {
+      "index": 5,
+      "speaker": "host",
+      "clip_file": "clips/scene_05.mp4",
+      "narration": "Earth's crust would fracture under tidal shear forces. Could humanity survive? Tell us below.",
+      "flow_prompt": "A fractured planetary crust glowing with molten magma facing a massive approaching neutron star in the starry night sky, epic sci-fi scale, no text, no watermark",
+      "stock_query": "earth crust magma",
+      "source_citation": "Tidal Dissipation and Roche Limit Calculations",
+      "transition": "wipeup",
+      "show_presenter": true
+    }
+  ],
+  "resolved_presenter_layout": "split",
+  "presenter_pair": "real_camera"
+}

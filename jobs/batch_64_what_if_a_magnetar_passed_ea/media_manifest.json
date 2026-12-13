@@ -1,0 +1,60 @@
+{
+  "job_id": "batch_64_what_if_a_magnetar_passed_ea",
+  "assets": [
+    {
+      "scene_index": 1,
+      "source_provider": "nasa",
+      "source_url": "http://images-assets.nasa.gov/video/GSFC_20130405_SEXTANT_m10857_B_Roll/GSFC_20130405_SEXTANT_m10857_B_Roll~small.mp4",
+      "matched_query": "neutron star space",
+      "license_name": "NASA Public Domain (No Copyright)",
+      "commercial_allowed": true,
+      "checksum_sha256": "7bcf2e7d7df073947fcd9234c67122e89d80c6a7f20740e2f31a198e1528dd3a",
+      "local_path": "clips/scene_01.mp4",
+      "fetched_at": "2026-12-13T00:57:40.585024+00:00"
+    },
+    {
+      "scene_index": 2,
+      "source_provider": "nasa",
+      "source_url": "http://images-assets.nasa.gov/video/GSFC_20160512_MMS_m12239_First_Results/GSFC_20160512_MMS_m12239_First_Results~small.mp4",
+      "matched_query": "magnetic field space",
+      "license_name": "NASA Public Domain (No Copyright)",
+      "commercial_allowed": true,
+      "checksum_sha256": "219e80b31068ec3494ed5d544be7a95668c1e23b4747fc75391211dd1ca7428e",
+      "local_path": "clips/scene_02.mp4",
+      "fetched_at": "2026-12-13T00:57:41.155332+00:00"
+    },
+    {
+      "scene_index": 3,
+      "source_provider": "nasa",
+      "source_url": "http://images-assets.nasa.gov/video/jsc2021m000808_WSTF-Electrical_Arc_Ignition_Test_System/jsc2021m000808_WSTF-Electrical_Arc_Ignition_Test_System~small.mp4",
+      "matched_query": "electrical sparks",
+      "license_name": "NASA Public Domain (No Copyright)",
+      "commercial_allowed": true,
+      "checksum_sha256": "16d1a543f57ab048ceb21866d5846b62ad0d0346abb4c7271d1dfaa3e0979925",
+      "local_path": "clips/scene_03.mp4",
+      "fetched_at": "2026-12-13T00:57:42.211036+00:00"
+    },
+    {
+      "scene_index": 4,
+      "source_provider": "nasa",
+      "source_url": "http://images-assets.nasa.gov/image/0003792/0003792~orig.jpg",
+      "matched_query": "water molecule science",
+      "license_name": "NASA Public Domain (No Copyright)",
+      "commercial_allowed": true,
+      "checksum_sha256": "60039387899ae6ce3455c2b14d25e04bc52c9778993274d29fd46f5d3b5382b6",
+      "local_path": "clips/scene_04.jpg",
+      "fetched_at": "2026-12-13T00:57:42.692244+00:00"
+    },
+    {
+      "scene_index": 5,
+      "source_provider": "nasa",
+      "source_url": "http://images-assets.nasa.gov/video/GSFC_20180801_Greenland_m13025_Hotspot/GSFC_20180801_Greenland_m13025_Hotspot~small.mp4",
+      "matched_query": "earth crust magma",
+      "license_name": "NASA Public Domain (No Copyright)",
+      "commercial_allowed": true,
+      "checksum_sha256": "0f0224b663715ae86242fa95b80ddc6a5f3d226c8a0804c120da031bc9aa12d1",
+      "local_path": "clips/scene_05.mp4",
+      "fetched_at": "2026-12-13T00:57:43.241493+00:00"
+    }
+  ]
+}

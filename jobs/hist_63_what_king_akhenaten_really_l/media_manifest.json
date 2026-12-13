@@ -1,0 +1,60 @@
+{
+  "job_id": "hist_63_what_king_akhenaten_really_l",
+  "assets": [
+    {
+      "scene_index": 1,
+      "source_provider": "wikimedia",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Karnak_Temple_Complex%2C_Egypt01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "matched_query": "ancient Egypt temple",
+      "license_name": "Wikimedia Commons (Check Attribution)",
+      "commercial_allowed": true,
+      "checksum_sha256": "0f8a2f7e6d9861354611e489be906e8dd467d6cef93b10411f167a9ab46da982",
+      "local_path": "clips/scene_01.jpg",
+      "fetched_at": "2026-12-13T00:51:21.072901+00:00"
+    },
+    {
+      "scene_index": 2,
+      "source_provider": "wikimedia",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/2/27/CairoEgMuseumTaaMaskMostlyPhotographed.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "matched_query": "Tutankhamun gold mask",
+      "license_name": "Wikimedia Commons (Check Attribution)",
+      "commercial_allowed": true,
+      "checksum_sha256": "7a7fb739f18516cea898565c59fb5036a98da2b5d43e3536785d540027f0ba35",
+      "local_path": "clips/scene_02.jpg",
+      "fetched_at": "2026-12-13T00:51:21.379434+00:00"
+    },
+    {
+      "scene_index": 3,
+      "source_provider": "wikimedia",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/6/65/By_ovedc_-_Egyptian_Museum_%28Cairo%29_-_032.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "matched_query": "Egyptian statue museum",
+      "license_name": "Wikimedia Commons (Check Attribution)",
+      "commercial_allowed": true,
+      "checksum_sha256": "84bc20a1a519801f19200ee2c48136c8de7dee6b46bf0701b80825a32fdeccf1",
+      "local_path": "clips/scene_03.jpg",
+      "fetched_at": "2026-12-13T00:51:22.025086+00:00"
+    },
+    {
+      "scene_index": 4,
+      "source_provider": "wikimedia",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Column_of_Antef_II_from_the_earliest_temple_of_Amun_at_Karnak_-_Luxor_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "matched_query": "Karnak temple columns",
+      "license_name": "Wikimedia Commons (Check Attribution)",
+      "commercial_allowed": true,
+      "checksum_sha256": "280cf5beca58cf6e6f12cc26de77fe69b68060e8b2b7cd9e5b3a5da3b44d679c",
+      "local_path": "clips/scene_04.jpg",
+      "fetched_at": "2026-12-13T00:51:22.658391+00:00"
+    },
+    {
+      "scene_index": 5,
+      "source_provider": "wikimedia",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/%28Venice%29_Ancient_Roman_busts_in_the_Museo_archeologico_nazionale_-_Female_little_bust_-_Greek_work_4th_century_BC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "matched_query": "Roman marble bust",
+      "license_name": "Wikimedia Commons (Check Attribution)",
+      "commercial_allowed": true,
+      "checksum_sha256": "ffe7825a75b0f8efce4b3369bd5ddb87b19f3f63a7eb495a387747cac21efc8d",
+      "local_path": "clips/scene_05.jpg",
+      "fetched_at": "2026-12-13T00:51:24.151024+00:00"
+    }
+  ]
+}

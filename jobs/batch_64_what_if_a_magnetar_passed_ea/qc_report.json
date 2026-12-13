@@ -1,0 +1,9 @@
+{
+  "job_id": "batch_64_what_if_a_magnetar_passed_ea",
+  "decision": "PASS",
+  "score": 100,
+  "reasons": [],
+  "script_hash": "ca0b7d3360c46a925ab725e8c8b1c80db5f1a5535d3da236689a6051c5376574",
+  "render_hash": "1839a22f66c1d62b9b37b3b85d9a78d359c1d7653ede9680a447a0c7a43eaf7d",
+  "fallback_detected": false
+}

@@ -1,0 +1,85 @@
+{
+  "id": "hist_63_what_king_akhenaten_really_l",
+  "niche": "ancient_history_mythology",
+  "language": "en",
+  "category_id": "28",
+  "contains_synthetic_media": true,
+  "voice": "en-US-AndrewMultilingualNeural",
+  "voices": {
+    "host": "en-US-AndrewMultilingualNeural",
+    "guest": "en-US-AvaMultilingualNeural"
+  },
+  "voice_rate": "+6%",
+  "character_setting_bible": "Cinematic historical documentary style, photorealistic 8k, museum lighting, rich sepia and gold tones, high-contrast rim lighting, detailed forensic textures, no text, no watermark",
+  "title": "What King Akhenaten REALLY Looked Like",
+  "description": "Forget what Hollywood taught you about Egypt's heretic pharaoh. Modern craniofacial scans reveal his true biological appearance (AI-assisted historical & archaeological inquiry). Would you have recognized the real Akhenaten on the streets of Amarna? #Akhenaten #AncientEgypt #History #Shorts",
+  "tags": [
+    "Akhenaten",
+    "Ancient Egypt",
+    "Pharaoh",
+    "History",
+    "CT Scan",
+    "Archaeology",
+    "Forensic Reconstruction",
+    "Amarna"
+  ],
+  "scenes": [
+    {
+      "index": 1,
+      "speaker": "host",
+      "clip_file": "clips/scene_01.mp4",
+      "narration": "Hollywood portrays King Akhenaten as an alien-like creature with an exaggerated elongated head. That is complete fiction.",
+      "flow_prompt": "Cinematic shot of ancient Egyptian limestone relief under dramatic museum spotlight, high contrast rim lighting, 8k resolution, no text, no watermark",
+      "stock_query": "ancient Egypt temple",
+      "source_citation": "Amarna Period Royal Iconography Analysis",
+      "transition": "auto",
+      "show_presenter": true
+    },
+    {
+      "index": 2,
+      "speaker": "guest",
+      "clip_file": "clips/scene_02.mp4",
+      "narration": "Computed tomography scans of his skeletal remains prove his skull shape fell well within normal human anatomical parameters.",
+      "flow_prompt": "Forensic medical CT scan visualization of human skull showing bone density and accurate cranial structure, photorealistic 3D rendering, no text, no watermark",
+      "stock_query": "Tutankhamun gold mask",
+      "source_citation": "The Royal Mummies Project CT Scan Data",
+      "transition": "dissolve",
+      "show_presenter": false
+    },
+    {
+      "index": 3,
+      "speaker": "host",
+      "clip_file": "clips/scene_03.mp4",
+      "narration": "So why do his statues look so profoundly bizarre with that drooping chin, thick lips, and swelling hips?",
+      "flow_prompt": "Close-up of ancient Egyptian sandstone statue featuring exaggerated Amarna art style features, dramatic side lighting, no text, no watermark",
+      "stock_query": "Egyptian statue museum",
+      "source_citation": "Aidan Dodson, Amarna Sunrise",
+      "transition": "zoomin",
+      "show_presenter": false
+    },
+    {
+      "index": 4,
+      "speaker": "guest",
+      "clip_file": "clips/scene_04.mp4",
+      "narration": "It was a deliberate religious choice. Akhenaten commanded artists to depict him as a genderless embodiment of the sun god Aten.",
+      "flow_prompt": "Golden sunlight streaming through ancient temple pillars onto hieroglyphic stone carvings, highly detailed texture, no text, no watermark",
+      "stock_query": "Karnak temple columns",
+      "source_citation": "Dominic Montserrat, Akhenaten: History, Fantasy and Ancient Egypt",
+      "transition": "smoothleft",
+      "show_presenter": false
+    },
+    {
+      "index": 5,
+      "speaker": "host",
+      "clip_file": "clips/scene_05.mp4",
+      "narration": "Stripped of religious propaganda, he was an ordinary human. Drop a comment with which pharaoh we should investigate next.",
+      "flow_prompt": "Photorealistic forensic reconstruction bust of an ancient Egyptian man with realistic skin tone and subtle facial asymmetry, cinematic lighting, no text, no watermark",
+      "stock_query": "Roman marble bust",
+      "source_citation": "Journal of archaeological Science, Craniofacial Analysis",
+      "transition": "dissolve",
+      "show_presenter": false
+    }
+  ],
+  "resolved_presenter_layout": "hybrid",
+  "presenter_pair": "real_camera"
+}

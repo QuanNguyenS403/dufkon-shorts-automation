@@ -1,0 +1,85 @@
+{
+  "id": "sci_31_iss_hull_breach",
+  "niche": "extreme_science",
+  "language": "en",
+  "category_id": "28",
+  "contains_synthetic_media": true,
+  "voice": "en-US-AndrewMultilingualNeural",
+  "voices": {
+    "host": "en-US-AndrewMultilingualNeural",
+    "guest": "en-US-AvaMultilingualNeural"
+  },
+  "voice_rate": "+6%",
+  "character_setting_bible": "Cinematic sci-fi realism, high-contrast rim lighting, deep space blacks and neon blues, 8k resolution, photorealistic textures, no text, no watermark",
+  "title": "What Happens If A 1-Meter Hole Opens On The ISS?",
+  "description": "A 1-meter hull breach on the International Space Station triggers a catastrophic decompression sequence in milliseconds. Would astronauts get sucked out or would internal pressure equalize instantly? Drop your theory in the comments! #Shorts #Space #Physics #Science",
+  "tags": [
+    "ISS hull breach",
+    "space physics",
+    "decompression science",
+    "International Space Station",
+    "vacuum physics",
+    "extreme science",
+    "orbital mechanics",
+    "space survival"
+  ],
+  "scenes": [
+    {
+      "index": 1,
+      "speaker": "host",
+      "clip_file": "clips/scene_01.mp4",
+      "narration": "If a one meter hole instantly opens on the ISS, you have less than three seconds to react.",
+      "flow_prompt": "Cinematic wide angle view of the International Space Station in low Earth orbit with a sudden explosive rupture in the metal hull, venting a massive plume of frozen air and debris into the vacuum of space, high-contrast rim lighting, 8k resolution, no text, no watermark",
+      "stock_query": "ISS space station orbit",
+      "source_citation": "NASA ISS Pressure Safety Guidelines and Structural Integrity specs",
+      "transition": "auto",
+      "show_presenter": true
+    },
+    {
+      "index": 2,
+      "speaker": "guest",
+      "clip_file": "clips/scene_02.mp4",
+      "narration": "Atmospheric pressure drops from one hundred one kilopascals to zero almost instantly, creating a violent supersonic shockwave inside the cabin.",
+      "flow_prompt": "Hyper-realistic slow motion physics simulation of turbulent air molecules and loose objects violently rushing toward a gaping puncture in a metallic spacecraft bulkhead, extreme detail, photorealistic, no text, no watermark",
+      "stock_query": "explosive decompression simulation",
+      "source_citation": "Boyle's Law and fluid dynamics in vacuum chambers",
+      "transition": "dissolve",
+      "show_presenter": false
+    },
+    {
+      "index": 3,
+      "speaker": "host",
+      "clip_file": "clips/scene_03.mp4",
+      "narration": "Does everyone get sucked out into the freezing void of outer space like in Hollywood movies?",
+      "flow_prompt": "Dramatic close-up of a scientific instrument panel flickering and sparking amid swirling debris inside a zero gravity spacecraft module, cinematic lighting, 8k, no text, no watermark",
+      "stock_query": "space station interior zero g",
+      "source_citation": "Fluid velocity calculations through orifice plates",
+      "transition": "zoomin",
+      "show_presenter": false
+    },
+    {
+      "index": 4,
+      "speaker": "guest",
+      "clip_file": "clips/scene_04.mp4",
+      "narration": "Not quite. The air rushes out in two seconds, but humans are too large to fit through the breach unless they are directly next to it.",
+      "flow_prompt": "Photorealistic macro visualization of air rushing rapidly through a jagged metal tear in a titanium spacecraft hull into the starry vacuum of space, high contrast lighting, no text, no watermark",
+      "stock_query": "vacuum chamber physics test",
+      "source_citation": "NASA astronaut safety and compartment isolation protocols",
+      "transition": "smoothleft",
+      "show_presenter": false
+    },
+    {
+      "index": 5,
+      "speaker": "host",
+      "clip_file": "clips/scene_05.mp4",
+      "narration": "The real danger is the sudden freezing temperature drop and automatic emergency hatch closure. Could you survive? Tell us below.",
+      "flow_prompt": "Cinematic shot of automatic heavy titanium safety bulkhead doors slamming shut inside an orbiting space station corridor, emergency red warning lights flashing, 8k, no text, no watermark",
+      "stock_query": "emergency bulkhead doors spaceship",
+      "source_citation": "ISS Emergency Generic Contingency Procedures Manual",
+      "transition": "dissolve",
+      "show_presenter": true
+    }
+  ],
+  "resolved_presenter_layout": "hybrid",
+  "presenter_pair": "real_camera"
+}

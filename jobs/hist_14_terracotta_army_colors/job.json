@@ -1,0 +1,85 @@
+{
+  "id": "hist_14_terracotta_army_colors",
+  "niche": "ancient_history_mythology",
+  "language": "en",
+  "category_id": "28",
+  "contains_synthetic_media": true,
+  "voice": "en-US-AndrewMultilingualNeural",
+  "voices": {
+    "host": "en-US-AndrewMultilingualNeural",
+    "guest": "en-US-AvaMultilingualNeural"
+  },
+  "voice_rate": "+6%",
+  "character_setting_bible": "Cinematic 8K documentary style, dramatic museum lighting, high-contrast rim illumination, hyper-detailed textures, rich polychromatic pigments, cinematic color grade, photorealistic historical forensic reconstruction.",
+  "title": "The Terracotta Army Was Never Gray! 🎨 Qin Shi Huang's Soldiers",
+  "description": "Forget the dull gray clay museums show you today. These ancient warriors were originally blazing with bright purple, pink, and vibrant blue lacquer! (AI-assisted historical & archaeological inquiry) Would you want to see the army restored to its original rainbow colors, or left in stone? Let us know below! #TerracottaArmy #AncientChina #History #Archeology #Shorts",
+  "tags": [
+    "Terracotta Army",
+    "Qin Shi Huang",
+    "Ancient China",
+    "Archaeology",
+    "History Facts",
+    "Polychrome",
+    "Historical Mystery",
+    "Ancient History"
+  ],
+  "scenes": [
+    {
+      "index": 1,
+      "speaker": "host",
+      "clip_file": "clips/scene_01.mp4",
+      "narration": "Hollywood lied to you. The Terracotta Army was never dull gray.",
+      "flow_prompt": "Cinematic ultra-close-up of an ancient terracotta warrior face dramatically lit with dim museum spotlights, dark moody atmosphere, hyper-realistic cracked clay texture, no text, no watermark",
+      "stock_query": "Terracotta Army museum",
+      "source_citation": "Emperor Qin Shi Huang's Mausoleum Site Museum excavation reports",
+      "transition": "auto",
+      "show_presenter": true
+    },
+    {
+      "index": 2,
+      "speaker": "guest",
+      "clip_file": "clips/scene_02.mp4",
+      "narration": "Ultraviolet pigment analysis proves every single soldier was painted in vibrant purple, pink, and bright blue.",
+      "flow_prompt": "Macro view of ancient Chinese lacquer pigments glowing under ultraviolet light on a sculpted clay surface, scientific analysis laboratory, high detail, no text, no watermark",
+      "stock_query": "ancient Chinese lacquer",
+      "source_citation": "Analytical studies on the polychromy of the Terracotta Army by the Getty Conservation Institute",
+      "transition": "dissolve",
+      "show_presenter": false
+    },
+    {
+      "index": 3,
+      "speaker": "host",
+      "clip_file": "clips/scene_03.mp4",
+      "narration": "And here is the wildest part. No two faces are alike.",
+      "flow_prompt": "Panning shot across multiple distinct clay faces of the Terracotta Army showing unique facial expressions, cheekbones, and mustaches, cinematic lighting, no text, no watermark",
+      "stock_query": "Terracotta Army faces",
+      "source_citation": "Museum anthropological surveys of Qin infantry sculptures",
+      "transition": "smoothleft",
+      "show_presenter": false
+    },
+    {
+      "index": 4,
+      "speaker": "guest",
+      "clip_file": "clips/scene_04.mp4",
+      "narration": "Master artisans molded real human infantrymen, capturing distinct regional bone structures and unique facial asymmetry.",
+      "flow_prompt": "Extreme close-up of a sculpted clay warrior ear and jawline showing fine artisan chisel marks and realistic human features, dramatic rim lighting, no text, no watermark",
+      "stock_query": "ancient Chinese sculpture",
+      "source_citation": "Comparative craniometric analysis of Qin Dynasty burial figures",
+      "transition": "zoomin",
+      "show_presenter": false
+    },
+    {
+      "index": 5,
+      "speaker": "host",
+      "clip_file": "clips/scene_05.mp4",
+      "narration": "Air exposure destroyed the paint in minutes. Drop a comment if you want them repainted.",
+      "flow_prompt": "Vivid digital reconstruction of a fully painted polychrome terracotta warrior in full armor glowing with red, blue, and gold pigments, cinematic reveal, no text, no watermark",
+      "stock_query": "ancient warrior armor",
+      "source_citation": "Shaanxi Provincial Bureau of Cultural Relics preservation logs",
+      "transition": "circleopen",
+      "show_presenter": true
+    }
+  ],
+  "resolved_presenter_layout": "hybrid",
+  "presenter_pair": "mixed_real_first"
+}

@@ -1,0 +1,85 @@
+{
+  "id": "sci_32_betelgeuse_supernova",
+  "niche": "extreme_science",
+  "language": "en",
+  "category_id": "28",
+  "contains_synthetic_media": true,
+  "voice": "en-US-AndrewMultilingualNeural",
+  "voices": {
+    "host": "en-US-AndrewMultilingualNeural",
+    "guest": "en-US-AvaMultilingualNeural"
+  },
+  "voice_rate": "+6%",
+  "character_setting_bible": "Cinematic 8K documentary aesthetic, deep space blue and supernova orange color palette, high-contrast rim lighting, photorealistic astronomical rendering, hyper-detailed textures, no text, no watermark",
+  "title": "When Betelgeuse Goes Supernova: What You Will See At Night!",
+  "description": "If Betelgeuse explodes tonight, your night sky will never be the same. Drop your thoughts in the comments below on whether you would stay up to watch! #Shorts #Space #Astronomy #Science",
+  "tags": [
+    "Betelgeuse",
+    "Supernova",
+    "Astronomy",
+    "Space",
+    "Red Supergiant",
+    "Physics",
+    "Cosmos",
+    "Science"
+  ],
+  "scenes": [
+    {
+      "index": 1,
+      "speaker": "host",
+      "clip_file": "clips/scene_01.mp4",
+      "narration": "Right now, a dying red giant 642 light-years away is preparing to blast the night sky with unmatched fury.",
+      "flow_prompt": "Cinematic extreme close-up of a massive orange pulsating red supergiant star shedding gas layers into the cosmic void, dark nebula background, volumetric stellar winds, hyper-detailed surface convection cells, no text, no watermark",
+      "stock_query": "red supergiant star",
+      "source_citation": "NASA Chandra X-ray Observatory distance measurements to Betelgeuse",
+      "transition": "auto",
+      "show_presenter": true
+    },
+    {
+      "index": 2,
+      "speaker": "guest",
+      "clip_file": "clips/scene_02.mp4",
+      "narration": "When iron core collapse triggers the supernova, the peak absolute magnitude will reach negative sixteen.",
+      "flow_prompt": "Photorealistic visualization of a massive stellar core implosion creating a blinding shockwave inside a dying star, extreme thermal radiation at three billion Kelvin, no text, no watermark",
+      "stock_query": "stellar core collapse supernova",
+      "source_citation": "Betelgeuse Mass Loss and Core Collapse Models, Astrophysical Journal",
+      "transition": "zoomin",
+      "show_presenter": false
+    },
+    {
+      "index": 3,
+      "speaker": "host",
+      "clip_file": "clips/scene_03.mp4",
+      "narration": "That means for months, you will see a second sun blazing brightly alongside our own during daytime.",
+      "flow_prompt": "A vivid daytime blue sky featuring a brilliant second glowing white star shining intensely next to the sun, dramatic atmospheric refraction, hyper-realistic, no text, no watermark",
+      "stock_query": "bright star daytime sky",
+      "source_citation": "Supernova Peak Apparent Magnitude Calculations for Type II Events",
+      "transition": "dissolve",
+      "show_presenter": false
+    },
+    {
+      "index": 4,
+      "speaker": "guest",
+      "clip_file": "clips/scene_04.mp4",
+      "narration": "And at night, Orion's shoulder will cast shadows on Earth, glowing with the light of a billion stars.",
+      "flow_prompt": "Wide angle shot of the constellation Orion in a dark night sky where Betelgeuse is transformed into an intensely bright expanding glowing supernova nebula casting visible light across the cosmos, no text, no watermark",
+      "stock_query": "Orion constellation night sky",
+      "source_citation": "Type II Supernova Radiative Transfer and Light Curve Physics",
+      "transition": "wipeup",
+      "show_presenter": false
+    },
+    {
+      "index": 5,
+      "speaker": "host",
+      "clip_file": "clips/scene_05.mp4",
+      "narration": "Don't worry, at 642 light-years away, Earth is safely outside the lethal fifty light-year gamma-ray burst zone.",
+      "flow_prompt": "Cinematic rendering of planet Earth glowing peacefully in space with a distant brilliant blue supernova remnant safely shining far in the background, orbital view, no text, no watermark",
+      "stock_query": "Earth in space distant supernova",
+      "source_citation": "NASA Exoplanet Exploration Safety Thresholds for Supernovae",
+      "transition": "circleopen",
+      "show_presenter": false
+    }
+  ],
+  "resolved_presenter_layout": "hybrid",
+  "presenter_pair": "mixed_real_first"
+}

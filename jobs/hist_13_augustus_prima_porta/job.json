@@ -1,0 +1,85 @@
+{
+  "id": "hist_13_augustus_prima_porta",
+  "niche": "ancient_history_mythology",
+  "language": "en",
+  "category_id": "27",
+  "contains_synthetic_media": true,
+  "voice": "en-US-AndrewMultilingualNeural",
+  "voices": {
+    "host": "en-US-AndrewMultilingualNeural",
+    "guest": "en-US-AvaMultilingualNeural"
+  },
+  "voice_rate": "+6%",
+  "character_setting_bible": "Photorealistic ancient history forensic documentary style, dramatic museum lighting with deep shadows and warm cinematic rim highlights, ultra-detailed textures of weathered marble, gold leaf, and pigments, 8k resolution, no text, no watermark",
+  "title": "The Brutal Truth About Augustus Caesar's Real Face",
+  "description": "Forget the ageless marble propaganda. What did Rome's first emperor actually look like behind the sculpted lies? (AI-assisted historical & archaeological inquiry) Drop a comment if you think modern politicians use the same trick! #Augustus #RomanHistory #AncientRome #HistoryFacts #Shorts",
+  "tags": [
+    "Augustus Caesar",
+    "Roman Emperor",
+    "Ancient Rome",
+    "Roman History",
+    "Forensic Reconstruction",
+    "Suetonius",
+    "Roman Statues",
+    "History Facts"
+  ],
+  "scenes": [
+    {
+      "index": 1,
+      "speaker": "host",
+      "clip_file": "clips/scene_01.mp4",
+      "narration": "That ageless, flawless marble face of Emperor Augustus is a total lie.",
+      "flow_prompt": "Close-up of a pristine ancient Roman marble bust under harsh museum spotlight, hyper-realistic stone pores and subtle weathering, cinematic dramatic rim lighting, no text, no watermark",
+      "stock_query": "Roman marble bust",
+      "source_citation": "Suetonius, The Twelve Caesars: Augustus",
+      "transition": "auto",
+      "show_presenter": true
+    },
+    {
+      "index": 2,
+      "speaker": "guest",
+      "clip_file": "clips/scene_02.mp4",
+      "narration": "Primary biographers like Suetonius and contemporary silver denarii coins reveal a remarkably different reality.",
+      "flow_prompt": "Macro shot of an ancient Roman silver coin featuring the profile of Augustus, oxidized metal texture, high contrast studio lighting, macro photography, no text, no watermark",
+      "stock_query": "ancient Roman coin",
+      "source_citation": "Roman silver denarius portrait analysis, British Museum numismatic collection",
+      "transition": "smoothleft",
+      "show_presenter": false
+    },
+    {
+      "index": 3,
+      "speaker": "host",
+      "clip_file": "clips/scene_03.mp4",
+      "narration": "So what were the physical flaws his imperial propaganda worked so hard to hide?",
+      "flow_prompt": "Cinematic side-angle view of a fragmented ancient Roman statue head in a dimly lit museum archive, realistic mineral deposits on stone, moody atmospheric lighting, no text, no watermark",
+      "stock_query": "Roman statue museum",
+      "source_citation": "Plutarch and Suetonius physical descriptions of Roman leaders",
+      "transition": "zoomin",
+      "show_presenter": false
+    },
+    {
+      "index": 4,
+      "speaker": "guest",
+      "clip_file": "clips/scene_04.mp4",
+      "narration": "He had amber eyes, sparse sandy hair, slightly uneven teeth, and distinct spots across his chest.",
+      "flow_prompt": "Detailed ultra-realistic polychrome reconstruction of a Roman elite facial pigment analysis, showing natural skin tones and amber eyes, dramatic chiaroscuro lighting, no text, no watermark",
+      "stock_query": "ancient sculpture polychrome",
+      "source_citation": "Suetonius description of Augustus's physical appearance and skin blemishes",
+      "transition": "dissolve",
+      "show_presenter": false
+    },
+    {
+      "index": 5,
+      "speaker": "host",
+      "clip_file": "clips/scene_05.mp4",
+      "narration": "He engineered the ultimate PR campaign, forever freezing himself as a flawless god. Would you have bought the myth?",
+      "flow_prompt": "Dramatic wide shot of a towering Roman imperial statue inside a grand temple ruin at sunset, dust motes floating in sunbeams, cinematic scale, no text, no watermark",
+      "stock_query": "Roman temple ruins",
+      "source_citation": "Res Gestae Divi Augusti and imperial propaganda studies",
+      "transition": "wipeup",
+      "show_presenter": true
+    }
+  ],
+  "resolved_presenter_layout": "hybrid",
+  "presenter_pair": "real_camera"
+}

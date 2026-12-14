@@ -1,10 +1,10 @@
 # BẢNG ĐỐI CHIẾU SẢN XUẤT & LỊCH ĐĂNG YOUTUBE SHORTS (Dufkon)
 
-- **Cập nhật lần cuối:** `2026-12-13T21:04:30.458656+07:00`
+- **Cập nhật lần cuối:** `2026-12-14T13:55:07.986926+07:00`
 - **Kênh YouTube:** `Dufkon` (`UCVEH1Fr34ceSw4FY27i656A`)
 - **Khung giờ đăng cố định:** `02:00, 19:00` hàng ngày (`2 video/ngày`, Múi giờ `+07:00`)
 - **Tổng số Job đã tạo:** `68` | **Đã Render MP4:** `68` | **Đã Upload & Lên lịch:** `68`
-- **Số video đã Công khai (Public):** `16` | **Quỹ dự trữ đã hẹn giờ:** `31 video (15.5 ngày)`
+- **Số video đã Công khai (Public):** `17` | **Quỹ dự trữ đã hẹn giờ:** `30 video (15.0 ngày)`
 - **Số video bỏ sót chưa lên lịch (Orphans):** `0` (Không có - 0% bỏ sót)
 
 | STT | Mã Job (`job_id`) | Video ID | Trạng thái YouTube | Lịch phát sóng (`+07:00`) | Thời lượng / Size | Views / Likes | Tiêu đề |
@@ -14,18 +14,18 @@
 | 3 | `batch_22_time_stops_1_minute` | [`twJxJMbkvqA`](https://www.youtube.com/shorts/twJxJMbkvqA) | **PUBLIC_LIVE** | `2026-12-06T19:00:00+07:00` | 32.33s / 39.09 MB | 212 views / 0 likes | What Happens If Time Stops For Everyone But You? (Physics Explains) |
 | 4 | `batch_23_earth_rings_saturn` | [`00l3KpApDNg`](https://www.youtube.com/shorts/00l3KpApDNg) | **PUBLIC_LIVE** | `2026-12-07T02:00:00+07:00` | 27.31s / 20.97 MB | 112 views / 0 likes | What If Earth Had Giant Rings Like Saturn? |
 | 5 | `batch_24_antimatter_gram` | [`pM7KyaovmZY`](https://www.youtube.com/shorts/pM7KyaovmZY) | **PUBLIC_LIVE** | `2026-12-07T19:00:00+07:00` | 30.47s / 27.2 MB | 675 views / 6 likes | What If One Gram of Antimatter Dropped in Your City? |
-| 6 | `batch_25_titan_methane_rain` | [`_G2UGXZ8Bro`](https://www.youtube.com/shorts/_G2UGXZ8Bro) | **PUBLIC_LIVE** | `2026-12-08T02:00:00+07:00` | 26.17s / 28.94 MB | 712 views / 3 likes | What If It Rained Gasoline on Titan? 🌧️🧊 #Shorts |
-| 7 | `batch_28_what_if_humans_had_biologica` | [`FXVGcUNLv5g`](https://www.youtube.com/shorts/FXVGcUNLv5g) | **PUBLIC_LIVE** | `2026-12-08T19:00:00+07:00` | 29.48s / 38.21 MB | 80 views / 2 likes | What If You Could See Through Walls With Sound? |
+| 6 | `batch_25_titan_methane_rain` | [`_G2UGXZ8Bro`](https://www.youtube.com/shorts/_G2UGXZ8Bro) | **PUBLIC_LIVE** | `2026-12-08T02:00:00+07:00` | 26.17s / 28.94 MB | 713 views / 3 likes | What If It Rained Gasoline on Titan? 🌧️🧊 #Shorts |
+| 7 | `batch_28_what_if_humans_had_biologica` | [`FXVGcUNLv5g`](https://www.youtube.com/shorts/FXVGcUNLv5g) | **PUBLIC_LIVE** | `2026-12-08T19:00:00+07:00` | 29.48s / 38.21 MB | 81 views / 2 likes | What If You Could See Through Walls With Sound? |
 | 8 | `batch_29_what_if_earth_had_rings_like` | [`a-eAlrwfiVc`](https://www.youtube.com/shorts/a-eAlrwfiVc) | **PUBLIC_LIVE** | `2026-12-09T02:00:00+07:00` | 31.47s / 25.55 MB | 79 views / 1 likes | What If Earth Had Rings Like Saturn? |
-| 9 | `batch_30_what_if_the_speed_of_light_w` | [`Iu_n1XJQXTE`](https://www.youtube.com/shorts/Iu_n1XJQXTE) | **PUBLIC_LIVE** | `2026-12-09T19:00:00+07:00` | 23.92s / 27.2 MB | 184 views / 0 likes | What If Light Moved at the Speed of Sound? |
+| 9 | `batch_30_what_if_the_speed_of_light_w` | [`Iu_n1XJQXTE`](https://www.youtube.com/shorts/Iu_n1XJQXTE) | **PUBLIC_LIVE** | `2026-12-09T19:00:00+07:00` | 23.92s / 27.2 MB | 188 views / 0 likes | What If Light Moved at the Speed of Sound? |
 | 10 | `batch_29_what_if_a_needle_hit_earth_a` | [`IAe4BF9P0jk`](https://www.youtube.com/shorts/IAe4BF9P0jk) | **PUBLIC_LIVE** | `2026-12-10T19:00:00+07:00` | 43.13s / 36.13 MB | 1066 views / 14 likes | What If A Needle Hit Earth At Light Speed? |
-| 11 | `batch_30_what_if_a_needle_hit_earth_a` | [`6386ZQiVYHo`](https://www.youtube.com/shorts/6386ZQiVYHo) | **PUBLIC_LIVE** | `2026-12-11T02:00:00+07:00` | 37.07s / 30.73 MB | 648 views / 8 likes | What If A Needle Hit Earth At Light Speed? |
-| 12 | `batch_31_what_if_a_single_needle_hit_` | [`vPxTZONEWqI`](https://www.youtube.com/shorts/vPxTZONEWqI) | **PUBLIC_LIVE** | `2026-12-11T19:00:00+07:00` | 34.16s / 28.64 MB | 77 views / 0 likes | What If A Needle Hit Earth At Light Speed? |
-| 13 | `batch_32_what_if_a_single_needle_hit_` | [`32oyM8eII54`](https://www.youtube.com/shorts/32oyM8eII54) | **PUBLIC_LIVE** | `2026-12-12T02:00:00+07:00` | 29.96s / 34.31 MB | 631 views / 6 likes | What If a Needle Hit Earth at Light Speed? |
-| 14 | `batch_33_what_if_a_needle_hit_earth_a` | [`G4KtQb-wqJU`](https://www.youtube.com/shorts/G4KtQb-wqJU) | **PUBLIC_LIVE** | `2026-12-12T19:00:00+07:00` | 34.28s / 20.66 MB | 171 views / 0 likes | What If A Needle Hit Earth At 99.99% The Speed Of Light? |
-| 15 | `batch_36_what_if_a_grain_of_sand_hit_` | [`PPFngkiY_YA`](https://www.youtube.com/shorts/PPFngkiY_YA) | **PUBLIC_LIVE** | `2026-12-13T02:00:00+07:00` | 28.55s / 41.61 MB | 966 views / 4 likes | What If a Grain of Sand Hit Earth at Light Speed? |
-| 16 | `batch_37_what_if_a_sewing_needle_hit_` | [`RPCMWpP3OyE`](https://www.youtube.com/shorts/RPCMWpP3OyE) | **PUBLIC_LIVE** | `2026-12-13T19:00:00+07:00` | 30.87s / 42.21 MB | 311 views / 5 likes | What If A Needle Hit Earth At Light Speed? |
-| 17 | `batch_37_what_if_a_needle_hit_earth_a` | [`yCivqAh4vW8`](https://www.youtube.com/shorts/yCivqAh4vW8) | **SCHEDULED_ON_YOUTUBE** | `2026-12-14T02:00:00+07:00` | 33.96s / 37.51 MB | 0 views / 0 likes | What If a Light-Speed Needle Hit Earth? |
+| 11 | `batch_30_what_if_a_needle_hit_earth_a` | [`6386ZQiVYHo`](https://www.youtube.com/shorts/6386ZQiVYHo) | **PUBLIC_LIVE** | `2026-12-11T02:00:00+07:00` | 37.07s / 30.73 MB | 650 views / 8 likes | What If A Needle Hit Earth At Light Speed? |
+| 12 | `batch_31_what_if_a_single_needle_hit_` | [`vPxTZONEWqI`](https://www.youtube.com/shorts/vPxTZONEWqI) | **PUBLIC_LIVE** | `2026-12-11T19:00:00+07:00` | 34.16s / 28.64 MB | 78 views / 0 likes | What If A Needle Hit Earth At Light Speed? |
+| 13 | `batch_32_what_if_a_single_needle_hit_` | [`32oyM8eII54`](https://www.youtube.com/shorts/32oyM8eII54) | **PUBLIC_LIVE** | `2026-12-12T02:00:00+07:00` | 29.96s / 34.31 MB | 681 views / 6 likes | What If a Needle Hit Earth at Light Speed? |
+| 14 | `batch_33_what_if_a_needle_hit_earth_a` | [`G4KtQb-wqJU`](https://www.youtube.com/shorts/G4KtQb-wqJU) | **PUBLIC_LIVE** | `2026-12-12T19:00:00+07:00` | 34.28s / 20.66 MB | 153 views / 0 likes | What If A Needle Hit Earth At 99.99% The Speed Of Light? |
+| 15 | `batch_36_what_if_a_grain_of_sand_hit_` | [`PPFngkiY_YA`](https://www.youtube.com/shorts/PPFngkiY_YA) | **PUBLIC_LIVE** | `2026-12-13T02:00:00+07:00` | 28.55s / 41.61 MB | 1103 views / 6 likes | What If a Grain of Sand Hit Earth at Light Speed? |
+| 16 | `batch_37_what_if_a_sewing_needle_hit_` | [`RPCMWpP3OyE`](https://www.youtube.com/shorts/RPCMWpP3OyE) | **PUBLIC_LIVE** | `2026-12-13T19:00:00+07:00` | 30.87s / 42.21 MB | 758 views / 9 likes | What If A Needle Hit Earth At Light Speed? |
+| 17 | `batch_37_what_if_a_needle_hit_earth_a` | [`yCivqAh4vW8`](https://www.youtube.com/shorts/yCivqAh4vW8) | **PUBLIC_LIVE** | `2026-12-14T02:00:00+07:00` | 33.96s / 37.51 MB | 831 views / 6 likes | What If a Light-Speed Needle Hit Earth? |
 | 18 | `batch_39_what_if_the_mariana_trench_e` | [`9CSMUKjAigI`](https://www.youtube.com/shorts/9CSMUKjAigI) | **SCHEDULED_ON_YOUTUBE** | `2026-12-14T19:00:00+07:00` | 28.51s / 27.3 MB | 0 views / 0 likes | What If The Mariana Trench Drained Into Earth's Core? |
 | 19 | `hist_01_cleopatra_real_face` | [`ooum-w2AnM0`](https://www.youtube.com/shorts/ooum-w2AnM0) | **SCHEDULED_ON_YOUTUBE** | `2026-12-15T02:00:00+07:00` | 29.33s / 34.38 MB | 0 views / 0 likes | What Cleopatra REALLY Looked Like: Coin Proof |
 | 20 | `sci_26_carrington_solar_superflare` | [`r7MfPFG2WKE`](https://www.youtube.com/shorts/r7MfPFG2WKE) | **SCHEDULED_ON_YOUTUBE** | `2026-12-15T19:00:00+07:00` | 32.35s / 34.48 MB | 0 views / 0 likes | What If A Carrington Solar Superflare Hit Earth Today? |

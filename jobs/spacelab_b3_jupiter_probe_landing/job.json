@@ -1,0 +1,87 @@
+{
+  "id": "spacelab_b3_jupiter_probe_landing",
+  "niche": "dufkon_space_lab",
+  "language": "en",
+  "category_id": "28",
+  "contains_synthetic_media": true,
+  "voice": "en-US-AndrewMultilingualNeural",
+  "voices": {
+    "host": "en-US-AndrewMultilingualNeural",
+    "guest": "en-US-AvaMultilingualNeural"
+  },
+  "voice_rate": "+6%",
+  "character_setting_bible": "cinematic sci-fi laboratory, deep blue and copper rim lighting, high-contrast photorealistic 8k render",
+  "title": "Where Would a Probe Land on Jupiter?",
+  "description": "Ever wondered where an atmospheric probe actually ends up when dropped into the gas giant? (AI-assisted scientific simulation where noted) Next, check if a compass works on the Moon. #Shorts #DufkonSpaceLab #JupiterProbe #SpaceScience",
+  "tags": [
+    "Jupiter probe",
+    "gas giant landing",
+    "space lab",
+    "NASA Galileo",
+    "liquid metallic hydrogen",
+    "astronomy shorts",
+    "planet science"
+  ],
+  "story_mode": "type_b_evidence",
+  "prop_object": "atmospheric probe",
+  "next_episode_hook": "Next, check if a compass works on the Moon.",
+  "scenes": [
+    {
+      "index": 1,
+      "speaker": "host",
+      "clip_file": "clips/scene_01.mp4",
+      "narration": "Listen to the actual telemetry data recorded by NASA during the historic Jupiter plunge.",
+      "flow_prompt": "Futuristic deep space telemetry screen displaying digital waveforms and raw planetary descent data, high contrast, cinematic lighting, no text, no watermark",
+      "stock_query": "NASA spacecraft telemetry signal",
+      "source_citation": "NASA Galileo Probe Telemetry Data",
+      "transition": "auto",
+      "show_presenter": false
+    },
+    {
+      "index": 2,
+      "speaker": "guest",
+      "clip_file": "clips/scene_02.mp4",
+      "narration": "The Galileo probe transmitted data for fifty seven minutes before crushing atmospheric pressure melted titanium.",
+      "flow_prompt": "Detailed 3D cutaway diagram of a titanium atmospheric probe descending into swirling orange and white ammonia clouds, realistic textures, no text, no watermark",
+      "stock_query": "space probe descending through clouds",
+      "source_citation": "Galileo Mission Report SP-531",
+      "transition": "dissolve",
+      "show_presenter": false
+    },
+    {
+      "index": 3,
+      "speaker": "host",
+      "clip_file": "clips/scene_03.mp4",
+      "narration": "So if there is no solid crust, what happens to the probe at the bottom?",
+      "flow_prompt": "Cinematic wide shot of Jupiter swirling storm bands with a tiny metallic probe plunging into the abyss, dramatic lighting, no text, no watermark",
+      "stock_query": "Jupiter storm bands CGI",
+      "source_citation": "Hydrostatic Equilibrium Equations",
+      "transition": "smoothleft",
+      "show_presenter": false
+    },
+    {
+      "index": 4,
+      "speaker": "guest",
+      "clip_file": "clips/scene_04.mp4",
+      "narration": "At two million kilopascals, hydrogen gas smoothly transitions into a scorching liquid metal ocean.",
+      "flow_prompt": "Microscopic simulation showing hydrogen molecules compressing under intense pressure into a glowing liquid metallic lattice, vibrant colors, no text, no watermark",
+      "stock_query": "liquid metallic hydrogen simulation",
+      "source_citation": "Wigner-Huntington Phase Transition Theory",
+      "transition": "zoomin",
+      "show_presenter": false
+    },
+    {
+      "index": 5,
+      "speaker": "host",
+      "clip_file": "clips/scene_05.mp4",
+      "narration": "The probe never lands. It vaporizes and melts into the core. Next, check if a compass works on the Moon.",
+      "flow_prompt": "Glowing atmospheric probe disintegrating into swirling golden metallic plasma inside a gas giant core, high contrast, no text, no watermark",
+      "stock_query": "probe melting in extreme heat",
+      "source_citation": "Juno Gravitational Field Measurements",
+      "transition": "circleopen",
+      "show_presenter": false
+    }
+  ],
+  "resolved_presenter_layout": "fullscreen",
+  "presenter_pair": "mixed_real_first"
+}

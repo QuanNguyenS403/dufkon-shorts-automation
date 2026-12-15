@@ -1,0 +1,60 @@
+{
+  "job_id": "hist_10_roman_gladiator_bones",
+  "assets": [
+    {
+      "scene_index": 1,
+      "source_provider": "wikimedia",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/%28Venice%29_Ancient_Roman_busts_in_the_Museo_archeologico_nazionale_-_Female_little_bust_-_Greek_work_4th_century_BC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "matched_query": "Roman marble bust",
+      "license_name": "Wikimedia Commons (Check Attribution)",
+      "commercial_allowed": true,
+      "checksum_sha256": "ffe7825a75b0f8efce4b3369bd5ddb87b19f3f63a7eb495a387747cac21efc8d",
+      "local_path": "clips\\scene_01.jpg",
+      "fetched_at": "2026-12-08T03:00:52.676310+00:00"
+    },
+    {
+      "scene_index": 2,
+      "source_provider": "wikimedia",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Bad_Deutsch-Altenburg_-_Museum_Carnuntinum.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "matched_query": "Roman museum artifact",
+      "license_name": "Wikimedia Commons (Check Attribution)",
+      "commercial_allowed": true,
+      "checksum_sha256": "2fd4c616a186e2e3b43b244e5c6c21b49862334a51319b48d19d67c6345a26bc",
+      "local_path": "clips\\scene_02.jpg",
+      "fetched_at": "2026-12-08T03:01:20.628354+00:00"
+    },
+    {
+      "scene_index": 3,
+      "source_provider": "wikimedia",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/A_Roman_View_of_the_Ruins_of_the_Temple_of_Venus_and_Rome_with_the_Colosseum_and_the_Arch_of_Constantine%2C_by_Herman_van_Swanevelt%2C_1634%2C_oil_on_canvas_-_National_Museum_of_Western_Art%2C_Tokyo_-_DSC08477.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "matched_query": "Roman colosseum ruins",
+      "license_name": "Wikimedia Commons (Check Attribution)",
+      "commercial_allowed": true,
+      "checksum_sha256": "2410111cb525cca4d0ef0a9fa43225a3399ecb54f04b437fd29861f8f0439e08",
+      "local_path": "clips\\scene_03.jpg",
+      "fetched_at": "2026-12-08T03:01:27.386704+00:00"
+    },
+    {
+      "scene_index": 4,
+      "source_provider": "wikimedia",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/02021_Roman_Denarius_coin_as_pendant_jewelry.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "matched_query": "ancient Roman coin",
+      "license_name": "Wikimedia Commons (Check Attribution)",
+      "commercial_allowed": true,
+      "checksum_sha256": "e0aa9762ded0935d4b4123e72e2853c5690075c34aa90394980e331f4944e458",
+      "local_path": "clips\\scene_04.jpg",
+      "fetched_at": "2026-12-08T03:01:28.909125+00:00"
+    },
+    {
+      "scene_index": 5,
+      "source_provider": "wikimedia",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Amphitheatre_of_El_Jem-107885.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "matched_query": "Roman colosseum arena",
+      "license_name": "Wikimedia Commons (Check Attribution)",
+      "commercial_allowed": true,
+      "checksum_sha256": "28bae927073f40b4c84623b894ce0937300f19fe9e69c1b90a8aa1cf3cb7a5ff",
+      "local_path": "clips\\scene_05.jpg",
+      "fetched_at": "2026-12-08T03:01:34.032213+00:00"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "job_id": "sci_32_betelgeuse_supernova",
+  "decision": "PASS",
+  "score": 100,
+  "reasons": [],
+  "script_hash": "f7c5033bc6807ecc1dbb5553112b21e3aae0dfda95ffc4f0b685902691726336",
+  "render_hash": "1f6ce27f66fad5fb3fcae016a79981a3f068b557d73f1543cf0b4d689202777f",
+  "fallback_detected": false
+}

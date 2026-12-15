@@ -1,0 +1,88 @@
+{
+  "id": "spacelab_a6_mars_weight",
+  "niche": "dufkon_space_lab",
+  "language": "en",
+  "category_id": "28",
+  "contains_synthetic_media": true,
+  "voice": "en-US-AndrewMultilingualNeural",
+  "voices": {
+    "host": "en-US-AndrewMultilingualNeural",
+    "guest": "en-US-AvaMultilingualNeural"
+  },
+  "voice_rate": "+6%",
+  "character_setting_bible": "Cinematic laboratory in deep space, sleek metallic brushed surfaces, cool blue rim lighting and warm orange contrast, highly detailed photorealistic textures, shallow depth of field",
+  "title": "Would Your Weight Change on Mars?",
+  "description": "Step onto the scales of the Red Planet to see how Martian gravity completely transforms your daily measurement. Next, see what left these tracks untouched on the Moon. #Shorts #DufkonSpaceLab (AI-assisted scientific simulation where noted)",
+  "tags": [
+    "Mars gravity",
+    "Space Lab",
+    "bathroom scale",
+    "planet weight comparison",
+    "NASA physics",
+    "science experiment",
+    "Mars surface",
+    "astronomy shorts"
+  ],
+  "story_mode": "type_a_predict",
+  "prop_object": "bathroom scale",
+  "next_episode_hook": "Next, see what left these tracks untouched on the Moon.",
+  "scenes": [
+    {
+      "index": 1,
+      "speaker": "host",
+      "clip_file": "clips/scene_01.mp4",
+      "narration": "If you step onto a bathroom scale on Mars, do you weigh more, less, or exactly the same?",
+      "flow_prompt": "Ultra-detailed macro shot of a digital bathroom scale resting on the dusty red regolith of Mars surface, glowing bright numbers, no text, no watermark",
+      "stock_query": "Mars surface regolith",
+      "source_citation": "NASA Mars Surface Gravity Data",
+      "transition": "auto",
+      "show_presenter": false
+    },
+    {
+      "index": 2,
+      "speaker": "guest",
+      "clip_file": "clips/scene_02.mp4",
+      "narration": "Earth control tests confirm your mass is identical, but the Martian gravity field tells a completely different story.",
+      "flow_prompt": "Cinematic split screen showing Earth globe and a rusty red Mars globe with gravitational field lines glowing in cyan, no text, no watermark",
+      "stock_query": "Earth and Mars comparison",
+      "source_citation": "Newtonian Gravitational Law",
+      "transition": "smoothleft",
+      "show_presenter": false
+    },
+    {
+      "index": 3,
+      "speaker": "host",
+      "clip_file": "clips/scene_03.mp4",
+      "narration": "Watch the digital dial plummet the exact second our simulated landing touches down.",
+      "flow_prompt": "Dramatic close up of a digital weight scale displaying numbers rapidly dropping from one hundred fifty pounds down to fifty seven pounds, no text, no watermark",
+      "stock_query": "digital scale readout",
+      "source_citation": "NASA Curiosity Rover Telemetry",
+      "transition": "zoomin",
+      "show_presenter": false
+    },
+    {
+      "index": 4,
+      "speaker": "guest",
+      "clip_file": "clips/scene_04.mp4",
+      "narration": "Mars has point three eight g surface gravity, dropping your weight to thirty eight percent of your Earth measurement.",
+      "flow_prompt": "Detailed scientific cross section diagram of Mars showing planetary mass and surface gravity vectors pushing downward, no text, no watermark",
+      "stock_query": "planetary gravity diagram",
+      "source_citation": "NASA Planetary Fact Sheet",
+      "transition": "dissolve",
+      "show_presenter": false
+    },
+    {
+      "index": 5,
+      "speaker": "host",
+      "clip_file": "clips/scene_05.mp4",
+      "narration": "You just lost over ninety pounds instantly without diet or exercise. Next, see what left these tracks untouched on the Moon.",
+      "flow_prompt": "A gleaming robotic rover wheel rolling across dusty lunar highlands under intense sunlight, no text, no watermark",
+      "stock_query": "lunar rover tracks",
+      "source_citation": "Apollo Mission Lunar Surface Logs",
+      "transition": "circleopen",
+      "show_presenter": false
+    }
+  ],
+  "resolved_presenter_layout": "fullscreen",
+  "presenter_pair": "natural_studio"
+}

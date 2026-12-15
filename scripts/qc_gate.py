@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import re
 import sys
 from pathlib import Path
 from typing import Any
@@ -71,6 +72,184 @@ def _topic_alignment_ok(job_id: str, job: dict[str, Any]) -> tuple[bool, str]:
     if "sun" in job_id and "sun" not in title and "sun" not in narr:
         return False, f"Topic/script mismatch: '{job_id}' does not mention 'sun' in title or narration."
     return True, ""
+
+
+_SEMANTIC_STOPWORDS = {
+    "what",
+    "happens",
+    "happened",
+    "if",
+    "would",
+    "could",
+    "did",
+    "does",
+    "actually",
+    "really",
+    "right",
+    "now",
+    "today",
+    "tonight",
+    "just",
+    "single",
+    "your",
+    "our",
+    "you",
+    "the",
+    "for",
+    "and",
+    "with",
+    "from",
+    "into",
+    "inside",
+    "onto",
+    "about",
+    "this",
+    "that",
+    "why",
+    "how",
+    "when",
+    "where",
+    "which",
+    "shorts",
+    "shor",
+    "earth",
+    "world",
+}
+
+_SATURATED_CLUSTERS = (
+    ({"needle", "light", "speed"}, "needle_at_light_speed"),
+    ({"mariana", "trench", "drain"}, "mariana_trench_drain"),
+    ({"ring", "saturn"}, "earth_rings_like_saturn"),
+    ({"gamma", "ray", "burst"}, "gamma_ray_burst_earth"),
+    ({"wall", "sound", "see"}, "see_through_walls_sound"),
+)
+
+_OFFICE_BROLL_PHRASES = (
+    "office desk",
+    "business meeting",
+    "people behind desk",
+    "people at desk",
+    "corporate office",
+    "podcast studio",
+)
+
+
+def validate_title_integrity(title: str) -> list[str]:
+    """Ensure title is a complete, non-truncated question with no hashtags or unclosed brackets."""
+    issues: list[str] = []
+    clean = str(title or "").strip()
+    if not clean:
+        return ["Title is missing."]
+    if len(clean) > 70:
+        issues.append(f"Title too long ({len(clean)} > 70 chars).")
+    if "#" in clean:
+        issues.append("Hashtags (#Shorts / #Shor) are banned from title; put #Shorts in description only.")
+    if clean.count("(") != clean.count(")") or clean.count("[") != clean.count("]"):
+        issues.append("Title contains unclosed/truncated parentheses or brackets.")
+    dangling_endings = ("&", "-", ":", ",", "or", "and", "the", "of", "at", "in", "to", "a", "an")
+    last_word = clean.split()[-1].lower() if clean.split() else ""
+    if clean.endswith(("(", "[", "&", "-", ":", ",")) or last_word in dangling_endings:
+        issues.append(f"Title appears truncated mid-thought ('{clean[-18:]}').")
+    return issues
+
+
+def validate_science_and_visual_precision(job: dict[str, Any]) -> list[str]:
+    """Catch known scientific misstatements and irrelevant office/desk B-roll queries."""
+    issues: list[str] = []
+    title = str(job.get("title", ""))
+    scenes = job.get("scenes", [])
+    full_narr = " ".join(str(s.get("narration", "")) for s in scenes)
+    combined_lower = f"{title} {full_narr}".lower()
+
+    if "rained gasoline" in combined_lower or "gasoline on titan" in combined_lower:
+        issues.append("Scientific imprecision: Titan has liquid methane/ethane rain, not commercial 'gasoline'.")
+
+    title_lower = title.lower()
+    if "at light speed" in title_lower or "speed of light" in title_lower:
+        mass_projectiles = ("needle", "sand", "grain", "bullet", "baseball", "rock", "marble")
+        if any(p in title_lower for p in mass_projectiles):
+            if not any(q in title_lower for q in ("%", "99", "near", "almost", "close to")):
+                issues.append(
+                    "Scientific imprecision: rest-mass projectile cannot travel at 100% light speed; qualify with '< 100% c' (e.g. '99%')."
+                )
+
+    for s in scenes:
+        q = str(s.get("stock_query", "")).lower()
+        for bad in _OFFICE_BROLL_PHRASES:
+            if bad in q:
+                issues.append(f"Scene {s.get('index')} uses banned office/desk B-roll query '{bad}'.")
+                break
+    return issues
+
+
+def _stem_token(tok: str) -> str:
+    if len(tok) > 4 and tok.endswith("s") and not tok.endswith(("ss", "us", "is")):
+        return tok[:-1]
+    return tok
+
+
+def extract_semantic_tokens(text: str) -> set[str]:
+    """Extract normalized content words for semantic topic deduplication."""
+    raw_words = re.findall(r"[a-z0-9]+", str(text or "").lower())
+    tokens: set[str] = set()
+    for w in raw_words:
+        if len(w) <= 2 or w in _SEMANTIC_STOPWORDS:
+            continue
+        tokens.add(_stem_token(w))
+    return tokens
+
+
+def find_semantic_duplicate_topic(
+    job_id: str,
+    title: str,
+    jobs_dir: Path,
+    ledger_path: Path | None = None,
+) -> str | None:
+    """Detect saturated legacy clusters or high-overlap semantic duplicates across jobs and YouTube ledger."""
+    tokens = extract_semantic_tokens(title)
+    if not tokens:
+        return None
+
+    for cluster_tokens, cluster_name in _SATURATED_CLUSTERS:
+        if cluster_tokens.issubset(tokens):
+            if cluster_name == "earth_rings_like_saturn" and "earth" not in str(title).lower():
+                continue
+            return f"saturated_cluster:{cluster_name}"
+
+    existing_items: list[tuple[str, str]] = []
+    if jobs_dir.exists():
+        for other_path in sorted(jobs_dir.glob("*/job.json")):
+            other_id = other_path.parent.name
+            if other_id == job_id:
+                continue
+            try:
+                other = json.loads(other_path.read_text(encoding="utf-8"))
+                existing_items.append((other_id, str(other.get("title", ""))))
+            except Exception:
+                continue
+
+    resolved_ledger = ledger_path or (jobs_dir.parent / "PRODUCTION_LEDGER.json")
+    if resolved_ledger.exists():
+        try:
+            ledger = json.loads(resolved_ledger.read_text(encoding="utf-8"))
+            for rec in ledger.get("videos", []):
+                rec_id = str(rec.get("job_id", ""))
+                if rec_id == job_id or not rec_id.startswith("yt_remote_"):
+                    continue
+                existing_items.append((rec_id, str(rec.get("title", ""))))
+        except Exception:
+            pass
+
+    for other_id, other_title in existing_items:
+        other_tokens = extract_semantic_tokens(other_title)
+        if not other_tokens:
+            continue
+        overlap = tokens & other_tokens
+        union = tokens | other_tokens
+        jaccard = len(overlap) / max(1, len(union))
+        if len(overlap) >= 3 and jaccard >= 0.72:
+            return f"{other_id} ({other_title})"
+    return None
 
 
 def _find_duplicate_narration(job_id: str, job: dict[str, Any], jobs_dir: Path) -> str | None:
@@ -141,7 +320,7 @@ def evaluate_job_spec(
             hook_score -= 15
             reasons.append("Scene 1 hook uses banned AI intro cliché.")
 
-    # 2. Originality & No AI Slop / Fallback (25 pts)
+    # 2. Originality & No AI Slop / Fallback / Semantic Duplicate (25 pts)
     orig_score = 25
     if matched_banned:
         orig_score = 0
@@ -151,13 +330,22 @@ def evaluate_job_spec(
         if dup_id:
             orig_score = min(orig_score, 5)
             reasons.append(f"Duplicate narration detected (>=2 scenes match '{dup_id}').")
+        if not (job_dir / "upload_receipt.json").exists():
+            sem_dup = find_semantic_duplicate_topic(job_id, title, job_dir.parent)
+            if sem_dup:
+                orig_score = 0
+                reasons.append(f"Semantic duplicate topic blocked (matches '{sem_dup}').")
 
-    # 3. Scientific Specificity & Alignment (20 pts)
+    # 3. Scientific Specificity, Visual Relevance & Alignment (20 pts)
     sci_score = 20
     aligned, align_msg = _topic_alignment_ok(job_id, job)
     if not aligned:
         sci_score = 0
         reasons.append(align_msg)
+    sci_issues = validate_science_and_visual_precision(job)
+    if sci_issues:
+        sci_score = 0
+        reasons.extend(sci_issues)
     if len(scenes) < 4:
         sci_score = max(0, sci_score - 10)
         reasons.append(f"Too few scenes ({len(scenes)} < 4).")
@@ -166,16 +354,17 @@ def evaluate_job_spec(
         sci_score = max(0, sci_score - 5)
         reasons.append(f"Missing stock_query on scenes: {missing_queries}")
 
-    # 4. Format & Persona (15 pts)
+    # 4. Format, Persona & Title Integrity (15 pts)
     fmt_score = 15
-    if not title or len(title) > 75:
-        fmt_score -= 5
-        reasons.append(f"Title missing or too long ({len(title)} chars).")
-    if "#shorts" not in f"{title} {description}".lower():
-        fmt_score -= 3
-        reasons.append("Missing #Shorts tag in title/description.")
+    title_issues = validate_title_integrity(title)
+    if title_issues:
+        fmt_score = 0
+        reasons.extend(title_issues)
+    if "#shorts" not in description.lower():
+        fmt_score = max(0, fmt_score - 3)
+        reasons.append("Missing #Shorts tag in description.")
     if word_count < 45 or word_count > 140:
-        fmt_score -= 5
+        fmt_score = max(0, fmt_score - 5)
         reasons.append(f"Word count {word_count} outside target 45-140 range.")
 
     # 5. Compliance & Technical Media (15 pts)
@@ -216,7 +405,7 @@ def evaluate_job_spec(
 
     total_score = max(0, min(100, hook_score + orig_score + sci_score + fmt_score + tech_score))
 
-    if fallback_detected or not aligned or tech_score == 0:
+    if fallback_detected or not aligned or tech_score == 0 or sci_score == 0 or fmt_score == 0 or orig_score == 0:
         decision = "DROP" if fallback_detected else "REWORK"
     elif total_score >= 80:
         decision = "PASS"

@@ -41,29 +41,76 @@ def parse_tz_offset(offset_str: str) -> timezone:
     return timezone(sign * timedelta(hours=int(hh), minutes=int(mm)))
 
 
-def fetch_live_youtube_videos(max_results: int = 50) -> dict[str, dict[str, Any]]:
-    """Query YouTube Data API v3 for live channel video statuses and statistics."""
+def _parse_iso8601_duration_seconds(duration_str: str | None) -> float:
+    """Parse YouTube ISO 8601 duration (e.g. 'PT34S', 'PT1M2S') into seconds."""
+    if not duration_str:
+        return 0.0
+    import re
+
+    m = re.fullmatch(r"PT(?:(\d+)H)?(?:(\d+)M)?(?:(\d+(?:\.\d+)?)S)?", duration_str.strip())
+    if not m:
+        return 0.0
+    hours = float(m.group(1) or 0)
+    minutes = float(m.group(2) or 0)
+    seconds = float(m.group(3) or 0)
+    return round(hours * 3600 + minutes * 60 + seconds, 2)
+
+
+def fetch_live_youtube_videos(extra_video_ids: set[str] | None = None) -> dict[str, dict[str, Any]]:
+    """Query YouTube Data API v3 for all live channel video statuses and statistics without search().list."""
     try:
         youtube, _ = get_authenticated_youtube_service(verify_lock=True)
-        search_resp = youtube.search().list(
-            part="id",
-            forMine=True,
-            type="video",
-            order="date",
-            maxResults=max_results,
-        ).execute()
-        video_ids = [
-            item["id"]["videoId"]
-            for item in search_resp.get("items", [])
-            if item.get("id", {}).get("videoId")
-        ]
+        ch_resp = youtube.channels().list(part="contentDetails", mine=True).execute()
+        ch_items = ch_resp.get("items", [])
+        uploads_pl = (
+            ch_items[0].get("contentDetails", {}).get("relatedPlaylists", {}).get("uploads")
+            if ch_items
+            else None
+        )
+
+        video_ids: set[str] = set()
+        if uploads_pl:
+            page_token: str | None = None
+            while True:
+                pl_resp = youtube.playlistItems().list(
+                    part="contentDetails",
+                    playlistId=uploads_pl,
+                    maxResults=50,
+                    pageToken=page_token,
+                ).execute()
+                for item in pl_resp.get("items", []):
+                    vid = item.get("contentDetails", {}).get("videoId")
+                    if vid:
+                        video_ids.add(str(vid))
+                page_token = pl_resp.get("nextPageToken")
+                if not page_token:
+                    break
+
+        for receipt_path in (REPO_ROOT / "jobs").glob("*/upload_receipt.json"):
+            try:
+                vid = json.loads(receipt_path.read_text(encoding="utf-8")).get("video_id")
+                if vid:
+                    video_ids.add(str(vid))
+            except Exception:
+                continue
+
+        if extra_video_ids:
+            video_ids.update(str(v) for v in extra_video_ids if v)
+
         if not video_ids:
             return {}
-        videos_resp = youtube.videos().list(
-            part="snippet,statistics,status,contentDetails",
-            id=",".join(video_ids),
-        ).execute()
-        return {v["id"]: v for v in videos_resp.get("items", [])}
+
+        sorted_ids = sorted(video_ids)
+        result: dict[str, dict[str, Any]] = {}
+        for i in range(0, len(sorted_ids), 50):
+            chunk = sorted_ids[i : i + 50]
+            videos_resp = youtube.videos().list(
+                part="snippet,statistics,status,contentDetails",
+                id=",".join(chunk),
+            ).execute()
+            for v in videos_resp.get("items", []):
+                result[v["id"]] = v
+        return result
     except Exception as exc:
         print(f"[Warn] Could not fetch live YouTube videos list: {exc}")
         return {}
@@ -176,6 +223,7 @@ def sync_production_ledger() -> dict[str, Any]:
     records: list[dict[str, Any]] = []
     unscheduled_orphans: list[str] = []
     future_scheduled_count = 0
+    seen_video_ids: set[str] = set()
 
     for job_path in sorted(jobs_dir.glob("*/job.json")):
         job_dir = job_path.parent
@@ -210,6 +258,8 @@ def sync_production_ledger() -> dict[str, Any]:
         mp4_rendered = mp4_exists or bool(receipt.get("video_id") and (mp4_size_mb > 0 or mp4_duration_s > 0))
 
         video_id = receipt.get("video_id")
+        if video_id:
+            seen_video_ids.add(str(video_id))
         live_info = live_videos.get(video_id, {}) if video_id else {}
         live_status = live_info.get("status", {})
         live_stats = live_info.get("statistics", {})
@@ -255,6 +305,56 @@ def sync_production_ledger() -> dict[str, Any]:
                 "privacy_status": privacy_status,
                 "publish_at_local": publish_at_local_str,
                 "uploaded_at": receipt.get("uploaded_at"),
+                "views": int(live_stats.get("viewCount", 0)) if live_stats else 0,
+                "likes": int(live_stats.get("likeCount", 0)) if live_stats else 0,
+                "comments": int(live_stats.get("commentCount", 0)) if live_stats else 0,
+            }
+        )
+
+    for vid, live_info in sorted(live_videos.items()):
+        if vid in seen_video_ids:
+            continue
+        live_snippet = live_info.get("snippet", {})
+        live_status = live_info.get("status", {})
+        live_stats = live_info.get("statistics", {})
+        live_cd = live_info.get("contentDetails", {})
+
+        privacy_status = live_status.get("privacyStatus") or "private"
+        publish_at_raw = live_status.get("publishAt")
+        publish_at_local_str = None
+        is_future_scheduled = False
+
+        if publish_at_raw:
+            try:
+                dt_local = datetime.fromisoformat(str(publish_at_raw).replace("Z", "+00:00")).astimezone(tz)
+                publish_at_local_str = dt_local.isoformat()
+                if dt_local > now_local:
+                    is_future_scheduled = True
+                    future_scheduled_count += 1
+            except ValueError:
+                publish_at_local_str = str(publish_at_raw)
+
+        if privacy_status == "public":
+            state_label = "PUBLIC_LIVE"
+        elif is_future_scheduled:
+            state_label = "SCHEDULED_ON_YOUTUBE"
+        else:
+            state_label = privacy_status.upper()
+
+        records.append(
+            {
+                "job_id": f"yt_remote_{vid}",
+                "title": live_snippet.get("title", ""),
+                "mp4_rendered": True,
+                "mp4_path": None,
+                "mp4_size_mb": 0.0,
+                "mp4_duration_s": _parse_iso8601_duration_seconds(live_cd.get("duration")),
+                "video_id": vid,
+                "youtube_url": f"https://www.youtube.com/shorts/{vid}",
+                "state": state_label,
+                "privacy_status": privacy_status,
+                "publish_at_local": publish_at_local_str,
+                "uploaded_at": live_snippet.get("publishedAt"),
                 "views": int(live_stats.get("viewCount", 0)) if live_stats else 0,
                 "likes": int(live_stats.get("likeCount", 0)) if live_stats else 0,
                 "comments": int(live_stats.get("commentCount", 0)) if live_stats else 0,

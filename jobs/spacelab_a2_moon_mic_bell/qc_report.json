@@ -1,0 +1,9 @@
+{
+  "job_id": "spacelab_a2_moon_mic_bell",
+  "decision": "PASS",
+  "score": 100,
+  "reasons": [],
+  "script_hash": "34364fd04d666cc02212ee620a59cf1244e467f8b1b1e8f30ed840e871681916",
+  "render_hash": "c660dd69027da961533998d5dfb936be89d146669551dc6e36fa11ae7ca1cd4f",
+  "fallback_detected": false
+}

@@ -1,13 +1,37 @@
-version: "2026-11-26.v1"
+version: "2026-12-11.v2"
 blocked_fallback_signatures:
   - "in less than three seconds, the cascading pressure and thermal shift"
   - "the scientific physics behind this are far more devastating than most people realize"
   - "fundamental molecular equilibrium breaks down, permanently altering the surrounding environment forever"
   - "could human technology ever prevent an event like this? tell us what you think below"
+  - "tell us what you think below"
+  - "drop your thoughts in the comments"
 blocked_irrelevant_queries_for_non_space:
   - "deep space galaxy"
   - "universe cosmos"
   - "astronomy space"
+blocked_title_substrings:
+  - "#shor"
+  - "#shorts"
+  - "rained gasoline"
+blocked_broll_queries_for_physics:
+  - "office desk"
+  - "business meeting"
+  - "people behind desk"
+  - "people at desk"
+  - "corporate office"
+  - "podcast studio"
+saturated_semantic_clusters:
+  - ["needle", "earth", "light", "speed"]
+  - ["mariana", "trench", "drain"]
+  - ["earth", "rings", "saturn"]
+  - ["gamma", "ray", "burst"]
+  - ["see", "walls", "sound"]
+title_guards:
+  forbid_hashtags_in_title: true
+  forbid_midword_truncation: true
+  target_max_chars: 65
+  hard_max_chars: 70
 operational_guards:
   allow_generic_fallback_in_production: false
   require_qc_pass_before_upload: true

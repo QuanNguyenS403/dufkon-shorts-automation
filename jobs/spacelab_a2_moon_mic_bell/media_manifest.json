@@ -1,0 +1,60 @@
+{
+  "job_id": "spacelab_a2_moon_mic_bell",
+  "assets": [
+    {
+      "scene_index": 1,
+      "source_provider": "nasa",
+      "source_url": "http://images-assets.nasa.gov/video/GCD Lunar Regolith Animation-Final/GCD Lunar Regolith Animation-Final~small.mp4",
+      "matched_query": "lunar surface regolith",
+      "license_name": "NASA Public Domain (No Copyright)",
+      "commercial_allowed": true,
+      "checksum_sha256": "8b2f4040a5f70042b7662c3a7eef1d025f031e7411b930695dfea550cfe6be7d",
+      "local_path": "clips\\scene_01.mp4",
+      "fetched_at": "2026-12-15T09:45:19.100579+00:00"
+    },
+    {
+      "scene_index": 2,
+      "source_provider": "wikimedia",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Heike_Kamerlingh_Onnes_-_35_-_Standard_open_mercury_pressure_gauge%2C_built_in_1898_by_Gerrit_Flim_It_consisted_of_fifteen_31-meter-long_tubes_connected_in_series.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "matched_query": "atmosphere pressure gauge",
+      "license_name": "Wikimedia Commons (Check Attribution)",
+      "commercial_allowed": true,
+      "checksum_sha256": "ef04a7c60d41594a79fedddb07957564acb3768e93c33ab4df95f63b32f8f001",
+      "local_path": "clips\\scene_02.png",
+      "fetched_at": "2026-12-15T09:45:22.951260+00:00"
+    },
+    {
+      "scene_index": 3,
+      "source_provider": "nasa",
+      "source_url": "http://images-assets.nasa.gov/video/JPL-20240201-TECHf-0001-Mars Report Ingenuity/JPL-20240201-TECHf-0001-Mars Report Ingenuity~small.mp4",
+      "matched_query": "could that hear",
+      "license_name": "NASA Public Domain (No Copyright)",
+      "commercial_allowed": true,
+      "checksum_sha256": "4cefe39ecc2c74a6364bf5e77947057805b26cb846399c7d9beca74f78e3d332",
+      "local_path": "clips\\scene_03.mp4",
+      "fetched_at": "2026-12-15T09:45:36.786965+00:00"
+    },
+    {
+      "scene_index": 4,
+      "source_provider": "nasa",
+      "source_url": "http://images-assets.nasa.gov/video/JPL-20220919-INSIGHf-0001-InSight Captures Sound of a Meteoroid Striking Mars_1080/JPL-20220919-INSIGHf-0001-InSight Captures Sound of a Meteoroid Striking Mars_1080~small.mp4",
+      "matched_query": "seismic wave",
+      "license_name": "NASA Public Domain (No Copyright)",
+      "commercial_allowed": true,
+      "checksum_sha256": "017f6b65dcd6ec6c43ecc177649272eb60d2514870a9c41b9b25456337f91271",
+      "local_path": "clips\\scene_04.mp4",
+      "fetched_at": "2026-12-15T09:45:48.624421+00:00"
+    },
+    {
+      "scene_index": 5,
+      "source_provider": "nasa",
+      "source_url": "http://images-assets.nasa.gov/video/Apollo 15 Never Been on a Ride like this Before/Apollo 15 Never Been on a Ride like this Before~small.mp4",
+      "matched_query": "apollo lunar module surface",
+      "license_name": "NASA Public Domain (No Copyright)",
+      "commercial_allowed": true,
+      "checksum_sha256": "dd3c51d5a9cfa9f8bad5353a43403dbf0587d0f3174d7ba22a41637ecdb4192a",
+      "local_path": "clips\\scene_05.mp4",
+      "fetched_at": "2026-12-15T09:46:05.657306+00:00"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "job_id": "hist_14_terracotta_army_colors",
+  "decision": "PASS",
+  "score": 100,
+  "reasons": [],
+  "script_hash": "18f6b97dc08aace9ac71eca79c7e11b656601dcc1ea03bb9b7814954741009d3",
+  "render_hash": "aa6ba948d97fe21b7c1f1988c04fc06c7f4701b9e5007397bf47624873db2739",
+  "fallback_detected": false
+}

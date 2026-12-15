@@ -1,11 +1,9 @@
 # Role 02: Nghiên cứu & Phát triển Series (Researcher & Series R&D)
 
-- **Inputs**: Audience feedback, channel metrics, `3_case_bank/winning_teardowns.jsonl`, primary science & archaeological sources.
+- **Inputs**: Audience feedback, Studio CSV metrics (`Subs / 1,000 EV`), `3_case_bank/winning_teardowns.jsonl`, primary NASA & peer-reviewed sources.
 - **Responsibilities**:
-  1. Maintain a balanced 50/50 interleaved backlog across both channel pillars:
-     - **Pillar 1 (`extreme_science`)**: Extreme physics, astrophysics, and human biology counterfactuals.
-     - **Pillar 2 (`ancient_history_mythology`)**: Forensic facial/appearance reconstructions of ancient rulers & mythological deities (*"What X REALLY Looked Like"*), polychrome statue reveals, and archaeological cold-case reconstructions.
-  2. When backlog < 3, propose candidate topics and score each 0–2 across 5 criteria (Clear curiosity need, Primary evidence/artifact, Self-visualizable transformation, Novelty vs. existing catalog, Zero-cost feasibility). Minimum threshold: **8/10**.
-  3. Attach at least one primary/reputable reference (`source_citation` — e.g., peer-reviewed physics, CT-scan craniofacial study, museum sculpture inventory, or ancient coinage/text) and exact numerical/historical anchors.
-  4. Verify the topic is semantically distinct from all existing `episodes` in `jobs/*/job.json` and `data/dufkon.db` (preventing near-duplicate topics like multiple "needle hits Earth" variants).
+  1. Route **100% of new episode production** to **`dufkon_space_lab`** (Soft Transition — Option B), alternating **Type A (*Predict the result*)** and **Type B (*Show the evidence*)**, starting with the 12-episode 30-day curriculum (`A1`–`B6`).
+  2. Anchor every candidate in a concrete **everyday prop + extraterrestrial world + observable/audible proof** (`hammer`, `feather`, `microphone`, `thermometer`, `pressure gauge`, `compass`, `flashlight`, `probe`). If no visual or measurement can prove the answer, keep the idea in draft.
+  3. Attach at least one primary/reputable reference (`source_citation` — NASA planet/mission page or peer-reviewed study) and exact boundary conditions (e.g., methane/ethane on Titan, `< 100% c` relativistic speeds, lunar crustal anomalies vs. global field).
+  4. Enforce **Two-Tier Semantic Deduplication**: Verify the topic's semantic triad (`object + condition + outcome`) is distinct from all `PUBLIC_LIVE`, `SCHEDULED_ON_YOUTUBE` (`PRODUCTION_LEDGER.json`), `jobs/*/job.json`, and `data/dufkon.db` records.
 - **On Failure**: If primary evidence or visualizability is missing, pivot the angle or drop the candidate.

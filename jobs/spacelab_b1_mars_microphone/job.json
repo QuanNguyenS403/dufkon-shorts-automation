@@ -1,0 +1,87 @@
+{
+  "id": "spacelab_b1_mars_microphone",
+  "niche": "dufkon_space_lab",
+  "language": "en",
+  "category_id": "28",
+  "contains_synthetic_media": true,
+  "voice": "en-US-AndrewMultilingualNeural",
+  "voices": {
+    "host": "en-US-AndrewMultilingualNeural",
+    "guest": "en-US-AvaMultilingualNeural"
+  },
+  "voice_rate": "+6%",
+  "character_setting_bible": "cinematic sci-fi laboratory, deep space blue and amber color palette, dramatic rim lighting, highly detailed instrument textures, photorealistic, 8k",
+  "title": "What Did a Microphone Hear on Mars?",
+  "description": "Listen to the actual sound of Martian wind and rover laser zaps recorded by the Perseverance SuperCam microphone. Now take that microphone to the Moon. What could it pick up there? #Shorts #DufkonSpaceLab #Mars (AI-assisted scientific simulation where noted)",
+  "tags": [
+    "Mars microphone",
+    "Perseverance rover audio",
+    "NASA space sounds",
+    "Mars atmosphere science",
+    "Dufkon Space Lab",
+    "science shorts",
+    "space exploration"
+  ],
+  "story_mode": "type_b_evidence",
+  "prop_object": "microphone",
+  "next_episode_hook": "Now take that microphone to the Moon. What could it pick up there?",
+  "scenes": [
+    {
+      "index": 1,
+      "speaker": "host",
+      "clip_file": "clips/scene_01.mp4",
+      "narration": "Listen to the actual sound recorded by a rover on the surface of Mars.",
+      "flow_prompt": "Audio waveform superimposed over a dusty red Martian landscape, high contrast, cinematic rim lighting, no text, no watermark",
+      "stock_query": "Mars rover audio waveform",
+      "source_citation": "NASA JPL Perseverance Rover SuperCam telemetry",
+      "transition": "auto",
+      "show_presenter": false
+    },
+    {
+      "index": 2,
+      "speaker": "guest",
+      "clip_file": "clips/scene_02.mp4",
+      "narration": "That is the NASA Perseverance SuperCam capturing real Martian wind and laser impacts.",
+      "flow_prompt": "Close up of the NASA Perseverance rover SuperCam instrument housing on the mast, detailed metallic textures, no text, no watermark",
+      "stock_query": "Perseverance SuperCam instrument",
+      "source_citation": "NASA Mars 2020 Mission Science Payload",
+      "transition": "dissolve",
+      "show_presenter": false
+    },
+    {
+      "index": 3,
+      "speaker": "host",
+      "clip_file": "clips/scene_03.mp4",
+      "narration": "What does this audio actually reveal about the planet's atmospheric composition?",
+      "flow_prompt": "Thin carbon dioxide gas molecules scattering acoustic waves in a Martian atmospheric simulation, scientific visualization, no text, no watermark",
+      "stock_query": "atmosphere molecule simulation",
+      "source_citation": "Journal of Geophysical Research: Planets",
+      "transition": "smoothleft",
+      "show_presenter": false
+    },
+    {
+      "index": 4,
+      "speaker": "guest",
+      "clip_file": "clips/scene_04.mp4",
+      "narration": "Mars has a thin ninety-five percent carbon dioxide atmosphere, approximately zero point six percent Earth bar pressure, which attenuates high pitches rapidly.",
+      "flow_prompt": "Scientific cross-section diagram of sound wave attenuation in low pressure CO2 atmosphere, metric units, sharp focus, no text, no watermark",
+      "stock_query": "sound wave attenuation diagram",
+      "source_citation": "Nature Acoustics Martian Sound Speed Analysis",
+      "transition": "zoomin",
+      "show_presenter": false
+    },
+    {
+      "index": 5,
+      "speaker": "host",
+      "clip_file": "clips/scene_05.mp4",
+      "narration": "Now take that microphone to the Moon. What could it pick up there?",
+      "flow_prompt": "Titanium-cased scientific microphone sitting on the lunar regolith with Earth in the distant star-filled sky, cinematic lighting, no text, no watermark",
+      "stock_query": "lunar surface microphone instrument",
+      "source_citation": "NASA Artemis Payload Specifications",
+      "transition": "dissolve",
+      "show_presenter": false
+    }
+  ],
+  "resolved_presenter_layout": "fullscreen",
+  "presenter_pair": "mixed_real_first"
+}

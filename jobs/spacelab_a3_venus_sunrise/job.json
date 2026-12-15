@@ -1,0 +1,87 @@
+{
+  "id": "spacelab_a3_venus_sunrise",
+  "niche": "dufkon_space_lab",
+  "language": "en",
+  "category_id": "28",
+  "contains_synthetic_media": true,
+  "voice": "en-US-AndrewMultilingualNeural",
+  "voices": {
+    "host": "en-US-AndrewMultilingualNeural",
+    "guest": "en-US-AvaMultilingualNeural"
+  },
+  "voice_rate": "+6%",
+  "character_setting_bible": "Cinematic laboratory with volumetric blue and amber lighting, high contrast rim lighting, sharp focus on physical scientific instruments and planetary globes, ultra-detailed textures, no text, no watermark",
+  "title": "Which Way Would the Sun Rise on Venus?",
+  "description": "Watch what happens when you track a sunrise on Venus using an advanced compass and sky tracker. (AI-assisted scientific simulation where noted) #Shorts #DufkonSpaceLab #VenusSunrise",
+  "tags": [
+    "Venus sunrise",
+    "Space Lab",
+    "planetary rotation",
+    "astronomy facts",
+    "retrograde rotation",
+    "space science",
+    "NASA discoveries"
+  ],
+  "story_mode": "type_a_predict",
+  "prop_object": "compass and sky tracker",
+  "next_episode_hook": "Next, see where a probe would actually land on Jupiter.",
+  "scenes": [
+    {
+      "index": 1,
+      "speaker": "host",
+      "clip_file": "clips/scene_01.mp4",
+      "narration": "If you stood on the surface of Venus, would the sun rise in the east or the west?",
+      "flow_prompt": "Cinematic macro shot of a metallic compass and sky tracker instrument resting on a rugged rocky surface under a dense orange atmosphere, no text, no watermark",
+      "stock_query": "Venus surface NASA probe",
+      "source_citation": "NASA Venus Fact Sheet - Axial Tilt",
+      "transition": "auto",
+      "show_presenter": false
+    },
+    {
+      "index": 2,
+      "speaker": "guest",
+      "clip_file": "clips/scene_02.mp4",
+      "narration": "On Earth, our spin dictates an eastern dawn. But Venus operates under completely different planetary mechanics.",
+      "flow_prompt": "Holographic display showing Earth spinning counterclockwise with an eastward sun vector, high-tech lab lighting, no text, no watermark",
+      "stock_query": "Earth rotation space view",
+      "source_citation": "Planetary Science Journal - Spin Dynamics",
+      "transition": "dissolve",
+      "show_presenter": false
+    },
+    {
+      "index": 3,
+      "speaker": "host",
+      "clip_file": "clips/scene_03.mp4",
+      "narration": "Let us check the compass needle gauge as the planetary horizon shifts.",
+      "flow_prompt": "Close-up of a digital instrument dial rapidly spinning backward with glowing green indicators and warning telemetry, no text, no watermark",
+      "stock_query": "scientific digital gauge",
+      "source_citation": "Magellan radar altimetry data",
+      "transition": "zoomin",
+      "show_presenter": false
+    },
+    {
+      "index": 4,
+      "speaker": "guest",
+      "clip_file": "clips/scene_04.mp4",
+      "narration": "Venus has a retrograde axial rotation of one hundred seventy-seven degrees, making its solar day last one hundred seventeen Earth days.",
+      "flow_prompt": "Photorealistic orbital animation of Venus rotating upside down in the opposite direction of its orbit around the Sun, no text, no watermark",
+      "stock_query": "Venus orbit animation",
+      "source_citation": "NASA Goddard Space Flight Center",
+      "transition": "smoothleft",
+      "show_presenter": false
+    },
+    {
+      "index": 5,
+      "speaker": "host",
+      "clip_file": "clips/scene_05.mp4",
+      "narration": "That means the sun rises in the west and sets in the east! Next, see where a probe would actually land on Jupiter.",
+      "flow_prompt": "Cinematic view of the glowing Sun appearing over the rugged western horizon of Venus through thick sulfuric acid clouds, no text, no watermark",
+      "stock_query": "Venus sunset simulation",
+      "source_citation": "Venera Lander atmospheric telemetry",
+      "transition": "circleopen",
+      "show_presenter": false
+    }
+  ],
+  "resolved_presenter_layout": "fullscreen",
+  "presenter_pair": "mixed_real_first"
+}

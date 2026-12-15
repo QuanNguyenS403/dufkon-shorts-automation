@@ -1,0 +1,88 @@
+{
+  "id": "spacelab_a4_moon_compass",
+  "niche": "dufkon_space_lab",
+  "language": "en",
+  "category_id": "28",
+  "contains_synthetic_media": true,
+  "voice": "en-US-AndrewMultilingualNeural",
+  "voices": {
+    "host": "en-US-AndrewMultilingualNeural",
+    "guest": "en-US-AvaMultilingualNeural"
+  },
+  "voice_rate": "+6%",
+  "character_setting_bible": "Cinematic laboratory with volumetric blue and amber rim lighting, ultra-detailed textures, highly realistic scientific instruments, dark moody atmosphere with sharp focus, no text, no watermark",
+  "title": "Would a Compass Work on the Moon?",
+  "description": "If you landed on the lunar surface with a standard magnetic compass, would it point north or spin wildly out of control? Test your physics knowledge and find out how localized crustal anomalies affect navigation. (AI-assisted scientific simulation where noted) #Shorts #DufkonSpaceLab",
+  "tags": [
+    "compass on the moon",
+    "lunar magnetism",
+    "space lab science",
+    "nasa moon facts",
+    "physics experiments",
+    "space exploration",
+    "crustal anomalies",
+    "stem education"
+  ],
+  "story_mode": "type_a_predict",
+  "prop_object": "magnetic compass",
+  "next_episode_hook": "Next, see why a Mars sunset turns blue.",
+  "scenes": [
+    {
+      "index": 1,
+      "speaker": "host",
+      "clip_file": "clips/scene_01.mp4",
+      "narration": "Would a standard magnetic compass point north on the Moon, or would the needle spin out of control?",
+      "flow_prompt": "Close-up macro shot of a shiny magnetic compass resting on jagged grey lunar regolith, starry black sky overhead, cinematic rim lighting, photorealistic, no text, no watermark",
+      "stock_query": "compass on moon surface",
+      "source_citation": "NASA Lunar Reconnaissance Orbiter crustal magnetism data",
+      "transition": "auto",
+      "show_presenter": false
+    },
+    {
+      "index": 2,
+      "speaker": "guest",
+      "clip_file": "clips/scene_02.mp4",
+      "narration": "Unlike Earth, the Moon lacks a global dipole magnetic field to align your needle across planetary distances.",
+      "flow_prompt": "3D scientific cutaway animation of the Moon showing the absence of a molten outer core dynamo, swirling solar wind particles deflecting away, cinematic lighting, no text, no watermark",
+      "stock_query": "moon magnetic field diagram",
+      "source_citation": "Apollo surface magnetometer measurements",
+      "transition": "dissolve",
+      "show_presenter": false
+    },
+    {
+      "index": 3,
+      "speaker": "host",
+      "clip_file": "clips/scene_03.mp4",
+      "narration": "Yet, when astronauts place a compass near certain ancient craters, the needle suddenly deflects violently.",
+      "flow_prompt": "Macro shot of a compass needle sharply twitching and pointing off-center on dusty lunar rock, sharp focus, cinematic lighting, no text, no watermark",
+      "stock_query": "compass needle deflection",
+      "source_citation": "Reckitt et al., Lunar Crustal Magnetism Studies",
+      "transition": "zoomin",
+      "show_presenter": false
+    },
+    {
+      "index": 4,
+      "speaker": "guest",
+      "clip_file": "clips/scene_04.mp4",
+      "narration": "That happens because localized crustal magnetic anomalies left by ancient asteroid impacts create unpredictable micro-fields.",
+      "flow_prompt": "Detailed scientific simulation of magnetized lunar rock patches emitting invisible magnetic field lines against the lunar surface, cinematic lighting, no text, no watermark",
+      "stock_query": "lunar crustal anomalies animation",
+      "source_citation": "Lin et al., Science Magazine Lunar Magnetism",
+      "transition": "smoothleft",
+      "show_presenter": false
+    },
+    {
+      "index": 5,
+      "speaker": "host",
+      "clip_file": "clips/scene_05.mp4",
+      "narration": "So your compass is useless for global navigation, acting only as a localized mineral detector. Next, see why a Mars sunset turns blue.",
+      "flow_prompt": "Wide cinematic shot of an astronaut looking at a compass while standing inside a dramatic lunar crater, Earth visible in the distance, high-contrast rim lighting, no text, no watermark",
+      "stock_query": "astronaut looking at compass",
+      "source_citation": "NASA Apollo Surface Operations Manual",
+      "transition": "dissolve",
+      "show_presenter": false
+    }
+  ],
+  "resolved_presenter_layout": "fullscreen",
+  "presenter_pair": "natural_studio"
+}

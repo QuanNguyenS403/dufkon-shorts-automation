@@ -27,7 +27,7 @@
     "enable_progress_bar": true,
     "loudness_lufs": -14.0,
     "caption_style": "viral_highlight",
-    "presenter_layout": "random",
+    "presenter_layout": "fullscreen",
     "presenter_random_weights": {
       "fullscreen": 0.40,
       "hybrid": 0.40,

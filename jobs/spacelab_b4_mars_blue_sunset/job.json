@@ -1,0 +1,88 @@
+{
+  "id": "spacelab_b4_mars_blue_sunset",
+  "niche": "dufkon_space_lab",
+  "language": "en",
+  "category_id": "28",
+  "contains_synthetic_media": true,
+  "voice": "en-US-AndrewMultilingualNeural",
+  "voices": {
+    "host": "en-US-AndrewMultilingualNeural",
+    "guest": "en-US-AvaMultilingualNeural"
+  },
+  "voice_rate": "+6%",
+  "character_setting_bible": "Cinematic high-contrast laboratory lighting, deep space navy blue and vivid amber color palette, sharp 8k photorealistic CGI, advanced scientific instruments with glowing telemetry displays",
+  "title": "Why Does a Sunset Look Blue on Mars?",
+  "description": "NASA Curiosity rover images reveal a striking blue sunset on the Martian surface, caused by fine dust forward-scattering blue light while red light scatters across the sky. Next, test which world gives you the longest jump in our next experiment. #Shorts #DufkonSpaceLab (AI-assisted scientific simulation where noted)",
+  "tags": [
+    "Mars sunset",
+    "blue sunset on Mars",
+    "NASA Curiosity",
+    "space science",
+    "planetary atmosphere",
+    "rayleigh scattering",
+    "Mars dust",
+    "Space Lab"
+  ],
+  "story_mode": "type_b_evidence",
+  "prop_object": "camera sensor",
+  "next_episode_hook": "Next, test which world gives you the longest jump.",
+  "scenes": [
+    {
+      "index": 1,
+      "speaker": "host",
+      "clip_file": "clips/scene_01.mp4",
+      "narration": "Look at this raw telemetry feed captured by the NASA Curiosity rover on the Martian surface.",
+      "flow_prompt": "NASA Curiosity mast camera capturing a desolate Martian landscape with a distant dusty horizon, hyper-realistic, no text, no watermark",
+      "stock_query": "Mars rover raw image",
+      "source_citation": "NASA Mars Science Laboratory Mastcam telemetry record",
+      "transition": "auto",
+      "show_presenter": false
+    },
+    {
+      "index": 2,
+      "speaker": "guest",
+      "clip_file": "clips/scene_02.mp4",
+      "narration": "The Mastcam instrument recorded an undeniable blue glow directly surrounding the setting Sun.",
+      "flow_prompt": "Detailed scientific diagram of a robotic camera sensor calibration panel showing color spectrum analysis under Martian atmospheric conditions, no text, no watermark",
+      "stock_query": "spacecraft camera sensor",
+      "source_citation": "NASA JPL atmospheric optics report",
+      "transition": "smoothleft",
+      "show_presenter": false
+    },
+    {
+      "index": 3,
+      "speaker": "host",
+      "clip_file": "clips/scene_03.mp4",
+      "narration": "What does this unexpected evidence reveal about the extreme particle density of that world's atmosphere?",
+      "flow_prompt": "Macro view of suspended dust particles interacting with incoming solar radiation rays in a thin atmosphere, cinematic lighting, no text, no watermark",
+      "stock_query": "dust particles light scattering",
+      "source_citation": "Planetary atmospheric physics models",
+      "transition": "zoomin",
+      "show_presenter": false
+    },
+    {
+      "index": 4,
+      "speaker": "guest",
+      "clip_file": "clips/scene_04.mp4",
+      "narration": "Fine dust microns less than zero point zero three millimeters forward-scatter blue light while red scatters across sixty degrees of the sky.",
+      "flow_prompt": "3D simulation of light wavelength scattering through iron oxide dust particles at one point five kilopascals surface pressure, no text, no watermark",
+      "stock_query": "Mie scattering simulation",
+      "source_citation": "Lemmon et al., Journal of Geophysical Research: Planets",
+      "transition": "dissolve",
+      "show_presenter": false
+    },
+    {
+      "index": 5,
+      "speaker": "host",
+      "clip_file": "clips/scene_05.mp4",
+      "narration": "We are locking this high-precision camera sensor into the payload bay. Next, test which world gives you the longest jump.",
+      "flow_prompt": "Futuristic space lab payload bay holding an optical camera sensor instrument ready for launch, cinematic rim lighting, no text, no watermark",
+      "stock_query": "scientific payload instrument",
+      "source_citation": "Dufkon Space Lab experimental protocol",
+      "transition": "wipeup",
+      "show_presenter": false
+    }
+  ],
+  "resolved_presenter_layout": "fullscreen",
+  "presenter_pair": "mixed_real_first"
+}

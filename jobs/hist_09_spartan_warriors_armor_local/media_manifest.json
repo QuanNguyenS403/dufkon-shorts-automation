@@ -1,0 +1,60 @@
+{
+  "job_id": "hist_09_spartan_warriors_armor",
+  "assets": [
+    {
+      "scene_index": 1,
+      "source_provider": "wikimedia",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/-0675--0500_Greek_Bronze_Helmet_Altes_Museum_Berlin_anagoria_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "matched_query": "Greek bronze helmet",
+      "license_name": "Wikimedia Commons (Check Attribution)",
+      "commercial_allowed": true,
+      "checksum_sha256": "27c44888c880bdda3448a8c3007dc71955e30e14125bba960ab29b8d26bf2735",
+      "local_path": "clips\\scene_01.jpg",
+      "fetched_at": "2026-12-07T03:00:55.376844+00:00"
+    },
+    {
+      "scene_index": 2,
+      "source_provider": "wikimedia",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Ancient_Tibetan_Medicine_Poster.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "matched_query": "ancient human skeleton museum",
+      "license_name": "Wikimedia Commons (Check Attribution)",
+      "commercial_allowed": true,
+      "checksum_sha256": "9bda51828d0250033e9798423e5d8befa28e81130852d5b37b5838b844e98176",
+      "local_path": "clips\\scene_02.jpg",
+      "fetched_at": "2026-12-07T03:01:01.365346+00:00"
+    },
+    {
+      "scene_index": 3,
+      "source_provider": "wikimedia",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Couple_cloak_Louvre_G99.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "matched_query": "red ancient cloak",
+      "license_name": "Wikimedia Commons (Check Attribution)",
+      "commercial_allowed": true,
+      "checksum_sha256": "911be2a8b5c3e5b0a54461d897452557203b252a685061247e197f1fcde8bb21",
+      "local_path": "clips\\scene_03.jpg",
+      "fetched_at": "2026-12-07T03:01:04.373541+00:00"
+    },
+    {
+      "scene_index": 4,
+      "source_provider": "wikimedia",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Ancient_Greek_Silver_Coinage_from_5th_Century_BCE_to_1st_Century_BCE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "matched_query": "ancient Greek shield",
+      "license_name": "Wikimedia Commons (Check Attribution)",
+      "commercial_allowed": true,
+      "checksum_sha256": "26412ae8710f2ab388945b115cc8063cdf75b8e49c600142de7c0575b884915a",
+      "local_path": "clips\\scene_04.jpg",
+      "fetched_at": "2026-12-07T03:01:06.483948+00:00"
+    },
+    {
+      "scene_index": 5,
+      "source_provider": "wikimedia",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Cleopatra_VII%2C_marble%2C_Vatican_Museums%2C_Pius-Clementine_Museum%2C_Room_of_the_Greek_Cross.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "matched_query": "Greek statue museum",
+      "license_name": "Wikimedia Commons (Check Attribution)",
+      "commercial_allowed": true,
+      "checksum_sha256": "fd47604c30b77a064eca5cc4748bf12bd772ce95aa310d3298bb2f8bcbceea29",
+      "local_path": "clips\\scene_05.jpg",
+      "fetched_at": "2026-12-07T03:01:07.282580+00:00"
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "id": "spacelab_b2_titan_lakes",
+  "niche": "dufkon_space_lab",
+  "language": "en",
+  "category_id": "28",
+  "contains_synthetic_media": true,
+  "voice": "en-US-AndrewMultilingualNeural",
+  "voices": {
+    "host": "en-US-AndrewMultilingualNeural",
+    "guest": "en-US-AvaMultilingualNeural"
+  },
+  "voice_rate": "+6%",
+  "character_setting_bible": "cinematic dark sci-fi lab lighting, deep indigo and stark amber rim lights, high-contrast hyper-realistic textures, clean sleek metallic instrumentation, no text, no watermark",
+  "title": "What Fills Titan's Lakes?",
+  "description": "Discover the mysterious liquid hydrocarbon seas of Saturn's largest moon, Titan. Next, watch which way the Sun rises on Venus. (AI-assisted scientific simulation where noted) #Shorts #DufkonSpaceLab #Titan #SpaceScience",
+  "tags": [
+    "Titan lakes",
+    "Saturn moon Titan",
+    "liquid methane",
+    "Cassini Huygens",
+    "space exploration",
+    "planetary science",
+    "Dufkon Space Lab"
+  ],
+  "story_mode": "type_b_evidence",
+  "prop_object": "probe sampler",
+  "next_episode_hook": "Next, watch which way the Sun rises on Venus.",
+  "scenes": [
+    {
+      "index": 1,
+      "speaker": "host",
+      "clip_file": "clips/scene_01.mp4",
+      "narration": "Listen to this actual radar bounce recorded through the thick hazy atmosphere of Saturn's moon Titan.",
+      "flow_prompt": "Cinematic visual of Cassini spacecraft orbiting Saturn with Titan in the foreground, sharp rim lighting, hyper-realistic, no text, no watermark",
+      "stock_query": "Cassini spacecraft Titan radar",
+      "source_citation": "NASA Cassini RADAR altimetry data",
+      "transition": "auto",
+      "show_presenter": false
+    },
+    {
+      "index": 2,
+      "speaker": "guest",
+      "clip_file": "clips/scene_02.mp4",
+      "narration": "The NASA Cassini mission deployed a probe sampler showing vast liquid pools sitting at a freezing minus two hundred ninety degrees Fahrenheit.",
+      "flow_prompt": "Detailed cross section of a metallic probe sampler dipping into dark hydrocarbon liquid under a hazy orange sky, no text, no watermark",
+      "stock_query": "Cassini Huygens probe landing",
+      "source_citation": "Huygens Surface Science Report, NASA SP-2005-451",
+      "transition": "smoothleft",
+      "show_presenter": false
+    },
+    {
+      "index": 3,
+      "speaker": "host",
+      "clip_file": "clips/scene_03.mp4",
+      "narration": "So if water turns solid as rock at that temperature, what actually fills these massive alien shorelines?",
+      "flow_prompt": "Close up physical instrument gauge measuring cryogenic fluid temperatures in degrees Kelvin and Fahrenheit, no text, no watermark",
+      "stock_query": "cryogenic liquid container gauge",
+      "source_citation": "JPL Planetary Data System Titan physical parameters",
+      "transition": "zoomin",
+      "show_presenter": false
+    },
+    {
+      "index": 4,
+      "speaker": "guest",
+      "clip_file": "clips/scene_04.mp4",
+      "narration": "The liquid is composed of pure methane and ethane flowing at ninety-four Kelvin, completely cycling as alien rainfall.",
+      "flow_prompt": "Scientific molecular diagram simulation showing liquid methane and ethane hydrocarbon bonds flowing in a dark basin, no text, no watermark",
+      "stock_query": "methane chemical structure simulation",
+      "source_citation": "Stofan et al., Nature 445, 61-64 (2007)",
+      "transition": "dissolve",
+      "show_presenter": false
+    },
+    {
+      "index": 5,
+      "speaker": "host",
+      "clip_file": "clips/scene_05.mp4",
+      "narration": "We are sealing this probe sampler now. Next, watch which way the Sun rises on Venus.",
+      "flow_prompt": "Sleek robotic mechanical arm sealing a titanium cryogenic sample canister in a dark laboratory, no text, no watermark",
+      "stock_query": "robotic arm sealing chamber",
+      "source_citation": "NASA Planetary Atmospheres Program",
+      "transition": "wipeup",
+      "show_presenter": false
+    }
+  ],
+  "resolved_presenter_layout": "fullscreen",
+  "presenter_pair": "real_camera"
+}

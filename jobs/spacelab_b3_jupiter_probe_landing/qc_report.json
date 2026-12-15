@@ -1,0 +1,9 @@
+{
+  "job_id": "spacelab_b3_jupiter_probe_landing",
+  "decision": "PASS",
+  "score": 100,
+  "reasons": [],
+  "script_hash": "a28fe414dc56b59cf0f703555f2be0f7beac30827ef9cd7fe7daeb50fe4d63cb",
+  "render_hash": "431ebf7c224f0d743c35def4ce3b76e613934ff34da1168400d1243cecbbabb0",
+  "fallback_detected": false
+}

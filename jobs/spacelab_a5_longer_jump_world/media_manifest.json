@@ -1,0 +1,60 @@
+{
+  "job_id": "spacelab_a5_longer_jump_world",
+  "assets": [
+    {
+      "scene_index": 1,
+      "source_provider": "nasa",
+      "source_url": "http://images-assets.nasa.gov/image/s95-00355/s95-00355~orig.jpg",
+      "matched_query": "astronaut jumping",
+      "license_name": "NASA Public Domain (No Copyright)",
+      "commercial_allowed": true,
+      "checksum_sha256": "7c3e26e53c86b116135fd36ddf0f3e97039e796337ee7d60b9c23da31f357435",
+      "local_path": "clips\\scene_01.jpg",
+      "fetched_at": "2026-12-15T13:02:41.533363+00:00"
+    },
+    {
+      "scene_index": 2,
+      "source_provider": "nasa",
+      "source_url": "http://images-assets.nasa.gov/image/S73-36162/S73-36162~orig.jpg",
+      "matched_query": "measuring tape lunar surface",
+      "license_name": "NASA Public Domain (No Copyright)",
+      "commercial_allowed": true,
+      "checksum_sha256": "5f2ccd659911dde98693d9e52bb2af8c117fa0d7ebad5ab97ce2eaee866491ac",
+      "local_path": "clips\\scene_02.jpg",
+      "fetched_at": "2026-12-15T13:02:45.512593+00:00"
+    },
+    {
+      "scene_index": 3,
+      "source_provider": "nasa",
+      "source_url": "http://images-assets.nasa.gov/video/jsc2019m000631_Researching_Regolith_on_the_International_Space_Station_MP4/jsc2019m000631_Researching_Regolith_on_the_International_Space_Station_MP4~small.mp4",
+      "matched_query": "moon astronaut landing dust",
+      "license_name": "NASA Public Domain (No Copyright)",
+      "commercial_allowed": true,
+      "checksum_sha256": "5bd2525a961033efad258a0d1c8f00b155a5f25dd9fa630bf715a86aa6c09194",
+      "local_path": "clips\\scene_03.mp4",
+      "fetched_at": "2026-12-15T13:02:52.282261+00:00"
+    },
+    {
+      "scene_index": 4,
+      "source_provider": "nasa",
+      "source_url": "http://images-assets.nasa.gov/video/NASA 2025 To the Moon, Mars, and Beyond/NASA 2025 To the Moon, Mars, and Beyond~small.mp4",
+      "matched_query": "mars moon",
+      "license_name": "NASA Public Domain (No Copyright)",
+      "commercial_allowed": true,
+      "checksum_sha256": "f8f1ecc4c91c26adfc2c6eed4b2ae3ccf479eb46e70d4f86c0473ad6bc6e22ae",
+      "local_path": "clips\\scene_04.mp4",
+      "fetched_at": "2026-12-15T13:02:59.938495+00:00"
+    },
+    {
+      "scene_index": 5,
+      "source_provider": "nasa",
+      "source_url": "http://images-assets.nasa.gov/video/jsc2020m000142_Artemis_2020_Quarterly_1__ArtemisInsideTheLatestAchievements_Episode24_MP4/jsc2020m000142_Artemis_2020_Quarterly_1__ArtemisInsideTheLatestAchievements_Episode24_MP4~small.mp4",
+      "matched_query": "astronaut moon success",
+      "license_name": "NASA Public Domain (No Copyright)",
+      "commercial_allowed": true,
+      "checksum_sha256": "a877a9d5ba594ae50c192b4c36d497ab838e633c3219dc292a0ecddb5cb96aba",
+      "local_path": "clips\\scene_05.mp4",
+      "fetched_at": "2026-12-15T13:03:10.027194+00:00"
+    }
+  ]
+}

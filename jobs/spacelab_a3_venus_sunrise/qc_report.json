@@ -1,0 +1,9 @@
+{
+  "job_id": "spacelab_a3_venus_sunrise",
+  "decision": "PASS",
+  "score": 100,
+  "reasons": [],
+  "script_hash": "bab7f0c22e30955fd50c6699ce9a280cb3c7bd0b8d1d71c32f9390a86a49c3a4",
+  "render_hash": "885ce27d68f0891993ff217b9099a2128fdaa63842bd226c7b4e2caea9013361",
+  "fallback_detected": false
+}

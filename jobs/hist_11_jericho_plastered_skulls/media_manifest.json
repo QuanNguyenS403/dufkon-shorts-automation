@@ -1,0 +1,60 @@
+{
+  "job_id": "hist_11_jericho_plastered_skulls",
+  "assets": [
+    {
+      "scene_index": 1,
+      "source_provider": "wikimedia",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/A_plastered_skull_from_the_ancient_city_of_Jericho_in_Palestine_7000_BCE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "matched_query": "Jericho skull museum",
+      "license_name": "Wikimedia Commons (Check Attribution)",
+      "commercial_allowed": true,
+      "checksum_sha256": "40f0a23dc31a4a8d2ee04257719f47bbcaaba6ee66c89123483d16da56ca8be6",
+      "local_path": "clips\\scene_01.jpg",
+      "fetched_at": "2026-12-08T19:05:47.087768+00:00"
+    },
+    {
+      "scene_index": 2,
+      "source_provider": "wikimedia",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/CT_Scan_of_Dale_Mahalko%27s_brain-skull.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "matched_query": "CT scan skull",
+      "license_name": "Wikimedia Commons (Check Attribution)",
+      "commercial_allowed": true,
+      "checksum_sha256": "52997494045dc6abf1f696bff44c647dbd63c15ec43499a81b875395a01694dd",
+      "local_path": "clips\\scene_02.jpg",
+      "fetched_at": "2026-12-08T19:05:48.882168+00:00"
+    },
+    {
+      "scene_index": 3,
+      "source_provider": "wikimedia",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Egyptian_Skull_%26_Bones_from_Leprosy_Victims_%2836211137430%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "matched_query": "ancient skull bone",
+      "license_name": "Wikimedia Commons (Check Attribution)",
+      "commercial_allowed": true,
+      "checksum_sha256": "1e7f612d8f65517a851632947ab3693c41b0a03ef062e334298a0677c827b335",
+      "local_path": "clips\\scene_03.jpg",
+      "fetched_at": "2026-12-08T19:05:54.448138+00:00"
+    },
+    {
+      "scene_index": 4,
+      "source_provider": "wikimedia",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Forensic_Facial_Reconstruction_of_St._Catherine_of_Genua.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "matched_query": "forensic facial reconstruction",
+      "license_name": "Wikimedia Commons (Check Attribution)",
+      "commercial_allowed": true,
+      "checksum_sha256": "8a8e672abd38fca9ab3ce9e3b47b79f3e28135260b53d65bd2f6a85a946ce2e5",
+      "local_path": "clips\\scene_04.jpg",
+      "fetched_at": "2026-12-08T19:06:03.642526+00:00"
+    },
+    {
+      "scene_index": 5,
+      "source_provider": "wikimedia",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Kneeling_human_figure%2C_Western_Zhou_Dynasty_scabbard%2C_10th_century_BCE.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "matched_query": "ancient human portrait",
+      "license_name": "Wikimedia Commons (Check Attribution)",
+      "commercial_allowed": true,
+      "checksum_sha256": "a99431411bf5167a4e9a5f70aaf9bbd592d69343d4389aad35c94b31b6b9f538",
+      "local_path": "clips\\scene_05.png",
+      "fetched_at": "2026-12-08T19:06:05.791088+00:00"
+    }
+  ]
+}

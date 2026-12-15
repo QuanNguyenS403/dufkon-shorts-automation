@@ -59,12 +59,47 @@ class ShortJobSpec(BaseModel):
     character_setting_bible: str = Field(
         description="Shared visual anchor (character appearance, environment, color palette, lighting)"
     )
-    title: str = Field(description="Curiosity-driven YouTube Shorts title <= 70 characters")
+    title: str = Field(
+        description="Complete US-English question <= 65 characters (never include #Shorts, hashtags, or parenthetical sub-labels)"
+    )
     description: str = Field(
-        description="2-3 sentence hook + comment-bait CTA question + relevant hashtags including #Shorts"
+        description="2-3 sentence hook + specific next-episode hook + relevant hashtags including #Shorts"
     )
     tags: list[str] = Field(description="6-10 high-relevance SEO tags")
-    scenes: list[SceneSpec] = Field(description="5 to 7 fast-paced scenes totaling ~30-48 seconds")
+    story_mode: Literal["type_a_predict", "type_b_evidence", "standard"] = Field(
+        default="standard",
+        description="Storytelling format ('type_a_predict', 'type_b_evidence', or 'standard')",
+    )
+    prop_object: str = Field(
+        default="",
+        description="Everyday object or scientific instrument tested in the episode",
+    )
+    next_episode_hook: str = Field(
+        default="",
+        description="Specific next Space Lab test teased in the final scene",
+    )
+    scenes: list[SceneSpec] = Field(description="5 to 7 fast-paced scenes totaling ~25-35 seconds")
+
+
+def sanitize_short_title(raw_title: str, target_max: int = 65) -> str:
+    """Clean hashtags, unclosed parentheses, and dangling fragments without ever slicing mid-word."""
+    cleaned = re.sub(r"#\S*", "", str(raw_title or "")).strip()
+    cleaned = re.sub(r"\s{2,}", " ", cleaned)
+
+    while cleaned.count("(") > cleaned.count(")"):
+        idx = cleaned.rfind("(")
+        if idx == -1:
+            break
+        cleaned = cleaned[:idx].strip()
+
+    if len(cleaned) > target_max:
+        without_paren = re.sub(r"\s*\([^)]*\)\s*$", "", cleaned).strip()
+        if without_paren:
+            cleaned = without_paren
+
+    cleaned = re.sub(r"[\s,&:\-]+$", "", cleaned).strip()
+    cleaned = re.sub(r"\s{2,}", " ", cleaned)
+    return cleaned
 
 
 def slugify(text: str) -> str:
@@ -152,7 +187,7 @@ def build_fallback_job_spec(
         category_id="28",
         contains_synthetic_media=True,
         character_setting_bible="High-contrast scientific phenomenon, vivid cinematic lighting, ultra-sharp detail",
-        title=f"{core_q}? #Shorts"[:70],
+        title=sanitize_short_title(f"{core_q}?"),
         description=f"Exploring the extreme physics behind {core_q}. Would our world survive? Leave your thoughts in the comments! #Shorts #Science #Physics #{kw1.title()}",
         tags=[kw1, kw2, "science", "physics", "mindblowing", "space", "facts", "shorts"],
         scenes=[
@@ -204,10 +239,14 @@ def generate_short_job(
     topic: str,
     job_id: str | None = None,
     language: str = "en",
-    niche: str = "science_human_limits",
+    niche: str = "dufkon_space_lab",
     model: str = "gemini-3.5-flash-lite",
     num_scenes: int = 5,
     allow_fallback: bool = False,
+    story_mode: str = "auto",
+    prop_object: str = "",
+    next_episode_hook: str = "",
+    brief_context: str = "",
 ) -> Path:
     """Call Gemini Interactions API (Free Tier) to produce a complete job.json."""
     load_dotenv(REPO_ROOT / ".env")
@@ -229,8 +268,39 @@ def generate_short_job(
         voice = "en-US-AndrewMultilingualNeural"
         voices = {"host": "en-US-AndrewMultilingualNeural", "guest": "en-US-AvaMultilingualNeural"}
 
-    is_ancient = "ancient" in niche.lower() or "history" in niche.lower() or "myth" in niche.lower()
-    if is_ancient:
+    niche_lower = niche.lower()
+    is_ancient = "ancient" in niche_lower or "history" in niche_lower or "myth" in niche_lower
+    is_space_lab = "space_lab" in niche_lower or "spacelab" in niche_lower
+    resolved_mode = story_mode if story_mode in ("type_a_predict", "type_b_evidence") else "type_a_predict"
+
+    if is_space_lab:
+        mode_guidance = (
+            "Storytelling Type A (type_a_predict - Predict the Result):\n"
+            "  - Scene 1 (host, 0-3s): Open immediately with the familiar prop and two clear possibilities on another world; leave a beat for viewers to guess.\n"
+            "  - Scene 2 (guest): Contrast the Earth control test vs. the real extraterrestrial mission or NASA measurement.\n"
+            "  - Scene 3 (host): Show the visual proof/touchdown/gauge reading BEFORE explaining why.\n"
+            "  - Scene 4 (guest): Reveal the exact physical mechanism with concrete NASA numbers (pair US-familiar units like psi/mph/°F/lbs alongside SI units when readable).\n"
+            "  - Scene 5 (host): Crisp payoff + specific next Space Lab experiment hook."
+            if resolved_mode == "type_a_predict"
+            else "Storytelling Type B (type_b_evidence - Show the Evidence):\n"
+            "  - Scene 1 (host, 0-4s): Open directly with real spacecraft audio, sensor data, waveform, or telescope/rover photo.\n"
+            "  - Scene 2 (guest): Name the exact NASA mission/instrument and what it actually recorded.\n"
+            "  - Scene 3 (host): Ask what this evidence reveals about that world's environment.\n"
+            "  - Scene 4 (guest): Explain the physical mechanism using a clear diagram or labeled simulation (pair US-familiar units alongside SI units).\n"
+            "  - Scene 5 (host): Take that exact same instrument to the next world in the ending hook."
+        )
+        prop_line = f"- Featured Everyday Prop / Instrument: {prop_object}\n" if prop_object else ""
+        hook_line = f"- Next-Episode Space Lab Hook: {next_episode_hook}\n" if next_episode_hook else ""
+        brief_line = f"- Verified Science & Visual Brief: {brief_context}\n" if brief_context else ""
+        pillar_rules = f"""Pillar-Specific Rules (Dufkon Space Lab — US Subscriber Conversion Series):
+{prop_line}{hook_line}{brief_line}{mode_guidance}
+- Set `story_mode` to "{resolved_mode}", `prop_object` to "{prop_object}", and `next_episode_hook` to "{next_episode_hook}".
+- Write directly in natural spoken US English (65-95 words total, ~25-35s). Never sound translated.
+- Title MUST be a single complete US-English question <= 65 characters. NEVER put #Shorts or parenthetical tags in `title` (put #Shorts in `description` only).
+- Visual Evidence Integrity: `stock_query` and `flow_prompt` MUST depict physical gauges, cross-sections, NASA spacecraft, or planetary phenomena directly. NEVER query office desks, business meetings, or people sitting at desks.
+- Scientific Precision: Titan lakes/rain are liquid methane and ethane (NEVER call it "gasoline"); rest-mass projectiles cannot reach 100% light speed (use explicit "< 100% c" approximations like 99% c matching title and script).
+- In `description`, include "(AI-assisted scientific simulation where noted)" alongside #Shorts and #DufkonSpaceLab."""
+    elif is_ancient:
         pillar_rules = """Pillar-Specific Rules (Ancient History & Mythological Forensic Reconstruction):
 - Frame the episode as a forensic & archaeological investigation ("What They REALLY Looked Like" or "Myth vs. Archaeological Reality").
 - Scene 1 (`host`) MUST shatter a famous Hollywood/pop-culture misconception or marble-statue illusion in the first 3 seconds.
@@ -240,11 +310,12 @@ def generate_short_job(
 - In `description`, include "(AI-assisted historical & archaeological inquiry)" before the hashtags so viewers appreciate the forensic reconstruction context."""
     else:
         pillar_rules = """Pillar-Specific Rules (Extreme Science & Cosmic What-If):
-- Frame the episode as a concrete physical cause-and-effect breakdown with real scientific thresholds (pressure in MPa, temperature in Kelvin, speed in km/s, Schwarzschild radius, or biological survival seconds).
+- Frame the episode as a concrete physical cause-and-effect breakdown with real scientific thresholds (pressure in MPa/psi, temperature in Kelvin/°F, speed in km/s/mph, Schwarzschild radius, or biological survival seconds).
 - Cite concrete physical laws or NASA/peer-reviewed measurements in `source_citation`."""
 
+    word_target = "65-95 words total (~25-35 seconds)" if is_space_lab else "75-110 words total (~30-45 seconds)"
     prompt = f"""Design a high-retention viral YouTube Short about: "{topic}"
-Target language: {language} (use natural spoken {language} for narration, title, description; keep flow_prompt and stock_query in English).
+Target language: {language} (use natural spoken US {language} for narration, title, description; keep flow_prompt and stock_query in English).
 Niche: {niche}
 Scene count: exactly {num_scenes} scenes.
 
@@ -253,10 +324,10 @@ Scene count: exactly {num_scenes} scenes.
 Retention, Host/Guest Dialogue & Visual Clarity Rules:
 1. Structure as a fast-paced Host + Expert Guest conversation: alternate `speaker` naturally (e.g. Scene 1="host" hook, Scene 2="guest" expert reveal, Scene 3="host" escalation, Scene 4="guest" mind-blowing detail, Scene 5="host" payoff/CTA).
 2. Scene 1 MUST be an instant 2-3 second pattern-interrupt Hook that creates an open curiosity loop.
-3. Keep total spoken narration brisk (~75-110 words total, ~30-45 seconds) with zero filler.
-4. `flow_prompt` MUST depict the vivid scientific phenomenon, forensic historical portrait, archaeological artifact, or dramatic visual subject directly (do NOT put podcast microphones or studio hosts in `flow_prompt`, because the Host & Guest appear in a dedicated split-screen presenter panel below). Maintain consistent color palette and lighting from `character_setting_bible`, with sharp focus, high-contrast rim lighting, and end each `flow_prompt` with `no text, no watermark`.
+3. Keep total spoken narration brisk ({word_target}) with zero filler.
+4. `flow_prompt` MUST depict the vivid scientific phenomenon, physical gauge/diagram, spacecraft, forensic historical portrait, or dramatic visual subject directly (do NOT put podcast microphones, office desks, or studio hosts in `flow_prompt`, because the Host & Guest appear in a dedicated split-screen presenter panel below). Maintain consistent color palette and lighting from `character_setting_bible`, with sharp focus, high-contrast rim lighting, and end each `flow_prompt` with `no text, no watermark`.
 5. Set `clip_file` to `clips/scene_01.mp4` ... `clips/scene_{num_scenes:02d}.mp4`.
-6. Final scene must deliver a payoff and lead into a comment-driving CTA in `description`.
+6. Title MUST be a complete question <= 65 characters with NO `#Shorts` and NO cut-off parentheses; put `#Shorts` in `description`.
 7. Use `voice` = "{voice}", `voices` = {json.dumps(voices)}, and `voice_rate` = "+6%".
 8. NEVER use generic AI clichés ("In today's video", "Have you ever wondered", "Buckle up", "step back in time", "lost to the sands of time", "cascading pressure and thermal shift", "fundamental molecular equilibrium breaks down"). Cite concrete physical mechanisms or archaeological sources in `source_citation`."""
 
@@ -296,6 +367,16 @@ Retention, Host/Guest Dialogue & Visual Clarity Rules:
         spec = build_fallback_job_spec(topic=topic, niche=niche, language=language, num_scenes=num_scenes)
     else:
         spec = ShortJobSpec.model_validate_json(interaction.output_text)
+
+    spec.title = sanitize_short_title(spec.title)
+    if "#shorts" not in spec.description.lower():
+        spec.description = f"{spec.description.strip()} #Shorts".strip()
+    if story_mode in ("type_a_predict", "type_b_evidence") and spec.story_mode == "standard":
+        spec.story_mode = story_mode  # type: ignore[assignment]
+    if prop_object and not spec.prop_object:
+        spec.prop_object = prop_object
+    if next_episode_hook and not spec.next_episode_hook:
+        spec.next_episode_hook = next_episode_hook
 
     resolved_id = job_id or slugify(topic)
     job_dir = REPO_ROOT / "jobs" / resolved_id

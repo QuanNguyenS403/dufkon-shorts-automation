@@ -1,0 +1,9 @@
+{
+  "job_id": "sci_31_iss_hull_breach",
+  "decision": "PASS",
+  "score": 100,
+  "reasons": [],
+  "script_hash": "30abf62d096f00ebd72c6db7e51c1b45df7bf548833687057503135c6eaf8403",
+  "render_hash": "75f71f6197caa38b3a2729772811dbbae0b579e7e0f46c4bcbf128fd405c41cd",
+  "fallback_detected": false
+}

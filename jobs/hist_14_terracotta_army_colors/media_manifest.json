@@ -1,0 +1,60 @@
+{
+  "job_id": "hist_14_terracotta_army_colors",
+  "assets": [
+    {
+      "scene_index": 1,
+      "source_provider": "wikimedia",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/8/88/51714-Terracota-Army.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "matched_query": "Terracotta Army museum",
+      "license_name": "Wikimedia Commons (Check Attribution)",
+      "commercial_allowed": true,
+      "checksum_sha256": "691212f26a54040cf3185562cad05738c6981cb7078ee8700747d70678148505",
+      "local_path": "clips\\scene_01.jpg",
+      "fetched_at": "2026-12-11T03:39:24.314610+00:00"
+    },
+    {
+      "scene_index": 2,
+      "source_provider": "wikimedia",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/A_Man_from_%E2%80%9CVirtuous_Women_of_Ancient_Cathay%E2%80%9C._Lacquer_painting_over_wood%2C_Northern_Wei.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "matched_query": "ancient Chinese lacquer",
+      "license_name": "Wikimedia Commons (Check Attribution)",
+      "commercial_allowed": true,
+      "checksum_sha256": "09e85d26c78c9f77f0b343b06d0bd7413dd9502cc0dde0c4c5d6d64aea4af2a8",
+      "local_path": "clips\\scene_02.jpg",
+      "fetched_at": "2026-12-11T03:39:25.541014+00:00"
+    },
+    {
+      "scene_index": 3,
+      "source_provider": "wikimedia",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Qin_Terracotta_Army%2C_Pit_1_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "matched_query": "Terracotta Army faces",
+      "license_name": "Wikimedia Commons (Check Attribution)",
+      "commercial_allowed": true,
+      "checksum_sha256": "4508dd2a4717dbb7f7d9557e159b8eaa54580e17f3396aaefa25a4eaf7409f13",
+      "local_path": "clips\\scene_03.jpg",
+      "fetched_at": "2026-12-11T03:39:26.643599+00:00"
+    },
+    {
+      "scene_index": 4,
+      "source_provider": "wikimedia",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Ancient_Chinese_Priest_%286847896496%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "matched_query": "ancient Chinese sculpture",
+      "license_name": "Wikimedia Commons (Check Attribution)",
+      "commercial_allowed": true,
+      "checksum_sha256": "2121654d4964475b4b9b8a804d461e5082723ad72abad5176b17f292bb5a8a4d",
+      "local_path": "clips\\scene_04.jpg",
+      "fetched_at": "2026-12-11T03:39:29.423532+00:00"
+    },
+    {
+      "scene_index": 5,
+      "source_provider": "wikimedia",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Ancient_Greek_Armour.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "matched_query": "ancient warrior armor",
+      "license_name": "Wikimedia Commons (Check Attribution)",
+      "commercial_allowed": true,
+      "checksum_sha256": "32bf0e247a97bbfc7999eee153182cca0f500c6c074ab7dbfd280068eb48ea38",
+      "local_path": "clips\\scene_05.jpg",
+      "fetched_at": "2026-12-11T03:39:31.499372+00:00"
+    }
+  ]
+}

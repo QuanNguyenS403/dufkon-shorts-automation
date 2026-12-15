@@ -1,0 +1,9 @@
+{
+  "job_id": "spacelab_a5_longer_jump_world",
+  "decision": "PASS",
+  "score": 100,
+  "reasons": [],
+  "script_hash": "1726ec6f0d929df0312dff8e193437ca37d771b1c86eb261710ae0f1e2128403",
+  "render_hash": "7792d20c1005719ec67d12772952afee3e1a40b4e2524e5df6fc0dc0f9036d94",
+  "fallback_detected": false
+}

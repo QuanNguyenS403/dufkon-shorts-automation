@@ -1,0 +1,9 @@
+{
+  "job_id": "hist_10_roman_gladiator_bones",
+  "decision": "PASS",
+  "score": 100,
+  "reasons": [],
+  "script_hash": "46bbe4c2bea83cab9e54294a2ae786f49a094412dbc3dbdc26034899d875387e",
+  "render_hash": "a1ae123afa3d23a4f5575ebb83c9bd72adf1f57a282c4276148b60af5f3303c9",
+  "fallback_detected": false
+}

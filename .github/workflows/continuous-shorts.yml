@@ -62,8 +62,10 @@ jobs:
       - name: Run continuous YouTube Shorts producer
         run: |
           python -u scripts/continuous_producer.py \
+            --niche dufkon_space_lab \
+            --target-until-date "2027-01-31" \
             --target-buffer-days "${{ inputs.target_buffer_days || '14' }}" \
-            --batch-limit "${{ inputs.batch_limit || '3' }}"
+            --batch-limit "${{ inputs.batch_limit || '5' }}"
 
       - name: Cleanup runner temporary media
         if: always()

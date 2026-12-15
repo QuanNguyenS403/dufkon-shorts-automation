@@ -1,0 +1,9 @@
+{
+  "job_id": "spacelab_b2_titan_lakes",
+  "decision": "PASS",
+  "score": 100,
+  "reasons": [],
+  "script_hash": "8eefbf902febaf2fb6872499575709a9e71157403558c5aeeb2a4ff32dcb4f70",
+  "render_hash": "142b80faae60c98b3c9c2032eeb30cd28dba1c6f255e9d88fc043da705946ed1",
+  "fallback_detected": false
+}

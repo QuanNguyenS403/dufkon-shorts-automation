@@ -1,0 +1,9 @@
+{
+  "job_id": "hist_11_jericho_plastered_skulls",
+  "decision": "PASS",
+  "score": 100,
+  "reasons": [],
+  "script_hash": "a990bb67de30381f5894233d9e223e7e33bd01cdcecc2bfefd3058142d291690",
+  "render_hash": "fa8ef9ca7e6de15386eb71055b2fac06cc09bc655c3af44044496c345f86f775",
+  "fallback_detected": false
+}

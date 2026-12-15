@@ -1,0 +1,60 @@
+{
+  "job_id": "spacelab_b5_venus_pressure_gauge",
+  "assets": [
+    {
+      "scene_index": 1,
+      "source_provider": "nasa",
+      "source_url": "http://images-assets.nasa.gov/video/ksc_051605_sssr/ksc_051605_sssr~mobile.mp4",
+      "matched_query": "pressure gauge read",
+      "license_name": "NASA Public Domain (No Copyright)",
+      "commercial_allowed": true,
+      "checksum_sha256": "3905b9091e52308928ce3c8bee32749a34fc896d9f905453755a11e5e5980786",
+      "local_path": "clips\\scene_01.mp4",
+      "fetched_at": "2026-12-15T13:21:29.894831+00:00"
+    },
+    {
+      "scene_index": 2,
+      "source_provider": "nasa",
+      "source_url": "http://images-assets.nasa.gov/video/GSFC_20180808_Parker_m13017_SolarProbe/GSFC_20180808_Parker_m13017_SolarProbe~small.mp4",
+      "matched_query": "venus probe surface",
+      "license_name": "NASA Public Domain (No Copyright)",
+      "commercial_allowed": true,
+      "checksum_sha256": "f6b3886f0c3056f7c674ae1cfed2ed83e255e2bb7e4b1240431012aabc040162",
+      "local_path": "clips\\scene_02.mp4",
+      "fetched_at": "2026-12-15T13:21:37.276074+00:00"
+    },
+    {
+      "scene_index": 3,
+      "source_provider": "nasa",
+      "source_url": "http://images-assets.nasa.gov/image/GRC-1964-C-70182/GRC-1964-C-70182~orig.jpg",
+      "matched_query": "venus surface landscape",
+      "license_name": "NASA Public Domain (No Copyright)",
+      "commercial_allowed": true,
+      "checksum_sha256": "8b53433ccab1b4f22ebb742a810e728a6100d03dc1b19e0e1c8204e62bad27ff",
+      "local_path": "clips\\scene_03.jpg",
+      "fetched_at": "2026-12-15T13:21:40.504306+00:00"
+    },
+    {
+      "scene_index": 4,
+      "source_provider": "nasa",
+      "source_url": "http://images-assets.nasa.gov/image/KSC-2009-6462/KSC-2009-6462~orig.jpg",
+      "matched_query": "pressure gauge simulation",
+      "license_name": "NASA Public Domain (No Copyright)",
+      "commercial_allowed": true,
+      "checksum_sha256": "75360cdf57449be82f790544f206c06e5e221c9d7a28aea0974e00d7bd25c8a5",
+      "local_path": "clips\\scene_04.jpg",
+      "fetched_at": "2026-12-15T13:21:45.034329+00:00"
+    },
+    {
+      "scene_index": 5,
+      "source_provider": "nasa",
+      "source_url": "http://images-assets.nasa.gov/video/ksc_051605_sssr/ksc_051605_sssr~mobile.mp4",
+      "matched_query": "pressure gauge read",
+      "license_name": "NASA Public Domain (No Copyright)",
+      "commercial_allowed": true,
+      "checksum_sha256": "3905b9091e52308928ce3c8bee32749a34fc896d9f905453755a11e5e5980786",
+      "local_path": "clips\\scene_05.mp4",
+      "fetched_at": "2026-12-15T13:21:53.049132+00:00"
+    }
+  ]
+}

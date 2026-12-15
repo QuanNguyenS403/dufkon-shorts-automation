@@ -1,0 +1,86 @@
+{
+  "id": "spacelab_a1_moon_hammer_feather",
+  "niche": "dufkon_space_lab",
+  "language": "en",
+  "category_id": "28",
+  "contains_synthetic_media": true,
+  "voice": "en-US-AndrewMultilingualNeural",
+  "voices": {
+    "host": "en-US-AndrewMultilingualNeural",
+    "guest": "en-US-AvaMultilingualNeural"
+  },
+  "voice_rate": "+6%",
+  "character_setting_bible": "Cinematic high-contrast laboratory lighting, deep space navy blue and amber accent color palette, photorealistic hyper-detailed physical objects, sharp focus, 8k resolution, photorealistic CGI.",
+  "title": "Which Hits the Moon First, a Hammer or a Feather?",
+  "description": "Drop a hammer and a feather on Earth, and gravity gets interrupted by air resistance. But what happens in a lunar vacuum? Find out now and stay tuned for the next space test! #Shorts #DufkonSpaceLab (AI-assisted scientific simulation where noted)",
+  "tags": [
+    "Moon drop experiment",
+    "Apollo 15 hammer feather",
+    "gravity experiment",
+    "space lab",
+    "physics demonstration",
+    "vacuum drop test"
+  ],
+  "story_mode": "type_a_predict",
+  "prop_object": "hammer and feather",
+  "next_episode_hook": "Next, listen to what a microphone picked up on Mars.",
+  "scenes": [
+    {
+      "index": 1,
+      "speaker": "host",
+      "clip_file": "clips/scene_01.mp4",
+      "narration": "Drop a steel hammer and a lightweight feather at the same time on Earth, which hits the ground first?",
+      "flow_prompt": "Cinematic macro shot of a heavy steel hammer and a delicate white bird feather suspended side by side in mid-air against a deep space background, dramatic rim lighting, highly detailed surface textures, no text, no watermark",
+      "stock_query": "hammer and feather drop",
+      "source_citation": "Galileo's Law of Free Fall",
+      "transition": "auto",
+      "show_presenter": false
+    },
+    {
+      "index": 2,
+      "speaker": "guest",
+      "clip_file": "clips/scene_02.mp4",
+      "narration": "On Earth, air resistance creates a drag force that holds the feather back while the hammer plummets.",
+      "flow_prompt": "Scientific cross-section diagram showing aerodynamic air resistance drag forces pushing upward against a falling feather while a heavy hammer cuts straight down, glowing vector arrows, dark navy laboratory backdrop, no text, no watermark",
+      "stock_query": "air resistance physics",
+      "source_citation": "Fluid Dynamics Drag Equation",
+      "transition": "dissolve",
+      "show_presenter": false
+    },
+    {
+      "index": 3,
+      "speaker": "host",
+      "clip_file": "clips/scene_03.mp4",
+      "narration": "During Apollo fifteen on the Moon, astronaut David Scott tested this live in a complete vacuum.",
+      "flow_prompt": "Photorealistic historical simulation of an Apollo astronaut in a white spacesuit on the dusty lunar surface holding a hammer and feather above regolith, Earth visible in the black sky, cinematic lighting, no text, no watermark",
+      "stock_query": "apollo 15 lunar surface",
+      "source_citation": "NASA Apollo 15 Mission Archive",
+      "transition": "zoomin",
+      "show_presenter": false
+    },
+    {
+      "index": 4,
+      "speaker": "guest",
+      "clip_file": "clips/scene_04.mp4",
+      "narration": "Without atmospheric drag, gravitational acceleration at one point six two meters per second squared pulls both objects equally.",
+      "flow_prompt": "Ultra-slow-motion CGI simulation of a steel hammer and a white feather landing on the lunar dust at the exact same microsecond, zero-gravity vacuum chamber physics, high-contrast lighting, no text, no watermark",
+      "stock_query": "vacuum chamber drop test",
+      "source_citation": "Newton's Law of Universal Gravitation",
+      "transition": "smoothleft",
+      "show_presenter": false
+    },
+    {
+      "index": 5,
+      "speaker": "host",
+      "clip_file": "clips/scene_05.mp4",
+      "narration": "Mass does not affect fall speed. Next, listen to what a microphone picked up on Mars.",
+      "flow_prompt": "Futuristic digital countdown gauge glowing amber on a dark metallic panel, particle effects floating in zero gravity, sci-fi laboratory aesthetic, sharp focus, no text, no watermark",
+      "stock_query": "sci fi gauge HUD",
+      "source_citation": "General Relativity Equivalence Principle",
+      "transition": "circleopen",
+      "show_presenter": false
+    }
+  ],
+  "resolved_presenter_layout": "fullscreen",
+  "presenter_pair": "mixed_real_first"
+}

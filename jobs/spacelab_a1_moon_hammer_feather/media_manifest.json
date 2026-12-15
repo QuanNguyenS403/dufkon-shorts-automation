@@ -1,0 +1,60 @@
+{
+  "job_id": "spacelab_a1_moon_hammer_feather",
+  "assets": [
+    {
+      "scene_index": 1,
+      "source_provider": "nasa",
+      "source_url": "http://images-assets.nasa.gov/video/KSC-20210825-FJM02-0001_KCD_Cornelie_3281990/KSC-20210825-FJM02-0001_KCD_Cornelie_3281990~small.mp4",
+      "matched_query": "hammer and",
+      "license_name": "NASA Public Domain (No Copyright)",
+      "commercial_allowed": true,
+      "checksum_sha256": "8a065354405e48cc5b0e68b1395044fec13a43598b961b1aa182e96435c4c57e",
+      "local_path": "clips\\scene_01.mp4",
+      "fetched_at": "2026-12-15T09:21:28.155592+00:00"
+    },
+    {
+      "scene_index": 2,
+      "source_provider": "nasa",
+      "source_url": "http://images-assets.nasa.gov/image/KSC-04pd1566/KSC-04pd1566~orig.jpg",
+      "matched_query": "air resistance physics",
+      "license_name": "NASA Public Domain (No Copyright)",
+      "commercial_allowed": true,
+      "checksum_sha256": "8b342335c544ce44531c597f4b70c1657f56a6c48dc7d16ec8fc51847669b3a5",
+      "local_path": "clips\\scene_02.jpg",
+      "fetched_at": "2026-12-15T09:21:31.602713+00:00"
+    },
+    {
+      "scene_index": 3,
+      "source_provider": "nasa",
+      "source_url": "http://images-assets.nasa.gov/video/Apollo 15 Never Been on a Ride like this Before/Apollo 15 Never Been on a Ride like this Before~small.mp4",
+      "matched_query": "apollo 15 lunar surface",
+      "license_name": "NASA Public Domain (No Copyright)",
+      "commercial_allowed": true,
+      "checksum_sha256": "dd3c51d5a9cfa9f8bad5353a43403dbf0587d0f3174d7ba22a41637ecdb4192a",
+      "local_path": "clips\\scene_03.mp4",
+      "fetched_at": "2026-12-15T09:21:45.815564+00:00"
+    },
+    {
+      "scene_index": 4,
+      "source_provider": "nasa",
+      "source_url": "http://images-assets.nasa.gov/image/GRC-1969-C-00855/GRC-1969-C-00855~orig.jpg",
+      "matched_query": "vacuum chamber drop test",
+      "license_name": "NASA Public Domain (No Copyright)",
+      "commercial_allowed": true,
+      "checksum_sha256": "3b65789465adff306be009c277c08b3fdea55c3b16d7dc3d9d014e3986819e6f",
+      "local_path": "clips\\scene_04.jpg",
+      "fetched_at": "2026-12-15T09:21:49.002579+00:00"
+    },
+    {
+      "scene_index": 5,
+      "source_provider": "wikimedia",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Ka%C4%9F%C4%B1thane_dekovil_line_installation_works_%28Collection_Emre_Dolen%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "matched_query": "sci gauge",
+      "license_name": "Wikimedia Commons (Check Attribution)",
+      "commercial_allowed": true,
+      "checksum_sha256": "18f23b8de1a6353cbc5befd95919461a77cc8dafd10c2126bbf3e270f99cb936",
+      "local_path": "clips\\scene_05.jpg",
+      "fetched_at": "2026-12-15T09:21:54.147209+00:00"
+    }
+  ]
+}

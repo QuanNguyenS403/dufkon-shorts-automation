@@ -1,0 +1,9 @@
+{
+  "job_id": "spacelab_b5_venus_pressure_gauge",
+  "decision": "PASS",
+  "score": 100,
+  "reasons": [],
+  "script_hash": "e36fe690f6fd01e4fa2f0b01566277d666ed51071f1a08e0774d29cf4c9490ce",
+  "render_hash": "2ff45361cca1f0f5a62eafcae5e68c08460008f14528e05e6f7fc89c4923ef9a",
+  "fallback_detected": false
+}

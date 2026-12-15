@@ -1,0 +1,9 @@
+{
+  "job_id": "hist_13_augustus_prima_porta",
+  "decision": "PASS",
+  "score": 100,
+  "reasons": [],
+  "script_hash": "00ef85cd80a205e1fe8ca4c0c126e3a19a0ec0611c28b6ae8935621493c4e4f4",
+  "render_hash": "02783472ab367419f363287b14024d5c18f5fc6d60fba1470363d5025afab796",
+  "fallback_detected": false
+}

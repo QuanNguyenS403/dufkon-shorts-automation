@@ -1,0 +1,88 @@
+{
+  "id": "spacelab_a5_longer_jump_world",
+  "niche": "dufkon_space_lab",
+  "language": "en",
+  "category_id": "28",
+  "contains_synthetic_media": true,
+  "voice": "en-US-AndrewMultilingualNeural",
+  "voices": {
+    "host": "en-US-AndrewMultilingualNeural",
+    "guest": "en-US-AvaMultilingualNeural"
+  },
+  "voice_rate": "+6%",
+  "character_setting_bible": "High-tech Dufkon Space Lab visual anchor: sleek dark metallic interiors, neon cyan and orange rim lighting, high-contrast hyper-realistic cinematic rendering, photorealistic planetary visual simulations with scientific precision.",
+  "title": "Which World Gives You a Longer Jump?",
+  "description": "Will an astronaut jump further on the Moon or Mars? We compare gravitational acceleration using a standardized measuring tape test. (AI-assisted scientific simulation where noted) Next, watch what a pressure gauge reads on Venus. #Shorts #DufkonSpaceLab #Physics #Space",
+  "tags": [
+    "space lab",
+    "moon vs mars gravity",
+    "physics simulation",
+    "human limits space",
+    "jumping on mars",
+    "lunar gravity test",
+    "nasa physics",
+    "dufkon space lab"
+  ],
+  "story_mode": "type_a_predict",
+  "prop_object": "measuring tape",
+  "next_episode_hook": "Next, watch what a pressure gauge reads on Venus.",
+  "scenes": [
+    {
+      "index": 1,
+      "speaker": "host",
+      "clip_file": "clips/scene_01.mp4",
+      "narration": "If you push off the ground with equal launch speed, where do you fly further: Mars or the Moon?",
+      "flow_prompt": "Photorealistic split visualization of an astronaut jumping in low gravity, comparing Mars red soil on the left and bright lunar regolith on the right with a yellow measuring tape visual arc, high-contrast cinematic solar lighting, no text, no watermark",
+      "stock_query": "astronaut jumping moon mars",
+      "source_citation": "NASA Surface Gravity Data (Moon 1.62 m/s² vs Mars 3.72 m/s²)",
+      "transition": "auto",
+      "show_presenter": false
+    },
+    {
+      "index": 2,
+      "speaker": "guest",
+      "clip_file": "clips/scene_02.mp4",
+      "narration": "On Earth, our measuring tape snaps back at one meter. But reduced planetary gravity dramatically extends your flight path.",
+      "flow_prompt": "Cinematic close-up of a scientific yellow measuring tape extended across cratered lunar regolith with glowing physics arc trajectory lines, sharp focus, dark space sky background, rim lighting, no text, no watermark",
+      "stock_query": "measuring tape lunar surface",
+      "source_citation": "Newtonian Kinematics: d = v^2 / (2g)",
+      "transition": "smoothleft",
+      "show_presenter": false
+    },
+    {
+      "index": 3,
+      "speaker": "host",
+      "clip_file": "clips/scene_03.mp4",
+      "narration": "Look at this footprint tracking: the lunar trajectory launches over six times higher than Earth's control jump!",
+      "flow_prompt": "Photorealistic slow-motion arc visualization of a boots-down astronaut landing far across the cratered Moon surface, regolith dust floating slowly, high dynamic range, cinematic lighting, no text, no watermark",
+      "stock_query": "moon astronaut landing dust",
+      "source_citation": "Apollo Lunar Surface Experiments (NASA)",
+      "transition": "zoomin",
+      "show_presenter": false
+    },
+    {
+      "index": 4,
+      "speaker": "guest",
+      "clip_file": "clips/scene_04.mp4",
+      "narration": "Assuming identical takeoff velocity, Moon's 0.165 g yields six times distance, while Mars at 0.38 g gives 2.6 times.",
+      "flow_prompt": "Detailed visual comparison of gravitational force vectors on Mars red landscape versus gray lunar landscape, physics force arrows visual breakdown, cinematic science documentary style, ultra-clear details, no text, no watermark",
+      "stock_query": "mars vs moon gravity physics",
+      "source_citation": "NASA Planetary Fact Sheet - Moon and Mars Gravity Comparison",
+      "transition": "dissolve",
+      "show_presenter": false
+    },
+    {
+      "index": 5,
+      "speaker": "host",
+      "clip_file": "clips/scene_05.mp4",
+      "narration": "The Moon easily wins the leap contest! Next, watch what a pressure gauge reads on Venus.",
+      "flow_prompt": "Ultra-detailed photorealistic shot of an astronaut celebrating a long jump on lunar regolith, measuring tape lying on gray soil, high-contrast rim lighting, deep shadow detail, no text, no watermark",
+      "stock_query": "astronaut moon success",
+      "source_citation": "Dufkon Space Lab Comparative Kinematics",
+      "transition": "wipeup",
+      "show_presenter": false
+    }
+  ],
+  "resolved_presenter_layout": "fullscreen",
+  "presenter_pair": "natural_studio"
+}

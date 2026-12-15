@@ -1,25 +1,48 @@
-mission_version: "2026-11-29.v2"
+mission_version: "2026-12-11.v3"
 channel_handle: "@dufkon"
 expected_channel_id: "UCVEH1Fr34ceSw4FY27i656A"
 expected_email: "dufkonltd@gmail.com"
-mission: "Dual-Pillar YouTube Shorts Engine: (1) Extreme Science & Cosmic 'What If' Physics, and (2) Forensic & Archaeological Reconstruction of Ancient History & Mythology ('What They REALLY Looked Like' / Ancient Mysteries)."
+mission: "Dufkon Space Lab: Convert US/English science-puzzle Shorts viewers into actual subscribers by testing familiar everyday objects on other worlds (Predict the result vs. Show the evidence) with verifiable NASA/peer-reviewed science."
+north_star_metrics:
+  business_goal: "Net subscribers gained per 28 days"
+  content_selection_metric: "1000 * sum(subscribers_gained) / sum(engaged_views)"
+  primary_market: "US (18-49 science puzzle viewers)"
+  control_markets: ["UK", "CA"]
+  scale_gate: "Only increase upload cadence after multiple episodes independently yield subscribers_gained > 0"
+channel_packaging:
+  series_title: "Dufkon Space Lab"
+  banner_text: "What would happen on another world?"
+  bio_text: "We take ordinary objects to extraordinary worlds. Make a prediction, watch the test, and see what the science says."
+  homepage_featured_playlist: "Dufkon Space Lab"
 content_pillars:
+  pillar_0_dufkon_space_lab:
+    slug: "dufkon_space_lab"
+    share_target: 1.00
+    status: "active_100_percent_new_production"
+    story_modes: ["type_a_predict", "type_b_evidence"]
+    prop_kit: ["hammer", "feather", "microphone", "thermometer", "pressure_gauge", "compass", "flashlight", "probe"]
+    target_duration_seconds: [25, 35]
+    test_cadence_per_week: 3
+    test_slot_ny: "18:00"
+    focus: "Everyday object experiments on extraterrestrial worlds (Predict the result vs. Show the evidence) backed by NASA measurements and real mission recordings/imagery."
   pillar_1_extreme_science:
     slug: "extreme_science"
-    share_target: 0.50
+    share_target: 0.00
+    status: "soft_transition_scheduled_buffer_only"
     slot_preference: "02:00"
-    focus: "Extreme physics, astrophysics, human body limits, and time-boxed scientific counterfactuals."
+    focus: "Legacy extreme physics and cosmic counterfactuals (existing scheduled buffer only)."
   pillar_2_ancient_reconstruction:
     slug: "ancient_history_mythology"
-    share_target: 0.50
+    share_target: 0.00
+    status: "soft_transition_scheduled_buffer_only"
     slot_preference: "19:00"
-    focus: "Forensic facial/anthropological reconstruction of ancient rulers, mythological deities, lost monuments, and archaeological cold cases backed by museum sculptures, craniometry, pigment analysis, and historical texts."
-audience: "Global curiosity-driven viewers (Science, History, Archaeology, Mythology), English narration"
+    focus: "Legacy forensic/archaeological reconstruction (existing scheduled buffer only)."
+audience: "US 18-49 curiosity-driven science puzzle viewers (with UK & Canada as English control markets), spoken US English"
 formats:
+  - "type_a_predict"
+  - "type_b_evidence"
   - "host_guest_illustrated"
-  - "self_drawn_diagram_explainer"
-  - "forensic_artifact_to_life_reconstruction"
-pilot_duration_seconds: [25, 45]
+pilot_duration_seconds: [25, 35]
 max_publications_per_day: 2
 daily_slots_local: ["02:00", "19:00"]
 timezone: "Asia/Ho_Chi_Minh"

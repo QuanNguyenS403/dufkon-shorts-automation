@@ -1,0 +1,86 @@
+{
+  "id": "spacelab_81_would_a_candle_burn_inside_a",
+  "niche": "dufkon_space_lab",
+  "language": "en",
+  "category_id": "28",
+  "contains_synthetic_media": true,
+  "voice": "en-US-AndrewMultilingualNeural",
+  "voices": {
+    "host": "en-US-AndrewMultilingualNeural",
+    "guest": "en-US-AvaMultilingualNeural"
+  },
+  "voice_rate": "+6%",
+  "character_setting_bible": "cinematic laboratory environment, volumetric blue and amber rim lighting, hyper-realistic 8k resolution, crisp scientific instruments, no text, no watermark",
+  "title": "Would a Candle Burn Inside a Space Station?",
+  "description": "Discover whether an open flame can survive in microgravity aboard the International Space Station. Find out what happens next in our orbital combustion series. #Shorts #DufkonSpaceLab (AI-assisted scientific simulation where noted)",
+  "tags": [
+    "space station candle",
+    "microgravity fire",
+    "physics experiment",
+    "nasa science",
+    "orbital combustion",
+    "space lab"
+  ],
+  "story_mode": "type_a_predict",
+  "prop_object": "paraffin wax candle",
+  "next_episode_hook": "how a flame behaves inside a centrifugal artificial gravity module",
+  "scenes": [
+    {
+      "index": 1,
+      "speaker": "host",
+      "clip_file": "clips/scene_01.mp4",
+      "narration": "Would a candle burn normally inside a space station, or would it instantly extinguish in microgravity?",
+      "flow_prompt": "hyper-realistic close-up of a lit candle with an amber flame inside a zero gravity chamber, cinematic lighting, no text, no watermark",
+      "stock_query": "candle zero gravity",
+      "source_citation": "NASA Microgravity Science Glovebox Experiment Protocols",
+      "transition": "auto",
+      "show_presenter": false
+    },
+    {
+      "index": 2,
+      "speaker": "guest",
+      "clip_file": "clips/scene_02.mp4",
+      "narration": "On Earth, hot air rises due to buoyancy, feeding oxygen upward. But in orbit, convection stops completely.",
+      "flow_prompt": "cross-section scientific diagram showing thermal convection currents stopping in microgravity, 8k render, no text, no watermark",
+      "stock_query": "convection current diagram",
+      "source_citation": "Fluid Physics and Weightlessness Principles",
+      "transition": "smoothleft",
+      "show_presenter": false
+    },
+    {
+      "index": 3,
+      "speaker": "host",
+      "clip_file": "clips/scene_03.mp4",
+      "narration": "Instead of flickering upward, the flame transforms into a strange, ghostly blue sphere burning at low temperatures.",
+      "flow_prompt": "hyper-realistic shot of a spherical blue flame burning in a spacecraft cabin, cinematic lighting, no text, no watermark",
+      "stock_query": "spherical flame space",
+      "source_citation": "Flame Extinguishment Experiment ISS",
+      "transition": "dissolve",
+      "show_presenter": false
+    },
+    {
+      "index": 4,
+      "speaker": "guest",
+      "clip_file": "clips/scene_04.mp4",
+      "narration": "Without buoyant airflow, oxygen reaches the wick only by slow diffusion, dropping flame temperatures to around 1,100 degrees Fahrenheit.",
+      "flow_prompt": "detailed microscopic view of molecular oxygen diffusion around a burning carbon fiber wick, glowing particles, no text, no watermark",
+      "stock_query": "molecular diffusion animation",
+      "source_citation": "NASA Combustion Module Research",
+      "transition": "zoomin",
+      "show_presenter": false
+    },
+    {
+      "index": 5,
+      "speaker": "host",
+      "clip_file": "clips/scene_05.mp4",
+      "narration": "It burns, but barely. Next time, we test what happens to liquid water inside a centrifugal gravity habitat!",
+      "flow_prompt": "futuristic spacecraft interior with glowing scientific instrumentation panels, cinematic wide shot, no text, no watermark",
+      "stock_query": "space station interior",
+      "source_citation": "Dufkon Space Lab Experimental Design",
+      "transition": "circleopen",
+      "show_presenter": false
+    }
+  ],
+  "resolved_presenter_layout": "fullscreen",
+  "presenter_pair": "real_camera"
+}

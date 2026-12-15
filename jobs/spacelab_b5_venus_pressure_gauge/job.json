@@ -1,0 +1,89 @@
+{
+  "id": "spacelab_b5_venus_pressure_gauge",
+  "niche": "dufkon_space_lab",
+  "language": "en",
+  "category_id": "28",
+  "contains_synthetic_media": true,
+  "voice": "en-US-AndrewMultilingualNeural",
+  "voices": {
+    "host": "en-US-AndrewMultilingualNeural",
+    "guest": "en-US-AvaMultilingualNeural"
+  },
+  "voice_rate": "+6%",
+  "character_setting_bible": "Cinematic high-contrast space lab visual style, deep ocean blue and fiery Venusian orange lighting, photorealistic hyper-detailed scientific instruments, crisp 8k render.",
+  "title": "What Does a Pressure Gauge Read on Venus?",
+  "description": "Discover what happens to a pressure gauge on the extreme surface of Venus based on real planetary mission data. (AI-assisted scientific simulation where noted) Next, check if your weight changes on Mars. #Shorts #DufkonSpaceLab #SpaceLab #Astronomy #Physics",
+  "tags": [
+    "space lab",
+    "venus atmosphere",
+    "pressure gauge",
+    "venera 13",
+    "planetary science",
+    "nasa",
+    "astronomy",
+    "physics",
+    "space facts"
+  ],
+  "story_mode": "type_b_evidence",
+  "prop_object": "pressure gauge",
+  "next_episode_hook": "Next, check if your weight changes on Mars.",
+  "scenes": [
+    {
+      "index": 1,
+      "speaker": "host",
+      "clip_file": "clips/scene_01.mp4",
+      "narration": "This distorted telemetry audio came back from the scorching surface of Venus in 1982.",
+      "flow_prompt": "Vintage analog signal waveforms flickering on a green oscilloscope screen against a dark space control room, cinematic contrast, 8k render, no text, no watermark",
+      "stock_query": "oscilloscope audio waveform",
+      "source_citation": "Soviet Venera 13 Telemetry Data (1982)",
+      "transition": "auto",
+      "show_presenter": false
+    },
+    {
+      "index": 2,
+      "speaker": "guest",
+      "clip_file": "clips/scene_02.mp4",
+      "narration": "Soviet probe Venera 13 deployed an analog pressure transducer that instantly spiked to maximum limits.",
+      "flow_prompt": "Photorealistic close-up of a rugged mechanical pressure gauge on the metallic hull of a landing probe surrounded by yellow Venusian smog, high detail, sharp focus, no text, no watermark",
+      "stock_query": "venus probe surface",
+      "source_citation": "NASA Venus Fact Sheet & Venera Mission Archives",
+      "transition": "smoothleft",
+      "show_presenter": false
+    },
+    {
+      "index": 3,
+      "speaker": "host",
+      "clip_file": "clips/scene_03.mp4",
+      "narration": "What kind of extreme environment forces a heavy-duty gauge to max out like that?",
+      "flow_prompt": "Wide shot of Venus surface with glowing orange basalt rocks under dense suffocating atmospheric haze, photorealistic hyper-detailed, no text, no watermark",
+      "stock_query": "venus surface landscape",
+      "source_citation": "NASA Planetary Data System",
+      "transition": "dissolve",
+      "show_presenter": false
+    },
+    {
+      "index": 4,
+      "speaker": "guest",
+      "clip_file": "clips/scene_04.mp4",
+      "narration": "Venus's dense atmosphere creates 1,350 pounds per square inch—or 9.3 megapascals—crushing like 3,000 feet underwater.",
+      "flow_prompt": "Cross-section diagram simulation of a dial gauge needle pinning to 1,350 psi under immense atmospheric pressure, glowing vector elements, high detail, no text, no watermark",
+      "stock_query": "pressure gauge simulation",
+      "source_citation": "Hydrostatic Pressure Equations & NASA Venus Atmosphere Model",
+      "transition": "zoomin",
+      "show_presenter": false
+    },
+    {
+      "index": 5,
+      "speaker": "host",
+      "clip_file": "clips/scene_05.mp4",
+      "narration": "That gauge would implode instantly! Next, check if your weight changes on Mars.",
+      "flow_prompt": "A mechanical pressure gauge imploding and shattering under extreme heat and atmospheric density on a rocky orange landscape, cinematic lighting, ultra sharp, no text, no watermark",
+      "stock_query": "shattering gauge science",
+      "source_citation": "NASA Planetary Science Data",
+      "transition": "wipeup",
+      "show_presenter": false
+    }
+  ],
+  "resolved_presenter_layout": "fullscreen",
+  "presenter_pair": "natural_studio"
+}

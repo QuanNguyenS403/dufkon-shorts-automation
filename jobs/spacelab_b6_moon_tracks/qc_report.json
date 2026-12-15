@@ -1,0 +1,9 @@
+{
+  "job_id": "spacelab_b6_moon_tracks",
+  "decision": "PASS",
+  "score": 100,
+  "reasons": [],
+  "script_hash": "18b6b441cabeb1fe110e32ddc35544087e231bd026712adec49a09d85139a7c2",
+  "render_hash": "5b81bc3113afd33d69f0243b8772f47106459e85ecad68dc20ab5ac66affcd05",
+  "fallback_detected": false
+}

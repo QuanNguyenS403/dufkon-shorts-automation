@@ -1,0 +1,9 @@
+{
+  "job_id": "spacelab_a6_mars_weight",
+  "decision": "PASS",
+  "score": 100,
+  "reasons": [],
+  "script_hash": "92f293a8053013bd3d752a26192340958acb1360ba4a0ef669a2fbf7b49e07bc",
+  "render_hash": "5f9f00c833930fe27ab8f07fa7d05e8e541f0deaac9c30738857db997a774d8b",
+  "fallback_detected": false
+}

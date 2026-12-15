@@ -1,0 +1,9 @@
+{
+  "job_id": "spacelab_b1_mars_microphone",
+  "decision": "PASS",
+  "score": 100,
+  "reasons": [],
+  "script_hash": "7133d83017ed279ee2816aee5bd1d66963eef0bb13ae9052989929df8115bce0",
+  "render_hash": "06d723d7b4cee20d1fa1a8858d3c038dd25ac244ed03b3764b8e3ef44995da18",
+  "fallback_detected": false
+}

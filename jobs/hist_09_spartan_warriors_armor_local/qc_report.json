@@ -1,0 +1,9 @@
+{
+  "job_id": "hist_09_spartan_warriors_armor",
+  "decision": "PASS",
+  "score": 100,
+  "reasons": [],
+  "script_hash": "b0650866b3066333297a07adac9a589d03d345b2337b210d2c511626753c3f3f",
+  "render_hash": "86f8710d0c51c30ab7a34de2d09f36c31217f963b0036d71c30efd2775956826",
+  "fallback_detected": false
+}

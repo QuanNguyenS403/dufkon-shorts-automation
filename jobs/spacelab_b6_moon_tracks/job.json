@@ -1,0 +1,88 @@
+{
+  "id": "spacelab_b6_moon_tracks",
+  "niche": "dufkon_space_lab",
+  "language": "en",
+  "category_id": "28",
+  "contains_synthetic_media": true,
+  "voice": "en-US-AndrewMultilingualNeural",
+  "voices": {
+    "host": "en-US-AndrewMultilingualNeural",
+    "guest": "en-US-AvaMultilingualNeural"
+  },
+  "voice_rate": "+6%",
+  "character_setting_bible": "Cinematic sci-fi laboratory with dark metallic surfaces, neon blue rim lighting, high contrast, sharp macro focus, consistent clean look, no text, no watermark",
+  "title": "What Left These Tracks on the Moon?",
+  "description": "NASA lunar reconnaissance imagery reveals crisp boot prints and rover tracks frozen on the surface for millions of years. Follow for more Space Lab tests across the solar system. (AI-assisted scientific simulation where noted) #Shorts #DufkonSpaceLab",
+  "tags": [
+    "Moon tracks",
+    "NASA LRO",
+    "Apollo rover",
+    "Space Lab",
+    "lunar footprint",
+    "planetary science",
+    "micrometeorite erosion",
+    "space exploration"
+  ],
+  "story_mode": "type_b_evidence",
+  "prop_object": "boot print and rover wheel",
+  "next_episode_hook": "Follow for more Space Lab tests across the solar system.",
+  "scenes": [
+    {
+      "index": 1,
+      "speaker": "host",
+      "clip_file": "clips/scene_01.mp4",
+      "narration": "Look at this high resolution NASA photograph from the lunar surface.",
+      "flow_prompt": "Cinematic extreme close-up of a sharp lunar boot print resting in gray regolith dust, dramatic overhead sun casting deep black shadows, high contrast rim lighting, no text, no watermark",
+      "stock_query": "NASA lunar surface footprints",
+      "source_citation": "NASA Lunar Reconnaissance Orbiter Camera data",
+      "transition": "auto",
+      "show_presenter": false
+    },
+    {
+      "index": 2,
+      "speaker": "guest",
+      "clip_file": "clips/scene_02.mp4",
+      "narration": "The Lunar Reconnaissance Orbiter captured these Apollo landing sites showing tracks preserved for over fifty years.",
+      "flow_prompt": "Photorealistic 3D simulation of NASA Lunar Reconnaissance Orbiter orbiting above gray cratered moon, Earth glowing in distant starfield, no text, no watermark",
+      "stock_query": "Lunar Reconnaissance Orbiter spacecraft orbit",
+      "source_citation": "NASA Goddard Space Flight Center LRO mission archive",
+      "transition": "smoothleft",
+      "show_presenter": false
+    },
+    {
+      "index": 3,
+      "speaker": "host",
+      "clip_file": "clips/scene_03.mp4",
+      "narration": "Without wind or liquid water to erode them, how long can these tracks actually last?",
+      "flow_prompt": "Scientific cross-section diagram comparing abrasive micrometeorite bombardment against solid rock regolith layers, glowing blue vector arrows, no text, no watermark",
+      "stock_query": "micrometeorite impact simulation space",
+      "source_citation": "Planetary Science Journal surface erosion models",
+      "transition": "dissolve",
+      "show_presenter": false
+    },
+    {
+      "index": 4,
+      "speaker": "guest",
+      "clip_file": "clips/scene_04.mp4",
+      "narration": "Micrometeorites slowly degrade them at a rate of one millimeter every million years in a vacuum.",
+      "flow_prompt": "Macro visualization of microscopic high speed dust particle impacting lunar regolith crystal grains, thermal shockwave glow, slow motion, no text, no watermark",
+      "stock_query": "micrometeorite space dust impact",
+      "source_citation": "Apollo 11 soil mechanics analysis report",
+      "transition": "zoomin",
+      "show_presenter": false
+    },
+    {
+      "index": 5,
+      "speaker": "host",
+      "clip_file": "clips/scene_05.mp4",
+      "narration": "Next, we test what environmental forces erode tracks on Mars. Follow for more Space Lab tests across the solar system.",
+      "flow_prompt": "Cinematic visual transition toward a dusty red Martian landscape with twin moons on the horizon, glowing teal sci-fi portal frame, no text, no watermark",
+      "stock_query": "Mars surface landscape rover tracks",
+      "source_citation": "NASA Mars Science Laboratory environment parameters",
+      "transition": "circleopen",
+      "show_presenter": false
+    }
+  ],
+  "resolved_presenter_layout": "fullscreen",
+  "presenter_pair": "natural_studio"
+}

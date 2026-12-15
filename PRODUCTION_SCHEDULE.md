@@ -1,11 +1,11 @@
 # BẢNG ĐỐI CHIẾU SẢN XUẤT & LỊCH ĐĂNG YOUTUBE SHORTS (Dufkon)
 
-- **Cập nhật lần cuối:** `2026-12-15T14:37:31.370264+07:00`
+- **Cập nhật lần cuối:** `2026-12-15T23:17:54.382867+07:00`
 - **Kênh YouTube:** `Dufkon` (`UCVEH1Fr34ceSw4FY27i656A`)
 - **Khung giờ đăng cố định:** `02:00, 19:00` hàng ngày (`2 video/ngày`, Múi giờ `+07:00`)
-- **Tổng số Job đã tạo:** `75` | **Đã Render MP4:** `75` | **Đã Upload & Lên lịch:** `75`
-- **Số video đã Công khai (Public):** `43` | **Quỹ dự trữ đã hẹn giờ:** `32 video (16.0 ngày)`
-- **Số video bỏ sót chưa lên lịch (Orphans):** `0` (Không có - 0% bỏ sót)
+- **Tổng số Job đã tạo:** `86` | **Đã Render MP4:** `85` | **Đã Upload & Lên lịch:** `83`
+- **Số video đã Công khai (Public):** `44` | **Quỹ dự trữ đã hẹn giờ:** `39 video (19.5 ngày)`
+- **Số video bỏ sót chưa lên lịch (Orphans):** `3` (spacelab_81_would_a_candle_burn_inside_a, spacelab_a6_mars_weight, spacelab_b6_moon_tracks)
 
 | STT | Mã Job (`job_id`) | Video ID | Trạng thái YouTube | Lịch phát sóng (`+07:00`) | Thời lượng / Size | Views / Likes | Tiêu đề |
 | :-: | :--- | :--- | :--- | :--- | :---: | :---: | :--- |
@@ -41,18 +41,18 @@
 | 30 | `batch_28_what_if_humans_had_biologica` | [`FXVGcUNLv5g`](https://www.youtube.com/shorts/FXVGcUNLv5g) | **PUBLIC_LIVE** | `2026-12-08T19:00:00+07:00` | 29.48s / 38.21 MB | 81 views / 2 likes | What If You Could See Through Walls With Sound? |
 | 31 | `batch_29_what_if_earth_had_rings_like` | [`a-eAlrwfiVc`](https://www.youtube.com/shorts/a-eAlrwfiVc) | **PUBLIC_LIVE** | `2026-12-09T02:00:00+07:00` | 31.47s / 25.55 MB | 79 views / 1 likes | What If Earth Had Rings Like Saturn? |
 | 32 | `batch_30_what_if_the_speed_of_light_w` | [`Iu_n1XJQXTE`](https://www.youtube.com/shorts/Iu_n1XJQXTE) | **PUBLIC_LIVE** | `2026-12-09T19:00:00+07:00` | 23.92s / 27.2 MB | 188 views / 0 likes | What If Light Moved at the Speed of Sound? |
-| 33 | `yt_remote_ARcFl_23_Kc` | [`ARcFl_23_Kc`](https://www.youtube.com/shorts/ARcFl_23_Kc) | **PUBLIC_LIVE** | `2026-12-09T19:00:05 (Đăng ngay)` | 30.0s / 0.0 MB | 5 views / 0 likes | What If You Could See Through Walls With Sound? |
+| 33 | `yt_remote_ARcFl_23_Kc` | [`ARcFl_23_Kc`](https://www.youtube.com/shorts/ARcFl_23_Kc) | **PUBLIC_LIVE** | `2026-12-09T19:00:05 (Đăng ngay)` | 30.0s / 0.0 MB | 6 views / 0 likes | What If You Could See Through Walls With Sound? |
 | 34 | `batch_29_what_if_a_needle_hit_earth_a` | [`IAe4BF9P0jk`](https://www.youtube.com/shorts/IAe4BF9P0jk) | **PUBLIC_LIVE** | `2026-12-10T19:00:00+07:00` | 43.13s / 36.13 MB | 1066 views / 14 likes | What If A Needle Hit Earth At Light Speed? |
 | 35 | `batch_30_what_if_a_needle_hit_earth_a` | [`6386ZQiVYHo`](https://www.youtube.com/shorts/6386ZQiVYHo) | **PUBLIC_LIVE** | `2026-12-11T02:00:00+07:00` | 37.07s / 30.73 MB | 651 views / 8 likes | What If A Needle Hit Earth At Light Speed? |
 | 36 | `batch_31_what_if_a_single_needle_hit_` | [`vPxTZONEWqI`](https://www.youtube.com/shorts/vPxTZONEWqI) | **PUBLIC_LIVE** | `2026-12-11T19:00:00+07:00` | 34.16s / 28.64 MB | 78 views / 0 likes | What If A Needle Hit Earth At Light Speed? |
 | 37 | `batch_32_what_if_a_single_needle_hit_` | [`32oyM8eII54`](https://www.youtube.com/shorts/32oyM8eII54) | **PUBLIC_LIVE** | `2026-12-12T02:00:00+07:00` | 29.96s / 34.31 MB | 680 views / 6 likes | What If a Needle Hit Earth at Light Speed? |
 | 38 | `batch_33_what_if_a_needle_hit_earth_a` | [`G4KtQb-wqJU`](https://www.youtube.com/shorts/G4KtQb-wqJU) | **PUBLIC_LIVE** | `2026-12-12T19:00:00+07:00` | 34.28s / 20.66 MB | 153 views / 0 likes | What If A Needle Hit Earth At 99.99% The Speed Of Light? |
-| 39 | `batch_36_what_if_a_grain_of_sand_hit_` | [`PPFngkiY_YA`](https://www.youtube.com/shorts/PPFngkiY_YA) | **PUBLIC_LIVE** | `2026-12-13T02:00:00+07:00` | 28.55s / 41.61 MB | 1217 views / 6 likes | What If a Grain of Sand Hit Earth at Light Speed? |
-| 40 | `batch_37_what_if_a_sewing_needle_hit_` | [`RPCMWpP3OyE`](https://www.youtube.com/shorts/RPCMWpP3OyE) | **PUBLIC_LIVE** | `2026-12-13T19:00:00+07:00` | 30.87s / 42.21 MB | 852 views / 9 likes | What If A Needle Hit Earth At Light Speed? |
-| 41 | `batch_37_what_if_a_needle_hit_earth_a` | [`yCivqAh4vW8`](https://www.youtube.com/shorts/yCivqAh4vW8) | **PUBLIC_LIVE** | `2026-12-14T02:00:00+07:00` | 33.96s / 37.51 MB | 933 views / 6 likes | What If a Light-Speed Needle Hit Earth? |
-| 42 | `batch_39_what_if_the_mariana_trench_e` | [`9CSMUKjAigI`](https://www.youtube.com/shorts/9CSMUKjAigI) | **PUBLIC_LIVE** | `2026-12-14T19:00:00+07:00` | 28.51s / 27.3 MB | 1003 views / 5 likes | What If The Mariana Trench Drained Into Earth's Core? |
-| 43 | `hist_01_cleopatra_real_face` | [`ooum-w2AnM0`](https://www.youtube.com/shorts/ooum-w2AnM0) | **PUBLIC_LIVE** | `2026-12-15T02:00:00+07:00` | 29.33s / 34.38 MB | 139 views / 0 likes | What Cleopatra REALLY Looked Like: Coin Proof |
-| 44 | `sci_26_carrington_solar_superflare` | [`r7MfPFG2WKE`](https://www.youtube.com/shorts/r7MfPFG2WKE) | **SCHEDULED_ON_YOUTUBE** | `2026-12-15T19:00:00+07:00` | 32.35s / 34.48 MB | 0 views / 0 likes | What If A Carrington Solar Superflare Hit Earth Today? |
+| 39 | `batch_36_what_if_a_grain_of_sand_hit_` | [`PPFngkiY_YA`](https://www.youtube.com/shorts/PPFngkiY_YA) | **PUBLIC_LIVE** | `2026-12-13T02:00:00+07:00` | 28.55s / 41.61 MB | 1218 views / 6 likes | What If a Grain of Sand Hit Earth at Light Speed? |
+| 40 | `batch_37_what_if_a_sewing_needle_hit_` | [`RPCMWpP3OyE`](https://www.youtube.com/shorts/RPCMWpP3OyE) | **PUBLIC_LIVE** | `2026-12-13T19:00:00+07:00` | 30.87s / 42.21 MB | 865 views / 9 likes | What If A Needle Hit Earth At Light Speed? |
+| 41 | `batch_37_what_if_a_needle_hit_earth_a` | [`yCivqAh4vW8`](https://www.youtube.com/shorts/yCivqAh4vW8) | **PUBLIC_LIVE** | `2026-12-14T02:00:00+07:00` | 33.96s / 37.51 MB | 1020 views / 7 likes | What If a Light-Speed Needle Hit Earth? |
+| 42 | `batch_39_what_if_the_mariana_trench_e` | [`9CSMUKjAigI`](https://www.youtube.com/shorts/9CSMUKjAigI) | **PUBLIC_LIVE** | `2026-12-14T19:00:00+07:00` | 28.51s / 27.3 MB | 996 views / 5 likes | What If The Mariana Trench Drained Into Earth's Core? |
+| 43 | `hist_01_cleopatra_real_face` | [`ooum-w2AnM0`](https://www.youtube.com/shorts/ooum-w2AnM0) | **PUBLIC_LIVE** | `2026-12-15T02:00:00+07:00` | 29.33s / 34.38 MB | 141 views / 0 likes | What Cleopatra REALLY Looked Like: Coin Proof |
+| 44 | `sci_26_carrington_solar_superflare` | [`r7MfPFG2WKE`](https://www.youtube.com/shorts/r7MfPFG2WKE) | **PUBLIC_LIVE** | `2026-12-15T19:00:00+07:00` | 32.35s / 34.48 MB | 59 views / 0 likes | What If A Carrington Solar Superflare Hit Earth Today? |
 | 45 | `hist_02_tutankhamun_ct_scan` | [`dB3NZ_j1WzE`](https://www.youtube.com/shorts/dB3NZ_j1WzE) | **SCHEDULED_ON_YOUTUBE** | `2026-12-16T02:00:00+07:00` | 24.9s / 37.3 MB | 0 views / 0 likes | King Tut's Face: Golden Mask vs. 2005 CT-Scan |
 | 46 | `sci_27_mars_replaces_moon` | [`R7CwCy92_Hw`](https://www.youtube.com/shorts/R7CwCy92_Hw) | **SCHEDULED_ON_YOUTUBE** | `2026-12-16T19:00:00+07:00` | 27.81s / 26.3 MB | 0 views / 0 likes | What If Mars Replaced Our Moon Tonight? |
 | 47 | `hist_03_polychrome_greek_statues` | [`y4VRB10lSJs`](https://www.youtube.com/shorts/y4VRB10lSJs) | **SCHEDULED_ON_YOUTUBE** | `2026-12-17T02:00:00+07:00` | 29.83s / 51.72 MB | 0 views / 0 likes | The Lie About White Marble Statues They Taught You |
@@ -60,8 +60,8 @@
 | 49 | `hist_04_greek_gods_anthropology` | [`NvOZckvTlN4`](https://www.youtube.com/shorts/NvOZckvTlN4) | **SCHEDULED_ON_YOUTUBE** | `2026-12-18T02:00:00+07:00` | 31.44s / 46.16 MB | 0 views / 0 likes | What Ancient Greek Gods REALLY Looked Like |
 | 50 | `sci_29_europa_subsurface_ocean` | [`kObp7NBRBNE`](https://www.youtube.com/shorts/kObp7NBRBNE) | **SCHEDULED_ON_YOUTUBE** | `2026-12-18T19:00:00+07:00` | 34.73s / 39.33 MB | 0 views / 0 likes | Diving 100km Into Europa's Hidden Ocean! |
 | 51 | `hist_05_julius_caesar_tusculum` | [`0lOj-74Ug2I`](https://www.youtube.com/shorts/0lOj-74Ug2I) | **SCHEDULED_ON_YOUTUBE** | `2026-12-19T02:00:00+07:00` | 34.96s / 38.17 MB | 0 views / 0 likes | Julius Caesar's Real Face Revealed by 44 BC Bust |
-| 52 | `yt_remote_fTXCxZd3Y8U` | [`fTXCxZd3Y8U`](https://www.youtube.com/shorts/fTXCxZd3Y8U) | **SCHEDULED_ON_YOUTUBE** | `2026-12-19T19:00:00+07:00` | 33.0s / 0.0 MB | 0 views / 0 likes | The Only Surviving Portrait of Julius Caesar Sculpted While He Was Alive |
-| 53 | `yt_remote_LtbVa7E1Hno` | [`LtbVa7E1Hno`](https://www.youtube.com/shorts/LtbVa7E1Hno) | **SCHEDULED_ON_YOUTUBE** | `2026-12-20T02:00:00+07:00` | 28.0s / 0.0 MB | 0 views / 0 likes | What Happens When Matter Dies On A White Dwarf? |
+| 52 | `spacelab_a4_moon_compass` | [`n0nUwhpKo5I`](https://www.youtube.com/shorts/n0nUwhpKo5I) | **SCHEDULED_ON_YOUTUBE** | `2026-12-19T19:00:00+07:00` | 35.27s / 37.99 MB | 0 views / 0 likes | Would a Compass Work on the Moon? |
+| 53 | `spacelab_b4_mars_blue_sunset` | [`rsT68ol7qPY`](https://www.youtube.com/shorts/rsT68ol7qPY) | **SCHEDULED_ON_YOUTUBE** | `2026-12-20T02:00:00+07:00` | 33.28s / 31.22 MB | 0 views / 0 likes | Why Does a Sunset Look Blue on Mars? |
 | 54 | `sci_30_white_dwarf_surface` | [`VmiJGPfgwoQ`](https://www.youtube.com/shorts/VmiJGPfgwoQ) | **SCHEDULED_ON_YOUTUBE** | `2026-12-20T19:00:00+07:00` | 27.95s / 38.51 MB | 0 views / 0 likes | What Happens When Gravity Crushes Atoms Into Degeneracy? |
 | 55 | `hist_06_ramesses_ii_forensic` | [`dhl70TV4qkg`](https://www.youtube.com/shorts/dhl70TV4qkg) | **SCHEDULED_ON_YOUTUBE** | `2026-12-21T02:00:00+07:00` | 36.08s / 40.96 MB | 0 views / 0 likes | What Ramesses II Actually Looked Like at 90 |
 | 56 | `yt_remote_WGYmJI7fGeU` | [`WGYmJI7fGeU`](https://www.youtube.com/shorts/WGYmJI7fGeU) | **SCHEDULED_ON_YOUTUBE** | `2026-12-21T19:00:00+07:00` | 27.0s / 0.0 MB | 0 views / 0 likes | What Ramesses II REALLY Looked Like At Age 90 |
@@ -84,3 +84,14 @@
 | 73 | `batch_62_what_if_a_sewing_needle_hit_` | [`da3lyqm1T0Q`](https://www.youtube.com/shorts/da3lyqm1T0Q) | **SCHEDULED_ON_YOUTUBE** | `2026-12-30T02:00:00+07:00` | 38.46s / 29.8 MB | 0 views / 0 likes | What If a Sewing Needle Hit Earth at Light Speed? |
 | 74 | `hist_63_what_king_akhenaten_really_l` | [`Z5dILdA1XvY`](https://www.youtube.com/shorts/Z5dILdA1XvY) | **SCHEDULED_ON_YOUTUBE** | `2026-12-30T19:00:00+07:00` | 36.2s / 46.6 MB | 0 views / 0 likes | What King Akhenaten REALLY Looked Like |
 | 75 | `batch_64_what_if_a_magnetar_passed_ea` | [`SByp_nvVQhw`](https://www.youtube.com/shorts/SByp_nvVQhw) | **SCHEDULED_ON_YOUTUBE** | `2026-12-31T02:00:00+07:00` | 30.68s / 37.51 MB | 0 views / 0 likes | What If a Magnetar Passed Earth at the Moon's Distance? |
+| 76 | `spacelab_a1_moon_hammer_feather` | [`NNzzKGNKojI`](https://www.youtube.com/shorts/NNzzKGNKojI) | **SCHEDULED_ON_YOUTUBE** | `2026-12-31T19:00:00+07:00` | 30.56s / 31.92 MB | 0 views / 0 likes | Which Hits the Moon First, a Hammer or a Feather? |
+| 77 | `spacelab_b1_mars_microphone` | [`8_xAh1ZH8o0`](https://www.youtube.com/shorts/8_xAh1ZH8o0) | **SCHEDULED_ON_YOUTUBE** | `2027-01-01T02:00:00+07:00` | 26.23s / 32.26 MB | 0 views / 0 likes | What Did a Microphone Hear on Mars? |
+| 78 | `spacelab_a2_moon_mic_bell` | [`cMUmX5CltK0`](https://www.youtube.com/shorts/cMUmX5CltK0) | **SCHEDULED_ON_YOUTUBE** | `2027-01-01T19:00:00+07:00` | 35.06s / 35.01 MB | 0 views / 0 likes | Could That Mic Hear a Bell on the Moon? |
+| 79 | `spacelab_b2_titan_lakes` | [`8RR8hNJROtI`](https://www.youtube.com/shorts/8RR8hNJROtI) | **SCHEDULED_ON_YOUTUBE** | `2027-01-02T02:00:00+07:00` | 32.85s / 18.95 MB | 0 views / 0 likes | What Fills Titan's Lakes? |
+| 80 | `spacelab_a3_venus_sunrise` | [`skzIQn8ZOEA`](https://www.youtube.com/shorts/skzIQn8ZOEA) | **SCHEDULED_ON_YOUTUBE** | `2027-01-02T19:00:00+07:00` | 31.9s / 37.69 MB | 0 views / 0 likes | Which Way Would the Sun Rise on Venus? |
+| 81 | `spacelab_b3_jupiter_probe_landing` | [`XXrDbGAP5Ew`](https://www.youtube.com/shorts/XXrDbGAP5Ew) | **SCHEDULED_ON_YOUTUBE** | `2027-01-03T02:00:00+07:00` | 29.7s / 32.65 MB | 0 views / 0 likes | Where Would a Probe Land on Jupiter? |
+| 82 | `spacelab_a5_longer_jump_world` | [`DZjmQsAjgsc`](https://www.youtube.com/shorts/DZjmQsAjgsc) | **SCHEDULED_ON_YOUTUBE** | `2027-01-03T19:00:00+07:00` | 36.3s / 34.37 MB | 0 views / 0 likes | Which World Gives You a Longer Jump? |
+| 83 | `spacelab_b5_venus_pressure_gauge` | [`rokLJF6KGAQ`](https://www.youtube.com/shorts/rokLJF6KGAQ) | **SCHEDULED_ON_YOUTUBE** | `2027-01-04T02:00:00+07:00` | 32.36s / 25.0 MB | 0 views / 0 likes | What Does a Pressure Gauge Read on Venus? |
+| 84 | `spacelab_81_would_a_candle_burn_inside_a` | ❌ Chưa upload | **ORPHAN_UNSCHEDULED** | `Chưa hẹn giờ` | Chưa render | 0 views / 0 likes | Would a Candle Burn Inside a Space Station? |
+| 85 | `spacelab_a6_mars_weight` | ❌ Chưa upload | **ORPHAN_UNSCHEDULED** | `Chưa hẹn giờ` | 31.03s / 26.65 MB | 0 views / 0 likes | Would Your Weight Change on Mars? |
+| 86 | `spacelab_b6_moon_tracks` | ❌ Chưa upload | **ORPHAN_UNSCHEDULED** | `Chưa hẹn giờ` | 28.6s / 23.51 MB | 0 views / 0 likes | What Left These Tracks on the Moon? |

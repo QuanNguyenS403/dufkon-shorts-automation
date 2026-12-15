@@ -1,0 +1,9 @@
+{
+  "job_id": "spacelab_a4_moon_compass",
+  "decision": "PASS",
+  "score": 100,
+  "reasons": [],
+  "script_hash": "9c8914a078d867b5efb9ae5608ec91fad02fe788efa79c341bc4e25e3c497463",
+  "render_hash": "5050eae275b6597e2da905cc8e80c6824568b6dbf188982891fd407284f45be7",
+  "fallback_detected": false
+}

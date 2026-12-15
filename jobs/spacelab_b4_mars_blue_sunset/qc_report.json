@@ -1,0 +1,9 @@
+{
+  "job_id": "spacelab_b4_mars_blue_sunset",
+  "decision": "PASS",
+  "score": 100,
+  "reasons": [],
+  "script_hash": "0f0b59f55886f416a9072e58b9ea8586f53dee365840e841125efe68af2d4dc2",
+  "render_hash": "d6a105b40110e76748c8b73e44ed928fc2ccdf05e487f8198fffb1930a3c40ce",
+  "fallback_detected": false
+}

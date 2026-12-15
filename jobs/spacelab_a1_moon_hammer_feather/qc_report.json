@@ -1,0 +1,9 @@
+{
+  "job_id": "spacelab_a1_moon_hammer_feather",
+  "decision": "PASS",
+  "score": 100,
+  "reasons": [],
+  "script_hash": "1013604e4467fd5da7a3ffd240cec4f27b02080a65d1e8cfc7c6bb0dfbfb4ac0",
+  "render_hash": "a6934a3ed017a8e49bb4816602675cb3827e5519d95d6da8d4ce7b134d0e6db6",
+  "fallback_detected": false
+}

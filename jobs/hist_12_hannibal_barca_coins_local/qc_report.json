@@ -1,0 +1,9 @@
+{
+  "job_id": "hist_12_hannibal_barca_coins",
+  "decision": "PASS",
+  "score": 100,
+  "reasons": [],
+  "script_hash": "d5717f19f42f3ab65f69b51e0f4afb62eed3a5167bf6cb15d3ab642c56e0588e",
+  "render_hash": "50383d2cf61497468b79faf8fb0ae3c31d818f09c4e6e6f1c1149f38ad1f154a",
+  "fallback_detected": false
+}

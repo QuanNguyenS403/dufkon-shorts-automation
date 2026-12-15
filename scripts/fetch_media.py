@@ -246,6 +246,13 @@ def search_nasa(query: str) -> tuple[str, str] | None:
         except Exception:
             continue
         for item in items:
+            meta = (item.get("data") or [{}])[0]
+            rights_text = f"{meta.get('description', '')} {meta.get('secondary_creator', '')}".lower()
+            if any(
+                flag in rights_text
+                for flag in ("copyright", "all rights reserved", "getty", "reuters", "ap photo", "third party")
+            ):
+                continue
             href = item.get("href")
             if not href:
                 continue
@@ -358,6 +365,33 @@ def fetch_missing_media(
 
         job_niche = str(job.get("niche", "")).lower()
         is_ancient = any(k in job_niche for k in ("ancient", "history", "myth"))
+        job_topic = str(job.get("title", "")).lower()
+        planetary_terms = (
+            "moon",
+            "apollo",
+            "mars",
+            "perseverance",
+            "curiosity",
+            "rover",
+            "venus",
+            "titan",
+            "cassini",
+            "jupiter",
+            "saturn",
+            "neptune",
+            "europa",
+            "io",
+            "nasa",
+            "spacecraft",
+            "probe",
+            "astronaut",
+            "crater",
+        )
+        is_space_lab_or_planetary = (
+            "space_lab" in job_niche
+            or "spacelab" in job_niche
+            or any(term in query.lower() or term in job_topic for term in planetary_terms)
+        )
 
         if source != "auto":
             order = [source]
@@ -365,6 +399,9 @@ def fetch_missing_media(
             # For Ancient History & Mythology, prioritize Wikimedia Commons (museum busts, coins, artifacts)
             # and portrait historical stock from Pexels/Pixabay; never query NASA space archives.
             order = ["wikimedia", "pexels", "pixabay"]
+        elif is_space_lab_or_planetary:
+            # For Dufkon Space Lab & planetary tests, prioritize authentic NASA & Wikimedia mission archives first.
+            order = ["nasa", "wikimedia", "pexels", "pixabay"]
         else:
             order = ["pexels", "pixabay", "nasa", "wikimedia"]
 
@@ -373,7 +410,6 @@ def fetch_missing_media(
         words = [w.strip() for w in query.split() if len(w.strip()) > 2]
         if len(words) > 2:
             query_candidates.append(" ".join(words[:2]))
-        job_topic = str(job.get("title", "")).lower()
         if job_topic:
             stop_words = ("what", "happens", "when", "your", "does", "with", "really", "looked", "like", "actually")
             topic_words = [w.strip(".,?!:;()\"'") for w in job_topic.split() if len(w) > 3 and w not in stop_words][:3]

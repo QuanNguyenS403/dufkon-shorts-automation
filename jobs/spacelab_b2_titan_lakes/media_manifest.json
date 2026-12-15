@@ -1,0 +1,60 @@
+{
+  "job_id": "spacelab_b2_titan_lakes",
+  "assets": [
+    {
+      "scene_index": 1,
+      "source_provider": "nasa",
+      "source_url": "http://images-assets.nasa.gov/image/PIA12111/PIA12111~orig.jpg",
+      "matched_query": "Cassini spacecraft Titan radar",
+      "license_name": "NASA Public Domain (No Copyright)",
+      "commercial_allowed": true,
+      "checksum_sha256": "fcb87e65a1a97aac954944a595bb36d7b39e6471d303ec29a00f038b94b2029a",
+      "local_path": "clips\\scene_01.jpg",
+      "fetched_at": "2026-12-15T09:58:05.320120+00:00"
+    },
+    {
+      "scene_index": 2,
+      "source_provider": "nasa",
+      "source_url": "http://images-assets.nasa.gov/video/ksc_012805_touchdown/ksc_012805_touchdown~mobile.mp4",
+      "matched_query": "Cassini Huygens probe landing",
+      "license_name": "NASA Public Domain (No Copyright)",
+      "commercial_allowed": true,
+      "checksum_sha256": "47205d7977b469bbed134f693a702d3a002fd263a19741c111b86a3bd9352247",
+      "local_path": "clips\\scene_02.mp4",
+      "fetched_at": "2026-12-15T09:58:09.497095+00:00"
+    },
+    {
+      "scene_index": 3,
+      "source_provider": "nasa",
+      "source_url": "http://images-assets.nasa.gov/video/KSC-20261014-MH-JBS01-0001-Artemis_III_Launch_Simulation_Cryo_Sim_Firing_Room_1&2_LCC-M27714/KSC-20261014-MH-JBS01-0001-Artemis_III_Launch_Simulation_Cryo_Sim_Firing_Room_1&2_LCC-M27714~small.mp4",
+      "matched_query": "cryogenic liquid",
+      "license_name": "NASA Public Domain (No Copyright)",
+      "commercial_allowed": true,
+      "checksum_sha256": "0752b04885680c42bd3cadfb545bc904a513b772480fcd2851140f65ea209409",
+      "local_path": "clips\\scene_03.mp4",
+      "fetched_at": "2026-12-15T09:58:25.647120+00:00"
+    },
+    {
+      "scene_index": 4,
+      "source_provider": "nasa",
+      "source_url": "http://images-assets.nasa.gov/video/ksc_110404_cassini_flyby/ksc_110404_cassini_flyby~mobile.mp4",
+      "matched_query": "methane chemical",
+      "license_name": "NASA Public Domain (No Copyright)",
+      "commercial_allowed": true,
+      "checksum_sha256": "5dd5bd7754ebae11f01c3f93a7f483c5cf2406cf786a7637b962b02e01cede49",
+      "local_path": "clips\\scene_04.mp4",
+      "fetched_at": "2026-12-15T09:58:31.467219+00:00"
+    },
+    {
+      "scene_index": 5,
+      "source_provider": "nasa",
+      "source_url": "http://images-assets.nasa.gov/video/jsc2022m000105_Russian_Spacewalk_52_Animation_220415-MP4/jsc2022m000105_Russian_Spacewalk_52_Animation_220415-MP4~small.mp4",
+      "matched_query": "robotic arm",
+      "license_name": "NASA Public Domain (No Copyright)",
+      "commercial_allowed": true,
+      "checksum_sha256": "459b6dd8e3cbfad6d09f047a06f031c66e6465f12d886e6ceebf93fba446c0a0",
+      "local_path": "clips\\scene_05.mp4",
+      "fetched_at": "2026-12-15T09:58:45.267845+00:00"
+    }
+  ]
+}

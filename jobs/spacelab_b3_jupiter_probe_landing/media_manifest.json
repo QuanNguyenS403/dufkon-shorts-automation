@@ -1,0 +1,60 @@
+{
+  "job_id": "spacelab_b3_jupiter_probe_landing",
+  "assets": [
+    {
+      "scene_index": 1,
+      "source_provider": "nasa",
+      "source_url": "http://images-assets.nasa.gov/image/2013-1303/2013-1303~orig.jpg",
+      "matched_query": "NASA spacecraft telemetry signal",
+      "license_name": "NASA Public Domain (No Copyright)",
+      "commercial_allowed": true,
+      "checksum_sha256": "0b4eac2ab20574755c984f6bc9aad17348c9f09193f82ad860706cfa8d9a511c",
+      "local_path": "clips\\scene_01.jpg",
+      "fetched_at": "2026-12-15T10:19:09.317176+00:00"
+    },
+    {
+      "scene_index": 2,
+      "source_provider": "nasa",
+      "source_url": "http://images-assets.nasa.gov/image/KSC-97pc595/KSC-97pc595~orig.jpg",
+      "matched_query": "space probe descending through clouds",
+      "license_name": "NASA Public Domain (No Copyright)",
+      "commercial_allowed": true,
+      "checksum_sha256": "24b092b295cf28192aab68f177517a52ec95cc0a0b539923f75cb2b29e958c00",
+      "local_path": "clips\\scene_02.jpg",
+      "fetched_at": "2026-12-15T10:19:12.622199+00:00"
+    },
+    {
+      "scene_index": 3,
+      "source_provider": "nasa",
+      "source_url": "http://images-assets.nasa.gov/video/GSFC_20180313_Jupiter_m12878_GreatRedSpot/GSFC_20180313_Jupiter_m12878_GreatRedSpot~small.mp4",
+      "matched_query": "Jupiter storm",
+      "license_name": "NASA Public Domain (No Copyright)",
+      "commercial_allowed": true,
+      "checksum_sha256": "fbd65c7d77b1cd328a29f31969cd01c52e2381388ee0b82e57465bb0c1376bdf",
+      "local_path": "clips\\scene_03.mp4",
+      "fetched_at": "2026-12-15T10:19:27.488938+00:00"
+    },
+    {
+      "scene_index": 4,
+      "source_provider": "nasa",
+      "source_url": "http://images-assets.nasa.gov/image/KSC-98pc620/KSC-98pc620~orig.jpg",
+      "matched_query": "liquid metallic hydrogen simulation",
+      "license_name": "NASA Public Domain (No Copyright)",
+      "commercial_allowed": true,
+      "checksum_sha256": "0066750b4a3d12257aa06d4a5558998a204b9b3f252653ab4f7376899f2051d5",
+      "local_path": "clips\\scene_04.jpg",
+      "fetched_at": "2026-12-15T10:19:30.906026+00:00"
+    },
+    {
+      "scene_index": 5,
+      "source_provider": "nasa",
+      "source_url": "http://images-assets.nasa.gov/video/GSFC_20180719_Parker_m12867_Congdon/GSFC_20180719_Parker_m12867_Congdon~small.mp4",
+      "matched_query": "probe melting",
+      "license_name": "NASA Public Domain (No Copyright)",
+      "commercial_allowed": true,
+      "checksum_sha256": "ac1eb90e9685e45b0d0f2e89f139890d67e55ad5e28943868a61a63c2aee693c",
+      "local_path": "clips\\scene_05.mp4",
+      "fetched_at": "2026-12-15T10:20:08.436847+00:00"
+    }
+  ]
+}

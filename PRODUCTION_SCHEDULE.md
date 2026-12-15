@@ -1,10 +1,10 @@
 # BẢNG ĐỐI CHIẾU SẢN XUẤT & LỊCH ĐĂNG YOUTUBE SHORTS (Dufkon)
 
-- **Cập nhật lần cuối:** `2026-12-14T13:55:07.986926+07:00`
+- **Cập nhật lần cuối:** `2026-12-15T12:59:59.702759+07:00`
 - **Kênh YouTube:** `Dufkon` (`UCVEH1Fr34ceSw4FY27i656A`)
 - **Khung giờ đăng cố định:** `02:00, 19:00` hàng ngày (`2 video/ngày`, Múi giờ `+07:00`)
 - **Tổng số Job đã tạo:** `68` | **Đã Render MP4:** `68` | **Đã Upload & Lên lịch:** `68`
-- **Số video đã Công khai (Public):** `17` | **Quỹ dự trữ đã hẹn giờ:** `30 video (15.0 ngày)`
+- **Số video đã Công khai (Public):** `19` | **Quỹ dự trữ đã hẹn giờ:** `28 video (14.0 ngày)`
 - **Số video bỏ sót chưa lên lịch (Orphans):** `0` (Không có - 0% bỏ sót)
 
 | STT | Mã Job (`job_id`) | Video ID | Trạng thái YouTube | Lịch phát sóng (`+07:00`) | Thời lượng / Size | Views / Likes | Tiêu đề |
@@ -19,15 +19,15 @@
 | 8 | `batch_29_what_if_earth_had_rings_like` | [`a-eAlrwfiVc`](https://www.youtube.com/shorts/a-eAlrwfiVc) | **PUBLIC_LIVE** | `2026-12-09T02:00:00+07:00` | 31.47s / 25.55 MB | 79 views / 1 likes | What If Earth Had Rings Like Saturn? |
 | 9 | `batch_30_what_if_the_speed_of_light_w` | [`Iu_n1XJQXTE`](https://www.youtube.com/shorts/Iu_n1XJQXTE) | **PUBLIC_LIVE** | `2026-12-09T19:00:00+07:00` | 23.92s / 27.2 MB | 188 views / 0 likes | What If Light Moved at the Speed of Sound? |
 | 10 | `batch_29_what_if_a_needle_hit_earth_a` | [`IAe4BF9P0jk`](https://www.youtube.com/shorts/IAe4BF9P0jk) | **PUBLIC_LIVE** | `2026-12-10T19:00:00+07:00` | 43.13s / 36.13 MB | 1066 views / 14 likes | What If A Needle Hit Earth At Light Speed? |
-| 11 | `batch_30_what_if_a_needle_hit_earth_a` | [`6386ZQiVYHo`](https://www.youtube.com/shorts/6386ZQiVYHo) | **PUBLIC_LIVE** | `2026-12-11T02:00:00+07:00` | 37.07s / 30.73 MB | 650 views / 8 likes | What If A Needle Hit Earth At Light Speed? |
+| 11 | `batch_30_what_if_a_needle_hit_earth_a` | [`6386ZQiVYHo`](https://www.youtube.com/shorts/6386ZQiVYHo) | **PUBLIC_LIVE** | `2026-12-11T02:00:00+07:00` | 37.07s / 30.73 MB | 651 views / 8 likes | What If A Needle Hit Earth At Light Speed? |
 | 12 | `batch_31_what_if_a_single_needle_hit_` | [`vPxTZONEWqI`](https://www.youtube.com/shorts/vPxTZONEWqI) | **PUBLIC_LIVE** | `2026-12-11T19:00:00+07:00` | 34.16s / 28.64 MB | 78 views / 0 likes | What If A Needle Hit Earth At Light Speed? |
-| 13 | `batch_32_what_if_a_single_needle_hit_` | [`32oyM8eII54`](https://www.youtube.com/shorts/32oyM8eII54) | **PUBLIC_LIVE** | `2026-12-12T02:00:00+07:00` | 29.96s / 34.31 MB | 681 views / 6 likes | What If a Needle Hit Earth at Light Speed? |
+| 13 | `batch_32_what_if_a_single_needle_hit_` | [`32oyM8eII54`](https://www.youtube.com/shorts/32oyM8eII54) | **PUBLIC_LIVE** | `2026-12-12T02:00:00+07:00` | 29.96s / 34.31 MB | 680 views / 6 likes | What If a Needle Hit Earth at Light Speed? |
 | 14 | `batch_33_what_if_a_needle_hit_earth_a` | [`G4KtQb-wqJU`](https://www.youtube.com/shorts/G4KtQb-wqJU) | **PUBLIC_LIVE** | `2026-12-12T19:00:00+07:00` | 34.28s / 20.66 MB | 153 views / 0 likes | What If A Needle Hit Earth At 99.99% The Speed Of Light? |
-| 15 | `batch_36_what_if_a_grain_of_sand_hit_` | [`PPFngkiY_YA`](https://www.youtube.com/shorts/PPFngkiY_YA) | **PUBLIC_LIVE** | `2026-12-13T02:00:00+07:00` | 28.55s / 41.61 MB | 1103 views / 6 likes | What If a Grain of Sand Hit Earth at Light Speed? |
-| 16 | `batch_37_what_if_a_sewing_needle_hit_` | [`RPCMWpP3OyE`](https://www.youtube.com/shorts/RPCMWpP3OyE) | **PUBLIC_LIVE** | `2026-12-13T19:00:00+07:00` | 30.87s / 42.21 MB | 758 views / 9 likes | What If A Needle Hit Earth At Light Speed? |
-| 17 | `batch_37_what_if_a_needle_hit_earth_a` | [`yCivqAh4vW8`](https://www.youtube.com/shorts/yCivqAh4vW8) | **PUBLIC_LIVE** | `2026-12-14T02:00:00+07:00` | 33.96s / 37.51 MB | 831 views / 6 likes | What If a Light-Speed Needle Hit Earth? |
-| 18 | `batch_39_what_if_the_mariana_trench_e` | [`9CSMUKjAigI`](https://www.youtube.com/shorts/9CSMUKjAigI) | **SCHEDULED_ON_YOUTUBE** | `2026-12-14T19:00:00+07:00` | 28.51s / 27.3 MB | 0 views / 0 likes | What If The Mariana Trench Drained Into Earth's Core? |
-| 19 | `hist_01_cleopatra_real_face` | [`ooum-w2AnM0`](https://www.youtube.com/shorts/ooum-w2AnM0) | **SCHEDULED_ON_YOUTUBE** | `2026-12-15T02:00:00+07:00` | 29.33s / 34.38 MB | 0 views / 0 likes | What Cleopatra REALLY Looked Like: Coin Proof |
+| 15 | `batch_36_what_if_a_grain_of_sand_hit_` | [`PPFngkiY_YA`](https://www.youtube.com/shorts/PPFngkiY_YA) | **PUBLIC_LIVE** | `2026-12-13T02:00:00+07:00` | 28.55s / 41.61 MB | 1217 views / 6 likes | What If a Grain of Sand Hit Earth at Light Speed? |
+| 16 | `batch_37_what_if_a_sewing_needle_hit_` | [`RPCMWpP3OyE`](https://www.youtube.com/shorts/RPCMWpP3OyE) | **PUBLIC_LIVE** | `2026-12-13T19:00:00+07:00` | 30.87s / 42.21 MB | 845 views / 9 likes | What If A Needle Hit Earth At Light Speed? |
+| 17 | `batch_37_what_if_a_needle_hit_earth_a` | [`yCivqAh4vW8`](https://www.youtube.com/shorts/yCivqAh4vW8) | **PUBLIC_LIVE** | `2026-12-14T02:00:00+07:00` | 33.96s / 37.51 MB | 932 views / 6 likes | What If a Light-Speed Needle Hit Earth? |
+| 18 | `batch_39_what_if_the_mariana_trench_e` | [`9CSMUKjAigI`](https://www.youtube.com/shorts/9CSMUKjAigI) | **PUBLIC_LIVE** | `2026-12-14T19:00:00+07:00` | 28.51s / 27.3 MB | 1003 views / 5 likes | What If The Mariana Trench Drained Into Earth's Core? |
+| 19 | `hist_01_cleopatra_real_face` | [`ooum-w2AnM0`](https://www.youtube.com/shorts/ooum-w2AnM0) | **PUBLIC_LIVE** | `2026-12-15T02:00:00+07:00` | 29.33s / 34.38 MB | 139 views / 0 likes | What Cleopatra REALLY Looked Like: Coin Proof |
 | 20 | `sci_26_carrington_solar_superflare` | [`r7MfPFG2WKE`](https://www.youtube.com/shorts/r7MfPFG2WKE) | **SCHEDULED_ON_YOUTUBE** | `2026-12-15T19:00:00+07:00` | 32.35s / 34.48 MB | 0 views / 0 likes | What If A Carrington Solar Superflare Hit Earth Today? |
 | 21 | `hist_02_tutankhamun_ct_scan` | [`dB3NZ_j1WzE`](https://www.youtube.com/shorts/dB3NZ_j1WzE) | **SCHEDULED_ON_YOUTUBE** | `2026-12-16T02:00:00+07:00` | 24.9s / 37.3 MB | 0 views / 0 likes | King Tut's Face: Golden Mask vs. 2005 CT-Scan |
 | 22 | `sci_27_mars_replaces_moon` | [`R7CwCy92_Hw`](https://www.youtube.com/shorts/R7CwCy92_Hw) | **SCHEDULED_ON_YOUTUBE** | `2026-12-16T19:00:00+07:00` | 27.81s / 26.3 MB | 0 views / 0 likes | What If Mars Replaced Our Moon Tonight? |

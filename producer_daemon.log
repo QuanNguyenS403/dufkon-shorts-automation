@@ -616,3 +616,15 @@
 [2026-12-16 04:02:46] 📊 [STATUS] Current Buffer: 37 scheduled Shorts | Target Date: 2027-01-31 | Unbooked slots through 2027-01-31: 56 (Latest: 2027-01-04T02:00:00+07:00).
 [2026-12-16 04:02:46] 🚀 Producing & immediately scheduling 5 Short(s) in this cycle (niche_mode=dufkon_space_lab, deficit=56)...
 [2026-12-16 04:08:28] ⏸️ [YouTube Daily Limit] Deferring spacelab_81_would_a_candle_burn_inside_a (rendered video kept pending) and stopping uploads for today: YouTube daily upload/quota limit reached (HTTP 400): <HttpError 400 when requesting None returned "The user has exceeded the number of videos they may upload.". Details: "[{'message': 'The user has exceeded the number of videos they may upload.', 'domain': 'youtube.video', 'reason': 'uploadLimitExceeded'}]">
+[2026-12-16 00:00:17] â¸ï¸ [YouTube Daily Limit Cooldown] Skipping uploads until 2026-12-16T02:35:39.421382+07:00.
+[2026-12-16 02:00:14] â¸ï¸ [YouTube Daily Limit Cooldown] Skipping uploads until 2026-12-16T02:35:39.421382+07:00.
+[2026-12-16 06:18:50] â¸ï¸ [YouTube Daily Limit] Sweep paused until next window (pending MP4 kept): YouTube daily upload/quota limit reached (HTTP 400): <HttpError 400 when requesting None returned "The user has exceeded the number of videos they may upload.". Details: "[{'message': 'The user has exceeded the number of videos they may upload.', 'domain': 'youtube.video', 'reason': 'uploadLimitExceeded'}]">
+[2026-12-16 06:23:57] â¸ï¸ [YouTube Daily Limit Cooldown] Skipping uploads until 2026-12-16T12:18:50.753526+07:00.
+[2026-12-16 11:59:31] â¸ï¸ [YouTube Daily Limit Cooldown] Skipping uploads until 2026-12-16T12:18:50.753526+07:00.
+[2026-12-16 12:04:51] â¸ï¸ [YouTube Daily Limit Cooldown] Skipping uploads until 2026-12-16T12:18:50.753526+07:00.
+[2026-12-16 14:01:00] â¸ï¸ [YouTube Daily Limit] Sweep paused until next window (pending MP4 kept): YouTube daily upload/quota limit reached (HTTP 400): <HttpError 400 when requesting None returned "The user has exceeded the number of videos they may upload.". Details: "[{'message': 'The user has exceeded the number of videos they may upload.', 'domain': 'youtube.video', 'reason': 'uploadLimitExceeded'}]">
+[2026-12-16 16:00:10] â¸ï¸ [YouTube Daily Limit Cooldown] Skipping uploads until 2026-12-16T20:01:00.247525+07:00.
+[2026-12-16 18:16:36] â¸ï¸ [YouTube Daily Limit Cooldown] Skipping uploads until 2026-12-16T20:01:00.247525+07:00.
+[2026-12-16 18:21:40] â¸ï¸ [YouTube Daily Limit Cooldown] Skipping uploads until 2026-12-16T20:01:00.247525+07:00.
+[2026-12-16 19:06:45] 📊 [STATUS] Current Buffer: 37/28 scheduled Shorts (2 slots/day: 02:00, 19:00 | Latest: 2027-01-04T19:00:00+07:00).
+[2026-12-16 19:06:45] ✨ Buffer is fully stocked (37 >= 28 slots / 14 days). Syncing ledger...

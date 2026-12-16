@@ -366,6 +366,15 @@ def evaluate_job_spec(
     if word_count < 45 or word_count > 140:
         fmt_score = max(0, fmt_score - 5)
         reasons.append(f"Word count {word_count} outside target 45-140 range.")
+    resolved_layout = str(job.get("resolved_presenter_layout") or job.get("presenter_layout") or "fullscreen").lower()
+    has_unsynced_presenter = resolved_layout in ("split", "hybrid") or any(
+        bool(s.get("show_presenter", False)) for s in scenes
+    )
+    if has_unsynced_presenter:
+        fmt_score = 0
+        reasons.append(
+            "Unsynced presenter layout ('split'/'hybrid' or show_presenter=true) is blocked to prevent lip-sync mismatch."
+        )
 
     # 5. Compliance & Technical Media (15 pts)
     tech_score = 15
@@ -392,9 +401,16 @@ def evaluate_job_spec(
         else:
             try:
                 info = probe_video(video_path)
-                if info.height < info.width:
+                if info.width != 1080 or info.height != 1920:
                     tech_score = 0
-                    reasons.append(f"Video is not vertical ({info.width}x{info.height}).")
+                    reasons.append(f"Video resolution {info.width}x{info.height} != exact 1080x1920 Shorts standard.")
+                if info.sample_aspect_ratio not in ("1:1", "1", "0:1", "") or (
+                    info.display_aspect_ratio and info.display_aspect_ratio not in ("9:16", "0:1")
+                ):
+                    tech_score = 0
+                    reasons.append(
+                        f"Invalid aspect ratio (SAR={info.sample_aspect_ratio}, DAR={info.display_aspect_ratio}); expected SAR=1:1, DAR=9:16."
+                    )
                 if info.duration > 60.5 or info.duration < 10.0:
                     tech_score = max(0, tech_score - 10)
                     reasons.append(f"Duration {info.duration:.2f}s outside 10-60s Shorts window.")

@@ -1,0 +1,9 @@
+{
+  "job_id": "spacelab_82_would_a_magnet_attract_dust_",
+  "decision": "PASS",
+  "score": 100,
+  "reasons": [],
+  "script_hash": "daef1e5d644672b5b66aed261de033c59cdeab379b0c0de0188cddb8b104af01",
+  "render_hash": "6776bdd1ce097f3e8ab783f88c95ef2dcb3deb5aaa30fd2decc0bf1a790571ad",
+  "fallback_detected": false
+}

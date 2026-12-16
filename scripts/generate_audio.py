@@ -270,6 +270,15 @@ def resolve_job_presenter_plan(
     job = json.loads(job_path.read_text(encoding="utf-8"))
     scenes = job.get("scenes", [])
 
+    if not prod.get("allow_unsynced_presenter", False):
+        for s in scenes:
+            s["show_presenter"] = False
+        job["presenter_layout"] = "fullscreen"
+        job["resolved_presenter_layout"] = "fullscreen"
+        job["presenter_pair"] = "none"
+        job_path.write_text(json.dumps(job, indent=2, ensure_ascii=False), encoding="utf-8")
+        return {"layout": "fullscreen", "pair": "none", "scene_flags": [False] * len(scenes)}
+
     if not has_presenter_assets():
         for s in scenes:
             s["show_presenter"] = False
@@ -344,10 +353,10 @@ ScaledBorderAndShadow: yes
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: HookSplit,Arial Black,78,&H00FFFFFF,&H0000E5FF,&H00000000,&HB0000000,-1,0,0,0,100,100,1,0,1,7,3,2,65,65,665,1
-Style: DefaultSplit,Arial Black,70,&H00FFFFFF,&H0000E5FF,&H00000000,&HB0000000,-1,0,0,0,100,100,1,0,1,6,3,2,65,65,665,1
-Style: HookFull,Arial Black,78,&H00FFFFFF,&H0000E5FF,&H00000000,&HB0000000,-1,0,0,0,100,100,1,0,1,7,3,2,65,65,430,1
-Style: DefaultFull,Arial Black,70,&H00FFFFFF,&H0000E5FF,&H00000000,&HB0000000,-1,0,0,0,100,100,1,0,1,6,3,2,65,65,430,1
+Style: HookSplit,Arial Black,68,&H00FFFFFF,&H0000E5FF,&H00000000,&HB0000000,-1,0,0,0,100,100,1,0,1,6,3,2,60,165,680,1
+Style: DefaultSplit,Arial Black,62,&H00FFFFFF,&H0000E5FF,&H00000000,&HB0000000,-1,0,0,0,100,100,1,0,1,5,3,2,60,165,680,1
+Style: HookFull,Arial Black,68,&H00FFFFFF,&H0000E5FF,&H00000000,&HB0000000,-1,0,0,0,100,100,1,0,1,6,3,2,60,165,500,1
+Style: DefaultFull,Arial Black,62,&H00FFFFFF,&H0000E5FF,&H00000000,&HB0000000,-1,0,0,0,100,100,1,0,1,5,3,2,60,165,500,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text

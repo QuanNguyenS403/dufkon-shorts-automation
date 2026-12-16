@@ -30,10 +30,12 @@ class VideoInfo:
     duration: float
     video_codec: str
     has_audio: bool
+    sample_aspect_ratio: str = "1:1"
+    display_aspect_ratio: str = "9:16"
 
 
 def probe_video(input_path: Path) -> VideoInfo:
-    """Inspect video stream dimensions, duration, and audio presence via ffprobe."""
+    """Inspect video stream dimensions, aspect ratios, duration, and audio presence via ffprobe."""
     if not input_path.exists():
         raise FileNotFoundError(f"Input video not found: {input_path}")
 
@@ -42,7 +44,7 @@ def probe_video(input_path: Path) -> VideoInfo:
         "-v",
         "error",
         "-show_entries",
-        "stream=codec_type,codec_name,width,height:format=duration",
+        "stream=codec_type,codec_name,width,height,sample_aspect_ratio,display_aspect_ratio:format=duration",
         "-of",
         "json",
         str(input_path),
@@ -63,6 +65,8 @@ def probe_video(input_path: Path) -> VideoInfo:
         duration=duration,
         video_codec=str(video_stream.get("codec_name", "")),
         has_audio=has_audio,
+        sample_aspect_ratio=str(video_stream.get("sample_aspect_ratio", "1:1")),
+        display_aspect_ratio=str(video_stream.get("display_aspect_ratio", "9:16")),
     )
 
 

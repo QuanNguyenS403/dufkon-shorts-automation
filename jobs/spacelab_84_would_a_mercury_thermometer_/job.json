@@ -1,0 +1,87 @@
+{
+  "id": "spacelab_84_would_a_mercury_thermometer_",
+  "niche": "dufkon_space_lab",
+  "language": "en",
+  "category_id": "28",
+  "contains_synthetic_media": true,
+  "voice": "en-US-AndrewMultilingualNeural",
+  "voices": {
+    "host": "en-US-AndrewMultilingualNeural",
+    "guest": "en-US-AvaMultilingualNeural"
+  },
+  "voice_rate": "+6%",
+  "character_setting_bible": "Cinematic 8k sci-fi laboratory style, dark slate backdrop, vibrant cyan and amber rim lighting, hyper-realistic macro textures, sharp focus, consistent atmospheric haze, no text, no watermark",
+  "title": "Would a Mercury Thermometer Freeze on Titan?",
+  "description": "Will a standard mercury thermometer shatter or freeze solid on Saturn's moon Titan? Watch to discover the chilling thermodynamic truth on this episode of Dufkon Space Lab. (AI-assisted scientific simulation where noted) #Shorts #DufkonSpaceLab #SpaceScience",
+  "tags": [
+    "Titan moon",
+    "mercury thermometer",
+    "Saturn moon",
+    "space science",
+    "cryogenic physics",
+    "liquid methane",
+    "Dufkon Space Lab"
+  ],
+  "story_mode": "type_a_predict",
+  "prop_object": "glass mercury thermometer",
+  "next_episode_hook": "What happens to a steel crowbar in the absolute zero vacuum of deep space?",
+  "scenes": [
+    {
+      "index": 1,
+      "speaker": "host",
+      "clip_file": "clips/scene_01.mp4",
+      "narration": "Would a standard mercury thermometer freeze solid if you dropped it on Saturn's moon Titan?",
+      "flow_prompt": "Extreme macro close-up of a classic glass mercury thermometer resting against an icy extraterrestrial pebble under cold orange haze, hyper-realistic, 8k resolution, cinematic rim lighting, no text, no watermark",
+      "stock_query": "mercury thermometer close up",
+      "source_citation": "NASA Cassini Huygens Mission Thermal Profiles",
+      "transition": "auto",
+      "show_presenter": false
+    },
+    {
+      "index": 2,
+      "speaker": "guest",
+      "clip_file": "clips/scene_02.mp4",
+      "narration": "On Earth, mercury freezes at minus thirty-eight degrees Fahrenheit. But Titan sits at a chilling minus two hundred and ninety degrees.",
+      "flow_prompt": "Volumetric data visualization of Titan atmospheric temperature gradient dropping from upper stratosphere to surface, glowing cryogenic blue and orange, sharp focus, no text, no watermark",
+      "stock_query": "Titan atmosphere NASA",
+      "source_citation": "CRC Handbook of Chemistry and Physics",
+      "transition": "smoothleft",
+      "show_presenter": false
+    },
+    {
+      "index": 3,
+      "speaker": "host",
+      "clip_file": "clips/scene_03.mp4",
+      "narration": "Before you guess it shatters, let us check the digital gauge reading from our simulated Titan surface chamber.",
+      "flow_prompt": "Futuristic cryogenic test chamber gauge needle plunging past negative two hundred degrees with glowing frost crystals forming on glass, cinematic lighting, no text, no watermark",
+      "stock_query": "cryogenic chamber gauge frost",
+      "source_citation": "NASA Planetary Data System",
+      "transition": "zoomin",
+      "show_presenter": false
+    },
+    {
+      "index": 4,
+      "speaker": "guest",
+      "clip_file": "clips/scene_04.mp4",
+      "narration": "It locks solid instantly. Elemental mercury turns into a rigid metal crystal long before reaching Titan's frigid surface.",
+      "flow_prompt": "Macro cross-section visualization of mercury atoms locking into a solid crystalline lattice structure under extreme cold, glowing cyan particles, no text, no watermark",
+      "stock_query": "mercury crystal structure frozen",
+      "source_citation": "Thermodynamics of Solid Mercury at Cryogenic Temperatures",
+      "transition": "dissolve",
+      "show_presenter": false
+    },
+    {
+      "index": 5,
+      "speaker": "host",
+      "clip_file": "clips/scene_05.mp4",
+      "narration": "Mercury is completely useless out there. Subscribe now and find out what happens to a steel crowbar in deep space vacuum next!",
+      "flow_prompt": "Cinematic wide shot of the dark frigid surface of Titan with distant Saturn rings glowing in a hazy orange sky, hyper-detailed, no text, no watermark",
+      "stock_query": "Titan surface Saturn view",
+      "source_citation": "Huygens Surface Science Package Data",
+      "transition": "circleopen",
+      "show_presenter": false
+    }
+  ],
+  "resolved_presenter_layout": "fullscreen",
+  "presenter_pair": "natural_studio"
+}

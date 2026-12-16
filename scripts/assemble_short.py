@@ -32,6 +32,9 @@ from youtube_auth import load_policy  # noqa: E402
 
 TARGET_WIDTH = 1080
 TARGET_HEIGHT = 1920
+SAFE_BOX_WIDTH = 900
+SAFE_BOX_HEIGHT = 1080
+SAFE_BOX_TOP_Y = 220
 SPLIT_TOP_HEIGHT = 1220
 SPLIT_BOT_HEIGHT = 700
 TARGET_FPS = 30
@@ -149,6 +152,56 @@ def detect_leading_black_offset(
     return 0.0
 
 
+def _probe_media_dimensions(src_media: Path) -> tuple[int, int]:
+    """Return (width, height) for either image or video media."""
+    if src_media.suffix.lower() in IMAGE_EXTS:
+        try:
+            from PIL import Image, ImageOps
+
+            with Image.open(src_media) as img:
+                img = ImageOps.exif_transpose(img)
+                return img.size
+        except Exception:
+            pass
+    info = probe_video(src_media)
+    return info.width, info.height
+
+
+def _build_safe_zone_vf(
+    src_w: int,
+    src_h: int,
+    target_w: int,
+    target_h: int,
+    sharpen_cas: float,
+) -> str:
+    """Build FFmpeg video filter that preserves full framing inside YouTube Shorts safe zones."""
+    cas_filter = f"cas={sharpen_cas:.2f}," if sharpen_cas > 0 else ""
+    src_ar = (src_w / src_h) if src_h > 0 else (target_w / target_h)
+    target_ar = target_w / target_h
+
+    # Already near-native 9:16 portrait: fill cleanly without destructive 1.14x zoom crop
+    if abs(src_ar - target_ar) <= 0.06:
+        return (
+            f"scale={target_w}:{target_h}:force_original_aspect_ratio=increase:flags=lanczos+accurate_rnd+full_chroma_int,"
+            f"crop={target_w}:{target_h},fps={TARGET_FPS},"
+            f"eq=contrast=1.05:saturation=1.08:brightness=0.01,{cas_filter}setsar=1,setdar=9/16,format=yuv420p"
+        )
+
+    # Non-9:16 (16:9, 4:3, 1:1, 2:3, etc.): dual-layer blurred backdrop + uncropped safe-zone fit
+    safe_w = min(SAFE_BOX_WIDTH, int(round(target_w * 0.8333)))
+    safe_h = min(SAFE_BOX_HEIGHT, int(round(target_h * 0.5625)))
+    safe_y = int(round(target_h * (SAFE_BOX_TOP_Y / TARGET_HEIGHT)))
+    return (
+        f"split=2[bg][fg];"
+        f"[bg]scale={target_w}:{target_h}:force_original_aspect_ratio=increase:flags=lanczos,"
+        f"crop={target_w}:{target_h},gblur=sigma=28,eq=brightness=-0.18:saturation=0.80[bg_out];"
+        f"[fg]scale={safe_w}:{safe_h}:force_original_aspect_ratio=decrease:flags=lanczos+accurate_rnd+full_chroma_int,"
+        f"eq=contrast=1.05:saturation=1.08:brightness=0.01,{cas_filter}setsar=1[fg_out];"
+        f"[bg_out][fg_out]overlay=x=(W-w)/2:y={safe_y}+({safe_h}-h)/2,"
+        f"fps={TARGET_FPS},setsar=1,setdar=9/16,format=yuv420p"
+    )
+
+
 def normalize_scene_clip(
     src_media: Path,
     dst_clip: Path,
@@ -158,25 +211,20 @@ def normalize_scene_clip(
     target_h: int = TARGET_HEIGHT,
     sharpen_cas: float = 0.45,
 ) -> None:
-    """Convert video or image to sharp 30fps MP4 with exact dimensions, duration, and clarity."""
+    """Convert video or image to sharp 30fps MP4 with exact dimensions, duration, and Shorts safe framing."""
     dst_clip.parent.mkdir(parents=True, exist_ok=True)
     is_image = src_media.suffix.lower() in IMAGE_EXTS
-    cas_filter = f"cas={sharpen_cas:.2f}," if sharpen_cas > 0 else ""
 
     if is_image:
-        frames = max(1, int(round(target_duration * TARGET_FPS)))
-        vf = (
-            f"scale={target_w * 2}:{target_h * 2}:force_original_aspect_ratio=increase:flags=lanczos,"
-            f"crop={target_w * 2}:{target_h * 2},"
-            f"zoompan=z='min(zoom+0.0012,1.14)':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':"
-            f"d={frames}:s={target_w}x{target_h}:fps={TARGET_FPS},"
-            f"eq=contrast=1.05:saturation=1.08:brightness=0.01,{cas_filter}setsar=1,format=yuv420p"
-        )
+        src_w, src_h = _probe_media_dimensions(src_media)
+        vf = _build_safe_zone_vf(src_w, src_h, target_w, target_h, sharpen_cas)
         cmd = [
             "ffmpeg",
             "-y",
             "-loop",
             "1",
+            "-framerate",
+            str(TARGET_FPS),
             "-i",
             str(src_media),
             "-t",
@@ -215,11 +263,7 @@ def normalize_scene_clip(
         cmd.extend(["-ss", f"{offset:.3f}"])
     cmd.extend(["-i", str(src_media), "-t", f"{target_duration:.3f}"])
 
-    vf = (
-        f"scale={target_w}:{target_h}:force_original_aspect_ratio=increase:flags=lanczos+accurate_rnd+full_chroma_int,"
-        f"crop={target_w}:{target_h},fps={TARGET_FPS},"
-        f"eq=contrast=1.05:saturation=1.08:brightness=0.01,{cas_filter}setsar=1,format=yuv420p"
-    )
+    vf = _build_safe_zone_vf(info.width, info.height, target_w, target_h, sharpen_cas)
     cmd.extend(
         [
             "-vf",

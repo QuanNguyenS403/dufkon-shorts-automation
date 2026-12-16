@@ -1,10 +1,10 @@
 # BẢNG ĐỐI CHIẾU SẢN XUẤT & LỊCH ĐĂNG YOUTUBE SHORTS (Dufkon)
 
-- **Cập nhật lần cuối:** `2026-12-16T20:26:02.795080+07:00`
+- **Cập nhật lần cuối:** `2026-12-16T20:53:42.382253+07:00`
 - **Kênh YouTube:** `Dufkon` (`UCVEH1Fr34ceSw4FY27i656A`)
 - **Khung giờ đăng cố định:** `02:00, 19:00` hàng ngày (`2 video/ngày`, Múi giờ `+07:00`)
-- **Tổng số Job đã tạo:** `85` | **Đã Render MP4:** `85` | **Đã Upload & Lên lịch:** `85`
-- **Số video đã Công khai (Public):** `46` | **Quỹ dự trữ đã hẹn giờ:** `39 video (19.5 ngày)`
+- **Tổng số Job đã tạo:** `87` | **Đã Render MP4:** `87` | **Đã Upload & Lên lịch:** `87`
+- **Số video đã Công khai (Public):** `46` | **Quỹ dự trữ đã hẹn giờ:** `41 video (20.5 ngày)`
 - **Số video bỏ sót chưa lên lịch (Orphans):** `0` (Không có - 0% bỏ sót)
 
 | STT | Mã Job (`job_id`) | Video ID | Trạng thái YouTube | Lịch phát sóng (`+07:00`) | Thời lượng / Size | Views / Likes | Tiêu đề |
@@ -54,7 +54,7 @@
 | 43 | `hist_01_cleopatra_real_face` | [`ooum-w2AnM0`](https://www.youtube.com/shorts/ooum-w2AnM0) | **PUBLIC_LIVE** | `2026-12-15T02:00:00+07:00` | 29.33s / 34.38 MB | 146 views / 0 likes | What Cleopatra REALLY Looked Like: Coin Proof |
 | 44 | `sci_26_carrington_solar_superflare` | [`r7MfPFG2WKE`](https://www.youtube.com/shorts/r7MfPFG2WKE) | **PUBLIC_LIVE** | `2026-12-15T19:00:00+07:00` | 32.35s / 34.48 MB | 68 views / 0 likes | What If A Carrington Solar Superflare Hit Earth Today? |
 | 45 | `hist_02_tutankhamun_ct_scan` | [`dB3NZ_j1WzE`](https://www.youtube.com/shorts/dB3NZ_j1WzE) | **PUBLIC_LIVE** | `2026-12-16T02:00:00+07:00` | 24.9s / 37.3 MB | 893 views / 16 likes | King Tut's Face: Golden Mask vs. 2005 CT-Scan |
-| 46 | `sci_27_mars_replaces_moon` | [`R7CwCy92_Hw`](https://www.youtube.com/shorts/R7CwCy92_Hw) | **PUBLIC_LIVE** | `2026-12-16T19:00:00+07:00` | 27.81s / 26.3 MB | 302 views / 2 likes | What If Mars Replaced Our Moon Tonight? |
+| 46 | `sci_27_mars_replaces_moon` | [`R7CwCy92_Hw`](https://www.youtube.com/shorts/R7CwCy92_Hw) | **PUBLIC_LIVE** | `2026-12-16T19:00:00+07:00` | 27.81s / 26.3 MB | 348 views / 3 likes | What If Mars Replaced Our Moon Tonight? |
 | 47 | `hist_03_polychrome_greek_statues` | [`y4VRB10lSJs`](https://www.youtube.com/shorts/y4VRB10lSJs) | **SCHEDULED_ON_YOUTUBE** | `2026-12-17T02:00:00+07:00` | 29.83s / 51.72 MB | 0 views / 0 likes | The Lie About White Marble Statues They Taught You |
 | 48 | `sci_28_pure_oxygen_atmosphere` | [`T01Wx0I2tDg`](https://www.youtube.com/shorts/T01Wx0I2tDg) | **SCHEDULED_ON_YOUTUBE** | `2026-12-17T19:00:00+07:00` | 32.97s / 49.02 MB | 0 views / 0 likes | What If Earth's Air Turned To 100% Pure Oxygen? |
 | 49 | `hist_04_greek_gods_anthropology` | [`NvOZckvTlN4`](https://www.youtube.com/shorts/NvOZckvTlN4) | **SCHEDULED_ON_YOUTUBE** | `2026-12-18T02:00:00+07:00` | 31.44s / 46.16 MB | 0 views / 0 likes | What Ancient Greek Gods REALLY Looked Like |
@@ -94,3 +94,5 @@
 | 83 | `spacelab_b5_venus_pressure_gauge` | [`rokLJF6KGAQ`](https://www.youtube.com/shorts/rokLJF6KGAQ) | **SCHEDULED_ON_YOUTUBE** | `2027-01-04T02:00:00+07:00` | 32.36s / 25.0 MB | 0 views / 0 likes | What Does a Pressure Gauge Read on Venus? |
 | 84 | `spacelab_b6_moon_tracks` | [`m2KFiyzdAjQ`](https://www.youtube.com/shorts/m2KFiyzdAjQ) | **SCHEDULED_ON_YOUTUBE** | `2027-01-04T19:00:00+07:00` | 28.6s / 23.51 MB | 0 views / 0 likes | What Left These Tracks on the Moon? |
 | 85 | `spacelab_82_would_a_magnet_attract_dust_` | [`PTOEn-5Rons`](https://www.youtube.com/shorts/PTOEn-5Rons) | **SCHEDULED_ON_YOUTUBE** | `2027-01-05T02:00:00+07:00` | 32.5s / 28.23 MB | 0 views / 0 likes | Would a Magnet Attract Dust on Mars? |
+| 86 | `spacelab_83_would_a_helium_balloon_float` | [`OVUX_WkNdqw`](https://www.youtube.com/shorts/OVUX_WkNdqw) | **SCHEDULED_ON_YOUTUBE** | `2027-01-05T19:00:00+07:00` | 34.93s / 31.65 MB | 0 views / 0 likes | Would a Helium Balloon Float on Titan? |
+| 87 | `spacelab_84_would_a_mercury_thermometer_` | [`jg0JIY53UDE`](https://www.youtube.com/shorts/jg0JIY53UDE) | **SCHEDULED_ON_YOUTUBE** | `2027-01-06T02:00:00+07:00` | 34.97s / 34.98 MB | 0 views / 0 likes | Would a Mercury Thermometer Freeze on Titan? |

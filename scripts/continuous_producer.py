@@ -704,7 +704,7 @@ def produce_and_schedule_single_job(
     # 4. Assembly & Video Rendering
     final_mp4 = OUTPUT_DIR / f"{job_id}_shorts.mp4"
     if not final_mp4.exists():
-        print(f"[Step 4/5] Assembling 1080x1920 Short (Lanczos + CAS 0.45 + Split-Screen Presenters)...")
+        print(f"[Step 4/5] Assembling 1080x1920 Short (Shorts Safe-Zone Framing + Fullscreen Evidence)...")
         final_mp4 = assemble_short(job_path, bgm_path=bgm_path)
     else:
         print(f"[Step 4/5] Master Short video already rendered: {final_mp4}")

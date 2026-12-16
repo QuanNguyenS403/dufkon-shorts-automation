@@ -28,10 +28,11 @@
     "loudness_lufs": -14.0,
     "caption_style": "viral_highlight",
     "presenter_layout": "fullscreen",
+    "allow_unsynced_presenter": false,
     "presenter_random_weights": {
-      "fullscreen": 0.40,
-      "hybrid": 0.40,
-      "split": 0.20
+      "fullscreen": 1.0,
+      "hybrid": 0.0,
+      "split": 0.0
     },
     "video_crf": 15,
     "video_preset": "slow",

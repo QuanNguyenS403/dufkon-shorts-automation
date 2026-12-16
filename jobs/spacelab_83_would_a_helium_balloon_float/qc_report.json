@@ -1,0 +1,9 @@
+{
+  "job_id": "spacelab_83_would_a_helium_balloon_float",
+  "decision": "PASS",
+  "score": 100,
+  "reasons": [],
+  "script_hash": "af798e14d5e9b951bfee5fbebc463623f82b17dce01a370dd1c494d829431093",
+  "render_hash": "1adeece3ba8ef5e4fe94acf89ddf913e8c75a1759e36fbfc26ec128e98df041e",
+  "fallback_detected": false
+}

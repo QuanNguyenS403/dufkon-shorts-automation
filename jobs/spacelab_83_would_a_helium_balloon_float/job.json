@@ -1,0 +1,88 @@
+{
+  "id": "spacelab_83_would_a_helium_balloon_float",
+  "niche": "dufkon_space_lab",
+  "language": "en",
+  "category_id": "28",
+  "contains_synthetic_media": true,
+  "voice": "en-US-AndrewMultilingualNeural",
+  "voices": {
+    "host": "en-US-AndrewMultilingualNeural",
+    "guest": "en-US-AvaMultilingualNeural"
+  },
+  "voice_rate": "+6%",
+  "character_setting_bible": "Cinematic laboratory aesthetic with dark obsidian surfaces, subtle blue neon rim lighting, high-contrast hyper-realistic CGI, photorealistic textures, no text, no watermark",
+  "title": "Would a Helium Balloon Float on Titan?",
+  "description": "If you released a standard party balloon filled with helium on Saturn's moon Titan, would it soar into the orange nitrogen sky or drop like a lead weight? Watch to find out how alien atmospheric physics completely upends our everyday intuition. Don't miss our next test on liquid methane buoyancy! (AI-assisted scientific simulation where noted) #Shorts #DufkonSpaceLab #SpaceScience",
+  "tags": [
+    "Titan moon",
+    "helium balloon",
+    "space science",
+    "astronomy",
+    "Saturn moons",
+    "atmospheric physics",
+    "NASA Huygens",
+    "science experiment"
+  ],
+  "story_mode": "type_a_predict",
+  "prop_object": "helium balloon",
+  "next_episode_hook": "Testing buoyancy and lift in liquid methane lakes on Titan",
+  "scenes": [
+    {
+      "index": 1,
+      "speaker": "host",
+      "clip_file": "clips/scene_01.mp4",
+      "narration": "If you let go of a helium balloon on Titan, does it float upward or sink straight down?",
+      "flow_prompt": "Hyper-realistic CGI view of a vibrant red helium balloon floating outdoors under a dense hazy orange nitrogen sky on Titan, dramatic rim lighting, cinematic 8k, no text, no watermark",
+      "stock_query": "Titan atmosphere orange haze",
+      "source_citation": "NASA Huygens atmospheric density profile",
+      "transition": "auto",
+      "show_presenter": false
+    },
+    {
+      "index": 2,
+      "speaker": "guest",
+      "clip_file": "clips/scene_02.mp4",
+      "narration": "On Earth, helium is way lighter than air. But Titan's heavy nitrogen atmosphere packs a massive surface pressure of one point five psi.",
+      "flow_prompt": "Detailed cross-section 3D diagram showing atmospheric pressure comparisons between Earth and Titan, glowing scientific gauges, sharp focus, no text, no watermark",
+      "stock_query": "planetary atmosphere pressure diagram",
+      "source_citation": "Cassini-Huygens Mission Data",
+      "transition": "smoothleft",
+      "show_presenter": false
+    },
+    {
+      "index": 3,
+      "speaker": "host",
+      "clip_file": "clips/scene_03.mp4",
+      "narration": "Look at this sensor gauge reading! The balloon actually rises smoothly into the cold alien wind.",
+      "flow_prompt": "Close-up cinematic shot of a digital scientific gauge displaying positive lift forces in a cryogenic chamber, blue glow, no text, no watermark",
+      "stock_query": "digital pressure gauge lab",
+      "source_citation": "Fluid Dynamics in Planetary Atmospheres",
+      "transition": "zoomin",
+      "show_presenter": false
+    },
+    {
+      "index": 4,
+      "speaker": "guest",
+      "clip_file": "clips/scene_04.mp4",
+      "narration": "Because Titan is four times denser at the surface than Earth at sea level, the buoyant force easily overpowers the helium mass.",
+      "flow_prompt": "Cinematic visual simulation of molecular density gradients in a nitrogen-rich atmosphere, glowing particles colliding, 8k resolution, no text, no watermark",
+      "stock_query": "molecular density visualization",
+      "source_citation": "Ideal Gas Law and Planetary Density Calculations",
+      "transition": "dissolve",
+      "show_presenter": false
+    },
+    {
+      "index": 5,
+      "speaker": "host",
+      "clip_file": "clips/scene_05.mp4",
+      "narration": "Helium floats better on Titan than on Earth! Subscribe now to see what happens when we submerge a drone in liquid methane.",
+      "flow_prompt": "Cinematic shot of a robotic probe resting near a dark liquid methane shoreline on Titan under Saturn rings in the distance, dramatic lighting, no text, no watermark",
+      "stock_query": "Titan methane lake landscape",
+      "source_citation": "NASA Titan Lake Science Summary",
+      "transition": "circleopen",
+      "show_presenter": false
+    }
+  ],
+  "resolved_presenter_layout": "fullscreen",
+  "presenter_pair": "natural_studio"
+}

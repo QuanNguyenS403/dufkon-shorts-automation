@@ -1,0 +1,9 @@
+{
+  "job_id": "spacelab_84_would_a_mercury_thermometer_",
+  "decision": "PASS",
+  "score": 100,
+  "reasons": [],
+  "script_hash": "855061ec01fb955185e245eb16055a3e550d136f2db365cdb3477708bdc14306",
+  "render_hash": "b9e12c03f689ba4a6768a1cda0c82b5c4b8d94e276b80df0bff7edc26e04ab94",
+  "fallback_detected": false
+}

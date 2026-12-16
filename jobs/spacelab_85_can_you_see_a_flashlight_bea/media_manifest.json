@@ -1,0 +1,60 @@
+{
+  "job_id": "spacelab_85_can_you_see_a_flashlight_bea",
+  "assets": [
+    {
+      "scene_index": 1,
+      "source_provider": "nasa",
+      "source_url": "http://images-assets.nasa.gov/image/GSFC_20250702_RST_037546/GSFC_20250702_RST_037546~orig.jpg",
+      "matched_query": "flashlight dark",
+      "license_name": "NASA Public Domain (No Copyright)",
+      "commercial_allowed": true,
+      "checksum_sha256": "fe6e62b1c67a6798cb64fe725baa024136ed94f9f1e4a059528dd8cfff9daf6a",
+      "local_path": "clips/scene_01.jpg",
+      "fetched_at": "2026-12-16T19:17:25.013682+00:00"
+    },
+    {
+      "scene_index": 2,
+      "source_provider": "nasa",
+      "source_url": "http://images-assets.nasa.gov/video/GSFC_20160713_MODIS_m12302_Aerosol/GSFC_20160713_MODIS_m12302_Aerosol~small.mp4",
+      "matched_query": "atmosphere light scattering",
+      "license_name": "NASA Public Domain (No Copyright)",
+      "commercial_allowed": true,
+      "checksum_sha256": "4842ceb63d04397ddc2a207bffce2c344075eb5e9c9011cdc4ac05b2a2f5f3be",
+      "local_path": "clips/scene_02.mp4",
+      "fetched_at": "2026-12-16T19:17:27.510246+00:00"
+    },
+    {
+      "scene_index": 3,
+      "source_provider": "nasa",
+      "source_url": "http://images-assets.nasa.gov/video/GSFC_20110617_LRO_m10794_Temp/GSFC_20110617_LRO_m10794_Temp~small.mp4",
+      "matched_query": "lunar surface",
+      "license_name": "NASA Public Domain (No Copyright)",
+      "commercial_allowed": true,
+      "checksum_sha256": "38884618a4f9e176da118876a9b113fb1c8bcd276450a814b0a0072c22115d27",
+      "local_path": "clips/scene_03.mp4",
+      "fetched_at": "2026-12-16T19:17:30.025883+00:00"
+    },
+    {
+      "scene_index": 4,
+      "source_provider": "nasa",
+      "source_url": "http://images-assets.nasa.gov/image/PIA26541/PIA26541~orig.jpg",
+      "matched_query": "vacuum photon",
+      "license_name": "NASA Public Domain (No Copyright)",
+      "commercial_allowed": true,
+      "checksum_sha256": "48e4fded175f389ac44be6e90baac7313f4c9b91b789ab0a05f8fc1a18057731",
+      "local_path": "clips/scene_04.jpg",
+      "fetched_at": "2026-12-16T19:17:33.171929+00:00"
+    },
+    {
+      "scene_index": 5,
+      "source_provider": "nasa",
+      "source_url": "http://images-assets.nasa.gov/image/PIA21133/PIA21133~orig.jpg",
+      "matched_query": "laser dot on surface",
+      "license_name": "NASA Public Domain (No Copyright)",
+      "commercial_allowed": true,
+      "checksum_sha256": "f590bfc94ffe68c94a4e561799f680eafc197b0f36cc1f2358649d63af73f4b6",
+      "local_path": "clips/scene_05.jpg",
+      "fetched_at": "2026-12-16T19:17:34.305490+00:00"
+    }
+  ]
+}

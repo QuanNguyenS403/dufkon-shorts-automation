@@ -1,0 +1,88 @@
+{
+  "id": "spacelab_89_would_a_helium_balloon_sink_",
+  "niche": "dufkon_space_lab",
+  "language": "en",
+  "category_id": "28",
+  "contains_synthetic_media": true,
+  "voice": "en-US-AndrewMultilingualNeural",
+  "voices": {
+    "host": "en-US-AndrewMultilingualNeural",
+    "guest": "en-US-AvaMultilingualNeural"
+  },
+  "voice_rate": "+6%",
+  "character_setting_bible": "Cinematic sci-fi laboratory, deep blue and amber rim lighting, hyper-realistic 8k resolution, sharp focus on physical instruments and planetary phenomena.",
+  "title": "Would a Helium Balloon Sink on Jupiter?",
+  "description": "If you released a standard party balloon filled with helium on Jupiter, would it float up or sink straight down? Discover the extreme atmospheric physics behind gas giant density gradients. #Shorts #DufkonSpaceLab (AI-assisted scientific simulation where noted)",
+  "tags": [
+    "Jupiter atmosphere",
+    "helium balloon",
+    "space science",
+    "gas giants",
+    "physics experiments",
+    "NASA",
+    "Dufkon Space Lab"
+  ],
+  "story_mode": "type_a_predict",
+  "prop_object": "helium balloon",
+  "next_episode_hook": "What happens when you drop an anvil into Saturn's core?",
+  "scenes": [
+    {
+      "index": 1,
+      "speaker": "host",
+      "clip_file": "clips/scene_01.mp4",
+      "narration": "If you released a helium balloon on Jupiter, would it float into the clouds or sink?",
+      "flow_prompt": "Cinematic view of a bright party balloon hovering above the swirling turbulent storm clouds of Jupiter, no text, no watermark",
+      "stock_query": "Jupiter storm clouds",
+      "source_citation": "Jupiter atmospheric composition models, NASA JPL",
+      "transition": "auto",
+      "show_presenter": false
+    },
+    {
+      "index": 2,
+      "speaker": "guest",
+      "clip_file": "clips/scene_02.mp4",
+      "narration": "On Earth, helium is lighter than air. But Jupiter's atmosphere is mostly hydrogen, compressed to extreme densities.",
+      "flow_prompt": "Atmospheric pressure diagram of Jupiter showing molecular hydrogen layers and compression gradients, no text, no watermark",
+      "stock_query": "planet atmosphere cross section",
+      "source_citation": "Ideal gas law under extreme Jovian pressure, NASA planetary science",
+      "transition": "smoothleft",
+      "show_presenter": false
+    },
+    {
+      "index": 3,
+      "speaker": "host",
+      "clip_file": "clips/scene_03.mp4",
+      "narration": "Watch this simulation: the balloon plummets downward initially, then stops dead in its tracks.",
+      "flow_prompt": "A helium balloon plunging downward through dense amber atmospheric layers on Jupiter before halting, no text, no watermark",
+      "stock_query": "Jovian atmosphere descent",
+      "source_citation": "Galileo probe atmospheric entry data",
+      "transition": "zoomin",
+      "show_presenter": false
+    },
+    {
+      "index": 4,
+      "speaker": "guest",
+      "clip_file": "clips/scene_04.mp4",
+      "narration": "At roughly four bars of pressure, the ambient hydrogen becomes denser than the helium inside the latex shell.",
+      "flow_prompt": "Microscopic view of hydrogen molecules tightly packed around a helium balloon at high pressure, no text, no watermark",
+      "stock_query": "gas pressure molecular visualization",
+      "source_citation": "Jovian density profile at 400 kPa, NASA research",
+      "transition": "dissolve",
+      "show_presenter": false
+    },
+    {
+      "index": 5,
+      "speaker": "host",
+      "clip_file": "clips/scene_05.mp4",
+      "narration": "So it doesn't sink all the way. It floats at a permanent ceiling. Hit follow for next week's drop test.",
+      "flow_prompt": "A helium balloon stabilizing and floating neutrally inside Jupiter's dense troposphere, no text, no watermark",
+      "stock_query": "planet float equilibrium",
+      "source_citation": "Hydrostatic equilibrium in gas giant atmospheres",
+      "transition": "wipeup",
+      "show_presenter": false
+    }
+  ],
+  "presenter_layout": "fullscreen",
+  "resolved_presenter_layout": "fullscreen",
+  "presenter_pair": "none"
+}

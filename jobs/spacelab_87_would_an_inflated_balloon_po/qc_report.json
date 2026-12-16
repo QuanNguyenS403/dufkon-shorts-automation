@@ -1,0 +1,9 @@
+{
+  "job_id": "spacelab_87_would_an_inflated_balloon_po",
+  "decision": "PASS",
+  "score": 100,
+  "reasons": [],
+  "script_hash": "29754b0df4efe27acde3e9ae588f825cf2df0bda0036075b8892b11b70221128",
+  "render_hash": "5e449938e3cf496d8836abc078c8c36d76483dff41da10f2dae92008c90ac978",
+  "fallback_detected": false
+}

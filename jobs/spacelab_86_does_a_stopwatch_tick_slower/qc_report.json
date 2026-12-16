@@ -1,0 +1,9 @@
+{
+  "job_id": "spacelab_86_does_a_stopwatch_tick_slower",
+  "decision": "PASS",
+  "score": 100,
+  "reasons": [],
+  "script_hash": "b0e7a8dac64f915d64738e4dd542fbab7ed95627aee9dd79294af361c75eae11",
+  "render_hash": "5cc8ae033b19bbdb021f6d97afa0369e915a2e63078ffaaa723a78d6f53b77ce",
+  "fallback_detected": false
+}

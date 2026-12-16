@@ -1,11 +1,11 @@
 # BẢNG ĐỐI CHIẾU SẢN XUẤT & LỊCH ĐĂNG YOUTUBE SHORTS (Dufkon)
 
-- **Cập nhật lần cuối:** `2026-12-16T20:53:42.382253+07:00`
+- **Cập nhật lần cuối:** `2026-12-17T02:42:57.815918+07:00`
 - **Kênh YouTube:** `Dufkon` (`UCVEH1Fr34ceSw4FY27i656A`)
 - **Khung giờ đăng cố định:** `02:00, 19:00` hàng ngày (`2 video/ngày`, Múi giờ `+07:00`)
-- **Tổng số Job đã tạo:** `87` | **Đã Render MP4:** `87` | **Đã Upload & Lên lịch:** `87`
-- **Số video đã Công khai (Public):** `46` | **Quỹ dự trữ đã hẹn giờ:** `41 video (20.5 ngày)`
-- **Số video bỏ sót chưa lên lịch (Orphans):** `0` (Không có - 0% bỏ sót)
+- **Tổng số Job đã tạo:** `92` | **Đã Render MP4:** `92` | **Đã Upload & Lên lịch:** `91`
+- **Số video đã Công khai (Public):** `47` | **Quỹ dự trữ đã hẹn giờ:** `44 video (22.0 ngày)`
+- **Số video bỏ sót chưa lên lịch (Orphans):** `1` (spacelab_89_would_a_helium_balloon_sink_)
 
 | STT | Mã Job (`job_id`) | Video ID | Trạng thái YouTube | Lịch phát sóng (`+07:00`) | Thời lượng / Size | Views / Likes | Tiêu đề |
 | :-: | :--- | :--- | :--- | :--- | :---: | :---: | :--- |
@@ -28,9 +28,9 @@
 | 17 | `batch_15_sun_becomes_black_hole` | [`dGJyI4AWhgk`](https://www.youtube.com/shorts/dGJyI4AWhgk) | **PUBLIC_LIVE** | `2026-12-02T02:00:00+07:00` | 31.52s / 27.54 MB | 939 views / 7 likes | What Happens If You Fall Into a Black Hole? #Shorts |
 | 18 | `yt_remote_GbNgOQBAqpY` | [`GbNgOQBAqpY`](https://www.youtube.com/shorts/GbNgOQBAqpY) | **PUBLIC_LIVE** | `2026-12-02T12:00:07 (Đăng ngay)` | 30.0s / 0.0 MB | 1046 views / 6 likes | What If A 10-Meter Drain Opened At The Bottom Of The Mariana Trench? # |
 | 19 | `yt_remote_XVEujs71KWU` | [`XVEujs71KWU`](https://www.youtube.com/shorts/XVEujs71KWU) | **PUBLIC_LIVE** | `2026-12-02T19:00:02 (Đăng ngay)` | 30.0s / 0.0 MB | 462 views / 3 likes | What If A Gamma-Ray Burst Hit Earth From 1,000 Light-Years Away? #Shor |
-| 20 | `batch_16_ocean_drains_mariana` | [`qL4nBbT4iTs`](https://www.youtube.com/shorts/qL4nBbT4iTs) | **PUBLIC_LIVE** | `2026-12-03T19:00:00+07:00` | 29.43s / 34.3 MB | 43 views / 0 likes | What If A 10-Meter Drain Opened At The Bottom Of The Mariana Trench? # |
-| 21 | `batch_17_gamma_ray_burst` | [`yYs2sREt-W0`](https://www.youtube.com/shorts/yYs2sREt-W0) | **PUBLIC_LIVE** | `2026-12-04T02:00:00+07:00` | 29.66s / 23.39 MB | 186 views / 4 likes | What If A Gamma-Ray Burst Hit Earth From 1,000 Light-Years Away? #Shor |
-| 22 | `batch_18_gravity_doubles` | [`E1PLlGkpAUI`](https://www.youtube.com/shorts/E1PLlGkpAUI) | **PUBLIC_LIVE** | `2026-12-04T19:00:00+07:00` | 30.77s / 25.15 MB | 262 views / 0 likes | What If Earth's Gravity Suddenly Doubled Right Now? (Structural & Huma |
+| 20 | `batch_16_ocean_drains_mariana` | [`qL4nBbT4iTs`](https://www.youtube.com/shorts/qL4nBbT4iTs) | **PUBLIC_LIVE** | `2026-12-03T19:00:00+07:00` | 29.27s / 27.75 MB | 43 views / 0 likes | What If A 10-Meter Drain Opened At The Bottom Of The Mariana Trench? # |
+| 21 | `batch_17_gamma_ray_burst` | [`yYs2sREt-W0`](https://www.youtube.com/shorts/yYs2sREt-W0) | **PUBLIC_LIVE** | `2026-12-04T02:00:00+07:00` | 29.33s / 23.21 MB | 186 views / 4 likes | What If A Gamma-Ray Burst Hit Earth From 1,000 Light-Years Away? #Shor |
+| 22 | `batch_18_gravity_doubles` | [`E1PLlGkpAUI`](https://www.youtube.com/shorts/E1PLlGkpAUI) | **PUBLIC_LIVE** | `2026-12-04T19:00:00+07:00` | 31.0s / 24.7 MB | 262 views / 0 likes | What If Earth's Gravity Suddenly Doubled Right Now? (Structural & Huma |
 | 23 | `batch_19_venus_terraforming` | [`T5d7QMiqMqc`](https://www.youtube.com/shorts/T5d7QMiqMqc) | **PUBLIC_LIVE** | `2026-12-05T02:00:00+07:00` | 36.67s / 35.36 MB | 1102 views / 22 likes | What Happens on Venus Without a Spacesuit? 🌋 |
 | 24 | `batch_20_false_vacuum_decay` | [`TNf64bODNdo`](https://www.youtube.com/shorts/TNf64bODNdo) | **PUBLIC_LIVE** | `2026-12-05T19:00:00+07:00` | 32.2s / 22.19 MB | 181 views / 0 likes | The Quantum Bubble That Can Delete Reality Instantly |
 | 25 | `batch_21_supervolcano_yellowstone` | [`WDMskU04FYg`](https://www.youtube.com/shorts/WDMskU04FYg) | **PUBLIC_LIVE** | `2026-12-06T02:00:00+07:00` | 31.72s / 33.12 MB | 151 views / 1 likes | What If Yellowstone Erupted Today? |
@@ -50,12 +50,12 @@
 | 39 | `batch_36_what_if_a_grain_of_sand_hit_` | [`PPFngkiY_YA`](https://www.youtube.com/shorts/PPFngkiY_YA) | **PUBLIC_LIVE** | `2026-12-13T02:00:00+07:00` | 28.55s / 41.61 MB | 1218 views / 6 likes | What If a Grain of Sand Hit Earth at Light Speed? |
 | 40 | `batch_37_what_if_a_sewing_needle_hit_` | [`RPCMWpP3OyE`](https://www.youtube.com/shorts/RPCMWpP3OyE) | **PUBLIC_LIVE** | `2026-12-13T19:00:00+07:00` | 30.87s / 42.21 MB | 865 views / 9 likes | What If A Needle Hit Earth At Light Speed? |
 | 41 | `batch_37_what_if_a_needle_hit_earth_a` | [`yCivqAh4vW8`](https://www.youtube.com/shorts/yCivqAh4vW8) | **PUBLIC_LIVE** | `2026-12-14T02:00:00+07:00` | 33.96s / 37.51 MB | 1021 views / 7 likes | What If a Light-Speed Needle Hit Earth? |
-| 42 | `batch_39_what_if_the_mariana_trench_e` | [`9CSMUKjAigI`](https://www.youtube.com/shorts/9CSMUKjAigI) | **PUBLIC_LIVE** | `2026-12-14T19:00:00+07:00` | 28.51s / 27.3 MB | 1219 views / 6 likes | What If The Mariana Trench Drained Into Earth's Core? |
-| 43 | `hist_01_cleopatra_real_face` | [`ooum-w2AnM0`](https://www.youtube.com/shorts/ooum-w2AnM0) | **PUBLIC_LIVE** | `2026-12-15T02:00:00+07:00` | 29.33s / 34.38 MB | 146 views / 0 likes | What Cleopatra REALLY Looked Like: Coin Proof |
+| 42 | `batch_39_what_if_the_mariana_trench_e` | [`9CSMUKjAigI`](https://www.youtube.com/shorts/9CSMUKjAigI) | **PUBLIC_LIVE** | `2026-12-14T19:00:00+07:00` | 28.51s / 27.3 MB | 1214 views / 6 likes | What If The Mariana Trench Drained Into Earth's Core? |
+| 43 | `hist_01_cleopatra_real_face` | [`ooum-w2AnM0`](https://www.youtube.com/shorts/ooum-w2AnM0) | **PUBLIC_LIVE** | `2026-12-15T02:00:00+07:00` | 29.33s / 34.38 MB | 147 views / 0 likes | What Cleopatra REALLY Looked Like: Coin Proof |
 | 44 | `sci_26_carrington_solar_superflare` | [`r7MfPFG2WKE`](https://www.youtube.com/shorts/r7MfPFG2WKE) | **PUBLIC_LIVE** | `2026-12-15T19:00:00+07:00` | 32.35s / 34.48 MB | 68 views / 0 likes | What If A Carrington Solar Superflare Hit Earth Today? |
-| 45 | `hist_02_tutankhamun_ct_scan` | [`dB3NZ_j1WzE`](https://www.youtube.com/shorts/dB3NZ_j1WzE) | **PUBLIC_LIVE** | `2026-12-16T02:00:00+07:00` | 24.9s / 37.3 MB | 893 views / 16 likes | King Tut's Face: Golden Mask vs. 2005 CT-Scan |
-| 46 | `sci_27_mars_replaces_moon` | [`R7CwCy92_Hw`](https://www.youtube.com/shorts/R7CwCy92_Hw) | **PUBLIC_LIVE** | `2026-12-16T19:00:00+07:00` | 27.81s / 26.3 MB | 348 views / 3 likes | What If Mars Replaced Our Moon Tonight? |
-| 47 | `hist_03_polychrome_greek_statues` | [`y4VRB10lSJs`](https://www.youtube.com/shorts/y4VRB10lSJs) | **SCHEDULED_ON_YOUTUBE** | `2026-12-17T02:00:00+07:00` | 29.83s / 51.72 MB | 0 views / 0 likes | The Lie About White Marble Statues They Taught You |
+| 45 | `hist_02_tutankhamun_ct_scan` | [`dB3NZ_j1WzE`](https://www.youtube.com/shorts/dB3NZ_j1WzE) | **PUBLIC_LIVE** | `2026-12-16T02:00:00+07:00` | 24.9s / 37.3 MB | 927 views / 16 likes | King Tut's Face: Golden Mask vs. 2005 CT-Scan |
+| 46 | `sci_27_mars_replaces_moon` | [`R7CwCy92_Hw`](https://www.youtube.com/shorts/R7CwCy92_Hw) | **PUBLIC_LIVE** | `2026-12-16T19:00:00+07:00` | 27.81s / 26.3 MB | 528 views / 3 likes | What If Mars Replaced Our Moon Tonight? |
+| 47 | `hist_03_polychrome_greek_statues` | [`y4VRB10lSJs`](https://www.youtube.com/shorts/y4VRB10lSJs) | **PUBLIC_LIVE** | `2026-12-17T02:00:00+07:00` | 29.83s / 51.72 MB | 4 views / 0 likes | The Lie About White Marble Statues They Taught You |
 | 48 | `sci_28_pure_oxygen_atmosphere` | [`T01Wx0I2tDg`](https://www.youtube.com/shorts/T01Wx0I2tDg) | **SCHEDULED_ON_YOUTUBE** | `2026-12-17T19:00:00+07:00` | 32.97s / 49.02 MB | 0 views / 0 likes | What If Earth's Air Turned To 100% Pure Oxygen? |
 | 49 | `hist_04_greek_gods_anthropology` | [`NvOZckvTlN4`](https://www.youtube.com/shorts/NvOZckvTlN4) | **SCHEDULED_ON_YOUTUBE** | `2026-12-18T02:00:00+07:00` | 31.44s / 46.16 MB | 0 views / 0 likes | What Ancient Greek Gods REALLY Looked Like |
 | 50 | `sci_29_europa_subsurface_ocean` | [`kObp7NBRBNE`](https://www.youtube.com/shorts/kObp7NBRBNE) | **SCHEDULED_ON_YOUTUBE** | `2026-12-18T19:00:00+07:00` | 34.73s / 39.33 MB | 0 views / 0 likes | Diving 100km Into Europa's Hidden Ocean! |
@@ -69,11 +69,11 @@
 | 58 | `spacelab_81_would_a_candle_burn_inside_a` | [`0SPP8H90AiA`](https://www.youtube.com/shorts/0SPP8H90AiA) | **SCHEDULED_ON_YOUTUBE** | `2026-12-22T19:00:00+07:00` | 38.56s / 47.92 MB | 0 views / 0 likes | Would a Candle Burn Inside a Space Station? |
 | 59 | `hist_08_alexander_the_great_real` | [`VuD3rvWD4Ak`](https://www.youtube.com/shorts/VuD3rvWD4Ak) | **SCHEDULED_ON_YOUTUBE** | `2026-12-23T02:00:00+07:00` | 36.47s / 40.75 MB | 0 views / 0 likes | Alexander The Great's Real Face: Heterochromia & Battle Scars |
 | 60 | `hist_09_spartan_warriors_armor_local` | [`0rPVzNM8V1s`](https://www.youtube.com/shorts/0rPVzNM8V1s) | **SCHEDULED_ON_YOUTUBE** | `2026-12-23T19:00:00+07:00` | 37.8s / 42.95 MB | 0 views / 0 likes | Spartan 300: Hollywood vs. Real Bronze Armor |
-| 61 | `hist_09_spartan_warriors_armor` | [`xaBu5XVLwEU`](https://www.youtube.com/shorts/xaBu5XVLwEU) | **SCHEDULED_ON_YOUTUBE** | `2026-12-24T02:00:00+07:00` | 37.8s / 42.95 MB | 0 views / 0 likes | Spartan 300 Lies: What They Actually Looked Like |
+| 61 | `hist_09_spartan_warriors_armor` | [`xaBu5XVLwEU`](https://www.youtube.com/shorts/xaBu5XVLwEU) | **SCHEDULED_ON_YOUTUBE** | `2026-12-24T02:00:00+07:00` | 35.71s / 30.46 MB | 0 views / 0 likes | Spartan 300 Lies: What They Actually Looked Like |
 | 62 | `hist_10_roman_gladiator_bones_local` | [`8tVOBNfiYuY`](https://www.youtube.com/shorts/8tVOBNfiYuY) | **SCHEDULED_ON_YOUTUBE** | `2026-12-24T19:00:00+07:00` | 25.6s / 34.95 MB | 0 views / 0 likes | What Roman Gladiators REALLY Looked Like: Bone Proof |
-| 63 | `hist_10_roman_gladiator_bones` | [`rQYkZu0e0o0`](https://www.youtube.com/shorts/rQYkZu0e0o0) | **SCHEDULED_ON_YOUTUBE** | `2026-12-25T02:00:00+07:00` | 25.6s / 34.95 MB | 0 views / 0 likes | What A Real Roman Gladiator Actually Looked Like |
+| 63 | `hist_10_roman_gladiator_bones` | [`rQYkZu0e0o0`](https://www.youtube.com/shorts/rQYkZu0e0o0) | **SCHEDULED_ON_YOUTUBE** | `2026-12-25T02:00:00+07:00` | 30.3s / 47.7 MB | 0 views / 0 likes | What A Real Roman Gladiator Actually Looked Like |
 | 64 | `hist_11_jericho_plastered_skulls` | [`kuiVB9hihjs`](https://www.youtube.com/shorts/kuiVB9hihjs) | **SCHEDULED_ON_YOUTUBE** | `2026-12-25T19:00:00+07:00` | 35.03s / 26.16 MB | 0 views / 0 likes | Reconstructing the 9,000-Year-Old Jericho Skulls |
-| 65 | `hist_12_hannibal_barca_coins` | [`AcN62r3-KD8`](https://www.youtube.com/shorts/AcN62r3-KD8) | **SCHEDULED_ON_YOUTUBE** | `2026-12-26T02:00:00+07:00` | 34.87s / 49.35 MB | 0 views / 0 likes | What Hannibal Barca REALLY Looked Like From Coins |
+| 65 | `hist_12_hannibal_barca_coins` | [`AcN62r3-KD8`](https://www.youtube.com/shorts/AcN62r3-KD8) | **SCHEDULED_ON_YOUTUBE** | `2026-12-26T02:00:00+07:00` | 34.23s / 37.73 MB | 0 views / 0 likes | What Hannibal Barca REALLY Looked Like From Coins |
 | 66 | `hist_12_hannibal_barca_coins_local` | [`ppxVCagvkW4`](https://www.youtube.com/shorts/ppxVCagvkW4) | **SCHEDULED_ON_YOUTUBE** | `2026-12-26T19:00:00+07:00` | 34.87s / 49.35 MB | 0 views / 0 likes | What Hannibal Barca ACTUALLY Looked Like |
 | 67 | `batch_59_what_if_a_single_speck_of_st` | [`83lzAH6J7_8`](https://www.youtube.com/shorts/83lzAH6J7_8) | **SCHEDULED_ON_YOUTUBE** | `2026-12-27T02:00:00+07:00` | 43.87s / 41.76 MB | 0 views / 0 likes | What If a Speck of Strange Matter Hit Earth? |
 | 68 | `sci_31_iss_hull_breach` | [`EPUaGu_n9nM`](https://www.youtube.com/shorts/EPUaGu_n9nM) | **SCHEDULED_ON_YOUTUBE** | `2026-12-27T19:00:00+07:00` | 35.37s / 36.83 MB | 0 views / 0 likes | What Happens If A 1-Meter Hole Opens On The ISS? |
@@ -96,3 +96,8 @@
 | 85 | `spacelab_82_would_a_magnet_attract_dust_` | [`PTOEn-5Rons`](https://www.youtube.com/shorts/PTOEn-5Rons) | **SCHEDULED_ON_YOUTUBE** | `2027-01-05T02:00:00+07:00` | 32.5s / 28.23 MB | 0 views / 0 likes | Would a Magnet Attract Dust on Mars? |
 | 86 | `spacelab_83_would_a_helium_balloon_float` | [`OVUX_WkNdqw`](https://www.youtube.com/shorts/OVUX_WkNdqw) | **SCHEDULED_ON_YOUTUBE** | `2027-01-05T19:00:00+07:00` | 34.93s / 31.65 MB | 0 views / 0 likes | Would a Helium Balloon Float on Titan? |
 | 87 | `spacelab_84_would_a_mercury_thermometer_` | [`jg0JIY53UDE`](https://www.youtube.com/shorts/jg0JIY53UDE) | **SCHEDULED_ON_YOUTUBE** | `2027-01-06T02:00:00+07:00` | 34.97s / 34.98 MB | 0 views / 0 likes | Would a Mercury Thermometer Freeze on Titan? |
+| 88 | `spacelab_85_can_you_see_a_flashlight_bea` | [`Vr4GWg5qaXU`](https://www.youtube.com/shorts/Vr4GWg5qaXU) | **SCHEDULED_ON_YOUTUBE** | `2027-01-06T19:00:00+07:00` | 38.73s / 12.24 MB | 0 views / 0 likes | Can You See a Flashlight Beam on the Moon? |
+| 89 | `spacelab_86_does_a_stopwatch_tick_slower` | [`oBL_VwfszEI`](https://www.youtube.com/shorts/oBL_VwfszEI) | **SCHEDULED_ON_YOUTUBE** | `2027-01-07T02:00:00+07:00` | 32.4s / 22.45 MB | 0 views / 0 likes | Does a Stopwatch Tick Slower on the Moon? |
+| 90 | `spacelab_87_would_an_inflated_balloon_po` | [`5LO40ns9_fo`](https://www.youtube.com/shorts/5LO40ns9_fo) | **SCHEDULED_ON_YOUTUBE** | `2027-01-07T19:00:00+07:00` | 31.75s / 13.96 MB | 0 views / 0 likes | Would an Inflated Balloon Pop on Mars? |
+| 91 | `spacelab_88_does_a_flashlight_beam_bend_` | [`6l5Y_erxEyE`](https://www.youtube.com/shorts/6l5Y_erxEyE) | **SCHEDULED_ON_YOUTUBE** | `2027-01-08T02:00:00+07:00` | 38.87s / 17.38 MB | 0 views / 0 likes | Does a Flashlight Beam Bend on Venus? |
+| 92 | `spacelab_89_would_a_helium_balloon_sink_` | ❌ Chưa upload | **ORPHAN_UNSCHEDULED** | `Chưa hẹn giờ` | 31.0s / 13.89 MB | 0 views / 0 likes | Would a Helium Balloon Sink on Jupiter? |

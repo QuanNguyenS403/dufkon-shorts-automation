@@ -1,0 +1,88 @@
+{
+  "id": "spacelab_88_does_a_flashlight_beam_bend_",
+  "niche": "dufkon_space_lab",
+  "language": "en",
+  "category_id": "28",
+  "contains_synthetic_media": true,
+  "voice": "en-US-AndrewMultilingualNeural",
+  "voices": {
+    "host": "en-US-AndrewMultilingualNeural",
+    "guest": "en-US-AvaMultilingualNeural"
+  },
+  "voice_rate": "+6%",
+  "character_setting_bible": "Cinematic sci-fi laboratory aesthetic, cool blue and amber color grading, volumetric rim lighting, photorealistic textures, crisp focus, no text, no watermark",
+  "title": "Does a Flashlight Beam Bend on Venus?",
+  "description": "Will a flashlight beam bend under the crushing 90 times Earth pressure of Venus, or shine straight? Watch to find out and drop your guess in the comments! Subscribe for the next Space Lab experiment where we test liquid nitrogen on the Martian equator. #Shorts #DufkonSpaceLab (AI-assisted scientific simulation where noted)",
+  "tags": [
+    "Venus atmosphere",
+    "flashlight beam",
+    "refraction physics",
+    "Space Lab",
+    "planetary science",
+    "optics experiment",
+    "NASA simulation"
+  ],
+  "story_mode": "type_a_predict",
+  "prop_object": "high-powered LED flashlight",
+  "next_episode_hook": "liquid nitrogen on the Martian equator",
+  "scenes": [
+    {
+      "index": 1,
+      "speaker": "host",
+      "clip_file": "clips/scene_01.mp4",
+      "narration": "If you turn on a flashlight on Venus, does the beam shoot straight, or bend like spaghetti?",
+      "flow_prompt": "A high-powered LED flashlight emitting a bright photon beam inside a hyper-dense, glowing amber planetary atmosphere, cinematic macro lens shot, dramatic rim lighting, no text, no watermark",
+      "stock_query": "flashlight beam darkness",
+      "source_citation": "Snell's Law of Refraction",
+      "transition": "auto",
+      "show_presenter": false
+    },
+    {
+      "index": 2,
+      "speaker": "guest",
+      "clip_file": "clips/scene_02.mp4",
+      "narration": "On Earth, air barely bends light. But Venus has a surface pressure of ninety-two bar, packed with dense supercritical carbon dioxide.",
+      "flow_prompt": "Cross-section 3D diagram of Venus atmospheric layers showing extreme pressure gradients and superdense carbon dioxide gas, scientific visualization, no text, no watermark",
+      "stock_query": "venus atmosphere clouds",
+      "source_citation": "NASA Venera atmospheric density data",
+      "transition": "smoothleft",
+      "show_presenter": false
+    },
+    {
+      "index": 3,
+      "speaker": "host",
+      "clip_file": "clips/scene_03.mp4",
+      "narration": "Look at this optical sensor gauge! The beam actually arcs visibly downward toward the scorched volcanic ground.",
+      "flow_prompt": "A glowing scientific instrument gauge needle swinging rapidly into the red zone alongside a curved laser beam path, high contrast, no text, no watermark",
+      "stock_query": "scientific gauge meter",
+      "source_citation": "Atmospheric refraction index measurements",
+      "transition": "dissolve",
+      "show_presenter": false
+    },
+    {
+      "index": 4,
+      "speaker": "guest",
+      "clip_file": "clips/scene_04.mp4",
+      "narration": "The refractive index hits one point zero eight. That is nearly four times denser than Earth air, creating a mirage effect that can make the horizon look curved right over your feet.",
+      "flow_prompt": "Extreme wide shot of a rocky Venusian landscape under yellow skies where light rays refract sharply across the horizon, cinematic lighting, no text, no watermark",
+      "stock_query": "venus surface rocks",
+      "source_citation": "Optical properties of supercritical CO2",
+      "transition": "zoomin",
+      "show_presenter": false
+    },
+    {
+      "index": 5,
+      "speaker": "host",
+      "clip_file": "clips/scene_05.mp4",
+      "narration": "Venus bends light into a cosmic curve. Subscribe now to see us test liquid nitrogen on the Martian equator next!",
+      "flow_prompt": "A robotic probe shining a laser beam across a glowing alien landscape with dramatic lens flare, sci-fi aesthetic, no text, no watermark",
+      "stock_query": "laser beam futuristic",
+      "source_citation": "Dufkon Space Lab experimental design",
+      "transition": "circleopen",
+      "show_presenter": false
+    }
+  ],
+  "presenter_layout": "fullscreen",
+  "resolved_presenter_layout": "fullscreen",
+  "presenter_pair": "none"
+}

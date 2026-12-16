@@ -1,0 +1,87 @@
+{
+  "id": "spacelab_86_does_a_stopwatch_tick_slower",
+  "niche": "dufkon_space_lab",
+  "language": "en",
+  "category_id": "28",
+  "contains_synthetic_media": true,
+  "voice": "en-US-AndrewMultilingualNeural",
+  "voices": {
+    "host": "en-US-AndrewMultilingualNeural",
+    "guest": "en-US-AvaMultilingualNeural"
+  },
+  "voice_rate": "+6%",
+  "character_setting_bible": "cinematic laboratory environment, deep space black and neon blue lighting, high-contrast rim lighting, photorealistic 3D render, no text, no watermark",
+  "title": "Does a Stopwatch Tick Slower on the Moon?",
+  "description": "Will a mechanical stopwatch tick faster or slower in lunar gravity compared to Earth? Watch to find out how time dilation works in space. (AI-assisted scientific simulation where noted) #Shorts #DufkonSpaceLab #Science",
+  "tags": [
+    "Stopwatch on Moon",
+    "Time Dilation",
+    "Lunar Gravity",
+    "Space Lab",
+    "Physics Experiment",
+    "NASA Science"
+  ],
+  "story_mode": "type_a_predict",
+  "prop_object": "mechanical stopwatch",
+  "next_episode_hook": "Testing if boiling water freezes instantly in a vacuum",
+  "scenes": [
+    {
+      "index": 1,
+      "speaker": "host",
+      "clip_file": "clips/scene_01.mp4",
+      "narration": "If you take a mechanical stopwatch to the Moon, will it tick faster or slower?",
+      "flow_prompt": "extreme close-up of a vintage mechanical stopwatch ticking in zero gravity, metallic gears turning precisely, cinematic dark background, no text, no watermark",
+      "stock_query": "mechanical watch gears macro",
+      "source_citation": "General Relativity and Gravitational Time Dilation",
+      "transition": "auto",
+      "show_presenter": false
+    },
+    {
+      "index": 2,
+      "speaker": "guest",
+      "clip_file": "clips/scene_02.mp4",
+      "narration": "Earth control tests show constant frequency, but lunar gravity is only sixteen point six percent of Earth's.",
+      "flow_prompt": "split view comparing earth laboratory scale and lunar surface module, high-tech sensors measuring gravity, no text, no watermark",
+      "stock_query": "nasa gravity laboratory equipment",
+      "source_citation": "NASA Apollo 15 Lunar Field Gravity Data",
+      "transition": "dissolve",
+      "show_presenter": false
+    },
+    {
+      "index": 3,
+      "speaker": "host",
+      "clip_file": "clips/scene_03.mp4",
+      "narration": "Watch the dial reading right after touchdown. The second hand actually gains microseconds.",
+      "flow_prompt": "digital timer display on a lunar lander dashboard ticking upward rapidly, glowing blue numeric readout, no text, no watermark",
+      "stock_query": "spacecraft instrument panel digital display",
+      "source_citation": "General Relativity Gravitational Blue Shift Equations",
+      "transition": "zoomin",
+      "show_presenter": false
+    },
+    {
+      "index": 4,
+      "speaker": "guest",
+      "clip_file": "clips/scene_04.mp4",
+      "narration": "Weaker gravity means less spacetime curvature, causing the clock to tick faster by zero point zero two microseconds per day.",
+      "flow_prompt": "3D scientific simulation of Earth and Moon bending a grid representing spacetime fabric, glowing gravitational wells, no text, no watermark",
+      "stock_query": "spacetime curvature grid animation",
+      "source_citation": "Einstein Field Equations for Weak Gravitational Fields",
+      "transition": "smoothleft",
+      "show_presenter": false
+    },
+    {
+      "index": 5,
+      "speaker": "host",
+      "clip_file": "clips/scene_05.mp4",
+      "narration": "Gravity alters time itself. Subscribe to see if boiling water freezes instantly in a vacuum next.",
+      "flow_prompt": "futuristic laboratory portal closing with bright blue energy discharge, cinematic science fiction aesthetic, no text, no watermark",
+      "stock_query": "futuristic laboratory portal door",
+      "source_citation": "Dufkon Space Lab Experimental Protocol",
+      "transition": "circleopen",
+      "show_presenter": false
+    }
+  ],
+  "presenter_layout": "fullscreen",
+  "resolved_presenter_layout": "fullscreen",
+  "presenter_pair": "none"
+}

@@ -1,0 +1,9 @@
+{
+  "job_id": "spacelab_88_does_a_flashlight_beam_bend_",
+  "decision": "PASS",
+  "score": 100,
+  "reasons": [],
+  "script_hash": "3002d406c4acb8b88a2466367c4df7b45e2d0db692395499d58bdb85ff7aa0a4",
+  "render_hash": "65462b20ef51325ebc939be7d8c4477af6a7fdf2ec0809aaa5d5dcc2f188e5d4",
+  "fallback_detected": false
+}

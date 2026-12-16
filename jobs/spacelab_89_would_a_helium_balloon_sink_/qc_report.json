@@ -1,0 +1,9 @@
+{
+  "job_id": "spacelab_89_would_a_helium_balloon_sink_",
+  "decision": "PASS",
+  "score": 100,
+  "reasons": [],
+  "script_hash": "d3e598d19759885e705cbda999da1c53ce7cdc817d31ecbafd049f805b474604",
+  "render_hash": "df3f518acb62311b704cd4ab5d3a5f17afcfab69f3559b2031fc81d74cd25638",
+  "fallback_detected": false
+}

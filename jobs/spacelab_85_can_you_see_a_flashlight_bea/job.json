@@ -1,0 +1,88 @@
+{
+  "id": "spacelab_85_can_you_see_a_flashlight_bea",
+  "niche": "dufkon_space_lab",
+  "language": "en",
+  "category_id": "28",
+  "contains_synthetic_media": true,
+  "voice": "en-US-AndrewMultilingualNeural",
+  "voices": {
+    "host": "en-US-AndrewMultilingualNeural",
+    "guest": "en-US-AvaMultilingualNeural"
+  },
+  "voice_rate": "+6%",
+  "character_setting_bible": "Cinematic sci-fi laboratory, dark obsidian walls, glowing blue and amber instrumentation, volumetric rim lighting, crisp 8k photorealistic quality",
+  "title": "Can You See a Flashlight Beam on the Moon?",
+  "description": "If you shine a 1,000-lumen flashlight on the lunar surface, do you see the beam in the pitch-black sky? Watch to find out how the lack of atmosphere changes optics completely. Subscribe for the next Space Lab experiment where we test boiling water in a vacuum chamber. (AI-assisted scientific simulation where noted) #Shorts #DufkonSpaceLab #SpaceScience",
+  "tags": [
+    "Flashlight on the Moon",
+    "Lunar Atmosphere",
+    "Space Science",
+    "Physics Experiments",
+    "NASA",
+    "Optics in Space",
+    "Dufkon Space Lab"
+  ],
+  "story_mode": "type_a_predict",
+  "prop_object": "1000 lumen tactical flashlight",
+  "next_episode_hook": "testing boiling water in a vacuum chamber",
+  "scenes": [
+    {
+      "index": 1,
+      "speaker": "host",
+      "clip_file": "clips/scene_01.mp4",
+      "narration": "If you flick on a high-powered flashlight in the lunar night, will you see the beam cut through the dark?",
+      "flow_prompt": "A tactical flashlight pointing into deep space against the star-filled lunar night sky, cinematic volumetric lighting, 8k resolution, no text, no watermark",
+      "stock_query": "flashlight in dark night",
+      "source_citation": "Rayleigh scattering principles",
+      "transition": "auto",
+      "show_presenter": false
+    },
+    {
+      "index": 2,
+      "speaker": "guest",
+      "clip_file": "clips/scene_02.mp4",
+      "narration": "On Earth, dust and nitrogen scatter the photons, making the beam clearly visible. But the Moon has virtually zero atmosphere.",
+      "flow_prompt": "Earth atmosphere light scattering diagram showing nitrogen molecules interacting with light beams, scientific visualization, high contrast, no text, no watermark",
+      "stock_query": "atmosphere light scattering",
+      "source_citation": "Earth atmospheric density profiles at sea level",
+      "transition": "dissolve",
+      "show_presenter": false
+    },
+    {
+      "index": 3,
+      "speaker": "host",
+      "clip_file": "clips/scene_03.mp4",
+      "narration": "Look at this lunar surface sensor reading: without air molecules to bounce off, the beam vanishes completely mid-air.",
+      "flow_prompt": "Digital telemetry gauge reading zero atmospheric pressure on the lunar surface, glowing amber digits, cinematic rim light, no text, no watermark",
+      "stock_query": "lunar surface sensor telemetry",
+      "source_citation": "Apollo 17 surface atmospheric measurements",
+      "transition": "zoomin",
+      "show_presenter": false
+    },
+    {
+      "index": 4,
+      "speaker": "guest",
+      "clip_file": "clips/scene_04.mp4",
+      "narration": "Photons travel in a straight line until they hit a physical surface. With a total surface pressure under three times ten to the negative fifteenth bar, there is nothing left to scatter the light.",
+      "flow_prompt": "Microscopic view of photon particles traveling unobstructed through a complete vacuum without striking gas molecules, scientific CGI, no text, no watermark",
+      "stock_query": "vacuum photon travel physics",
+      "source_citation": "NASA lunar exosphere density reports",
+      "transition": "smoothleft",
+      "show_presenter": false
+    },
+    {
+      "index": 5,
+      "speaker": "host",
+      "clip_file": "clips/scene_05.mp4",
+      "narration": "You only see the bright dot where it hits the ground. Hit subscribe to see us boil water in a vacuum chamber next!",
+      "flow_prompt": "A bright laser dot hitting the gray lunar regolith surface, crisp macro shot, sharp focus, cinematic lighting, no text, no watermark",
+      "stock_query": "laser dot on surface",
+      "source_citation": "Lunar Laser Ranging Experiment data",
+      "transition": "circleopen",
+      "show_presenter": false
+    }
+  ],
+  "presenter_layout": "fullscreen",
+  "resolved_presenter_layout": "fullscreen",
+  "presenter_pair": "none"
+}

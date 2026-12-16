@@ -1,0 +1,9 @@
+{
+  "job_id": "spacelab_85_can_you_see_a_flashlight_bea",
+  "decision": "PASS",
+  "score": 100,
+  "reasons": [],
+  "script_hash": "2408a0be3c48f3db5b057bfffa156da91812d127e040de1bc553754dcca23dd0",
+  "render_hash": "8881e075a382de421cbbbbc2416b59c201575cbb846e6e4888a1ad2d24b5aa36",
+  "fallback_detected": false
+}

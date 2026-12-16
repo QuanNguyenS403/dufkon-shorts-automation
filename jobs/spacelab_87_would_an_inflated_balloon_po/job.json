@@ -1,0 +1,88 @@
+{
+  "id": "spacelab_87_would_an_inflated_balloon_po",
+  "niche": "dufkon_space_lab",
+  "language": "en",
+  "category_id": "28",
+  "contains_synthetic_media": true,
+  "voice": "en-US-AndrewMultilingualNeural",
+  "voices": {
+    "host": "en-US-AndrewMultilingualNeural",
+    "guest": "en-US-AvaMultilingualNeural"
+  },
+  "voice_rate": "+6%",
+  "character_setting_bible": "Cinematic laboratory in deep space, hyper-detailed instrumentation, dramatic rim lighting, cold blue and warm amber color palette, sharp ultra-high definition focus",
+  "title": "Would an Inflated Balloon Pop on Mars?",
+  "description": "Will a standard rubber balloon survive the thin atmosphere of Mars or burst into pieces? Find out how atmospheric pressure differentials affect everyday objects on the Red Planet. Next up: Testing a boiling pot of water on Mount Everest! #Shorts #DufkonSpaceLab (AI-assisted scientific simulation where noted)",
+  "tags": [
+    "Mars atmosphere",
+    "balloon on Mars",
+    "space experiment",
+    "physics demonstration",
+    "atmospheric pressure",
+    "NASA science",
+    "Dufkon Space Lab"
+  ],
+  "story_mode": "type_a_predict",
+  "prop_object": "rubber balloon",
+  "next_episode_hook": "Testing a boiling pot of water on Mount Everest",
+  "scenes": [
+    {
+      "index": 1,
+      "speaker": "host",
+      "clip_file": "clips/scene_01.mp4",
+      "narration": "If you take a fully inflated rubber balloon to the surface of Mars, will it instantly pop?",
+      "flow_prompt": "A bright red rubber balloon floating against the rusty red horizon of the Martian landscape, ultra-detailed terrain, dramatic lighting, no text, no watermark",
+      "stock_query": "Mars surface landscape",
+      "source_citation": "Mars atmospheric surface pressure data from NASA Curiosity rover",
+      "transition": "auto",
+      "show_presenter": false
+    },
+    {
+      "index": 2,
+      "speaker": "guest",
+      "clip_file": "clips/scene_02.mp4",
+      "narration": "On Earth, sea level pressure is around fourteen point seven psi. But Mars holds a mere zero point nine psi.",
+      "flow_prompt": "Digital pressure gauge comparison interface showing Earth sea level versus thin Martian atmosphere, high contrast graphics, no text, no watermark",
+      "stock_query": "digital pressure gauge",
+      "source_citation": "NASA Mars Fact Sheet atmospheric pressure measurements",
+      "transition": "smoothleft",
+      "show_presenter": false
+    },
+    {
+      "index": 3,
+      "speaker": "host",
+      "clip_file": "clips/scene_03.mp4",
+      "narration": "Watch the test chamber simulation. As the exterior pressure drops, the rubber skin stretches violently outward.",
+      "flow_prompt": "Close-up macro shot of a rubber balloon swelling inside a vacuum chamber simulation, stretching to its absolute structural limit, no text, no watermark",
+      "stock_query": "vacuum chamber balloon",
+      "source_citation": "Ideal Gas Law and elastic tension mechanics",
+      "transition": "zoomin",
+      "show_presenter": false
+    },
+    {
+      "index": 4,
+      "speaker": "guest",
+      "clip_file": "clips/scene_04.mp4",
+      "narration": "The internal air pushes outward with normal force while external pressure vanishes, exceeding the tensile strength.",
+      "flow_prompt": "Cross-section scientific animation showing molecular internal pressure forces breaking elastomer bonds of stretched rubber, no text, no watermark",
+      "stock_query": "molecular structure physics",
+      "source_citation": "Elastomer elasticity and tensile failure limits",
+      "transition": "dissolve",
+      "show_presenter": false
+    },
+    {
+      "index": 5,
+      "speaker": "host",
+      "clip_file": "clips/scene_05.mp4",
+      "narration": "It pops instantly. Hit subscribe to see what happens when we test liquid water in the vacuum of space!",
+      "flow_prompt": "Dramatic high-speed capture of a rubber balloon rupturing in low pressure, microscopic fragments scattering, no text, no watermark",
+      "stock_query": "balloon popping explosion",
+      "source_citation": "Dufkon Space Lab experimental protocols",
+      "transition": "wipeup",
+      "show_presenter": false
+    }
+  ],
+  "presenter_layout": "fullscreen",
+  "resolved_presenter_layout": "fullscreen",
+  "presenter_pair": "none"
+}

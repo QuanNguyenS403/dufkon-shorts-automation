@@ -1,0 +1,9 @@
+{
+  "job_id": "spacelab_81_would_a_candle_burn_inside_a",
+  "decision": "PASS",
+  "score": 100,
+  "reasons": [],
+  "script_hash": "d2b2f91f096a387f845c88ce6529a3f2aba6b918f1ef67ab518789cebf1d2142",
+  "render_hash": "d6da77ce01501180102139994f6bfb8bff6586bbd922b0f306edbefce84b48e9",
+  "fallback_detected": false
+}

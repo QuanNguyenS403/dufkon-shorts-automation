@@ -1,0 +1,88 @@
+{
+  "id": "spacelab_82_would_a_magnet_attract_dust_",
+  "niche": "dufkon_space_lab",
+  "language": "en",
+  "category_id": "28",
+  "contains_synthetic_media": true,
+  "voice": "en-US-AndrewMultilingualNeural",
+  "voices": {
+    "host": "en-US-AndrewMultilingualNeural",
+    "guest": "en-US-AvaMultilingualNeural"
+  },
+  "voice_rate": "+6%",
+  "character_setting_bible": "Cinematic high-contrast laboratory lighting, moody deep space color palette with electric blue and crimson accents, ultra-realistic textures, crisp 4k detail, no text, no watermark",
+  "title": "Would a Magnet Attract Dust on Mars?",
+  "description": "If you dragged a rare earth magnet across the Martian surface, would it instantly coat itself in alien dust, or stay completely clean? Watch till the end to find out how iron oxides behave in a 0.38g gravity well. (AI-assisted scientific simulation where noted) #Shorts #DufkonSpaceLab #MarsScience",
+  "tags": [
+    "Mars dust",
+    "Mars magnet",
+    "NASA Curiosity",
+    "space science",
+    "planetary geology",
+    "iron oxide",
+    "physics experiment",
+    "Dufkon Space Lab"
+  ],
+  "story_mode": "type_a_predict",
+  "prop_object": "Neodymium Magnet",
+  "next_episode_hook": "Testing if solar radiation can melt solid lead on Mercury in under 30 seconds",
+  "scenes": [
+    {
+      "index": 1,
+      "speaker": "host",
+      "clip_file": "clips/scene_01.mp4",
+      "narration": "Drop a powerful neodymium magnet onto the Martian surface. Does it attract the red dust instantly?",
+      "flow_prompt": "A powerful silver neodymium magnet resting on crimson Martian soil with swirling dust particles caught in the low gravity, cinematic lighting, highly detailed, no text, no watermark",
+      "stock_query": "Mars surface dust",
+      "source_citation": "NASA Mars Exploration Rover magnetic property investigations",
+      "transition": "auto",
+      "show_presenter": false
+    },
+    {
+      "index": 2,
+      "speaker": "guest",
+      "clip_file": "clips/scene_02.mp4",
+      "narration": "On Earth, industrial iron sand leaps right onto the casing. But Mars isn't coated in pure iron.",
+      "flow_prompt": "Close up macro view of industrial iron filings jumping onto a strong magnetic field on an Earth laboratory workbench, sharp focus, dramatic rim lighting, no text, no watermark",
+      "stock_query": "magnet attracting iron filings",
+      "source_citation": "Earth soil composition benchmarks",
+      "transition": "smoothleft",
+      "show_presenter": false
+    },
+    {
+      "index": 3,
+      "speaker": "host",
+      "clip_file": "clips/scene_03.mp4",
+      "narration": "Look at the actual rover camera logs. The magnetic arrays on Curiosity gathered a thick dark crust.",
+      "flow_prompt": "NASA Curiosity rover wheel and magnetic dust collection array covered in fine dark gray particulate matter on the Martian surface, high realism, no text, no watermark",
+      "stock_query": "Curiosity rover hardware Mars",
+      "source_citation": "NASA JPL Curiosity Mastcam telemetry",
+      "transition": "zoomin",
+      "show_presenter": false
+    },
+    {
+      "index": 4,
+      "speaker": "guest",
+      "clip_file": "clips/scene_04.mp4",
+      "narration": "That is because up to eight percent of the airborne dust is strongly magnetic titano-magnetite particles.",
+      "flow_prompt": "Scientific cross-section diagram of Martian dust particle showing core-shell structure with iron oxide nanoparticles, glowing laser lines, high tech dark background, no text, no watermark",
+      "stock_query": "Mars atmospheric dust analysis",
+      "source_citation": "Goetz et al., Science 2005, MEP09 magnetic sensor data",
+      "transition": "dissolve",
+      "show_presenter": false
+    },
+    {
+      "index": 5,
+      "speaker": "host",
+      "clip_file": "clips/scene_05.mp4",
+      "narration": "Magnetic dust clings fast. Subscribe now to see what happens when we test a magnet on Venus next!",
+      "flow_prompt": "A robotic probe arm extending a magnetic sensor toward glowing orange volcanic rocks in a heavy atmosphere chamber, cinematic sci-fi lighting, no text, no watermark",
+      "stock_query": "space probe robotic arm",
+      "source_citation": "NASA Viking and MER magnetic properties experiments",
+      "transition": "circleopen",
+      "show_presenter": false
+    }
+  ],
+  "resolved_presenter_layout": "fullscreen",
+  "presenter_pair": "real_camera"
+}

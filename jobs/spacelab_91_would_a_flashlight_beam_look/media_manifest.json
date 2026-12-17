@@ -1,0 +1,60 @@
+{
+  "job_id": "spacelab_91_would_a_flashlight_beam_look",
+  "assets": [
+    {
+      "scene_index": 1,
+      "source_provider": "nasa",
+      "source_url": "http://images-assets.nasa.gov/image/PIA24574/PIA24574~orig.jpg",
+      "matched_query": "flashlight beam",
+      "license_name": "NASA Public Domain (No Copyright)",
+      "commercial_allowed": true,
+      "checksum_sha256": "3df32bc654e33cdd5a50aa69dacc6bf42219dd8b873ff9b565e8c557e011b432",
+      "local_path": "clips/scene_01.jpg",
+      "fetched_at": "2026-12-17T15:54:38.621004+00:00"
+    },
+    {
+      "scene_index": 2,
+      "source_provider": "nasa",
+      "source_url": "http://images-assets.nasa.gov/image/PIA02884/PIA02884~orig.jpg",
+      "matched_query": "titan saturn planet haze atmosphere",
+      "license_name": "NASA Public Domain (No Copyright)",
+      "commercial_allowed": true,
+      "checksum_sha256": "acd2fd86584ea1c323b612182da15d60d52a3e1fec515675f0e50642964414ab",
+      "local_path": "clips/scene_02.jpg",
+      "fetched_at": "2026-12-17T15:54:38.941917+00:00"
+    },
+    {
+      "scene_index": 3,
+      "source_provider": "wikimedia",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Huygens_probe_opened.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "matched_query": "huygens lander space probe titan surface",
+      "license_name": "Wikimedia Commons (Check Attribution)",
+      "commercial_allowed": true,
+      "checksum_sha256": "6937c375fb8f2ecdee3e6cce2a6e16315420939ad0dab85c4d115e5ebb607a0a",
+      "local_path": "clips/scene_03.jpg",
+      "fetched_at": "2026-12-17T15:54:40.019895+00:00"
+    },
+    {
+      "scene_index": 4,
+      "source_provider": "nasa",
+      "source_url": "http://images-assets.nasa.gov/video/GRC-2022-CM-0188.7/GRC-2022-CM-0188.7~small.mp4",
+      "matched_query": "particle light",
+      "license_name": "NASA Public Domain (No Copyright)",
+      "commercial_allowed": true,
+      "checksum_sha256": "0ea4a92de6d6fde1ab0de47aa11fa4f132addecf683d939e67c733a11b984772",
+      "local_path": "clips/scene_04.mp4",
+      "fetched_at": "2026-12-17T15:54:41.247915+00:00"
+    },
+    {
+      "scene_index": 5,
+      "source_provider": "nasa",
+      "source_url": "http://images-assets.nasa.gov/image/iss073e0036151/iss073e0036151~orig.jpg",
+      "matched_query": "glowing beam",
+      "license_name": "NASA Public Domain (No Copyright)",
+      "commercial_allowed": true,
+      "checksum_sha256": "42119a5fdb6b1b20598457d87a611e371ac06f1af7669d74a290ef6c877f969f",
+      "local_path": "clips/scene_05.jpg",
+      "fetched_at": "2026-12-17T15:54:42.245933+00:00"
+    }
+  ]
+}

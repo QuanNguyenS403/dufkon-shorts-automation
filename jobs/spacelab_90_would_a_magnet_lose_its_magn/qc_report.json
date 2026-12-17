@@ -1,0 +1,9 @@
+{
+  "job_id": "spacelab_90_would_a_magnet_lose_its_magn",
+  "decision": "PASS",
+  "score": 100,
+  "reasons": [],
+  "script_hash": "2abbdf6c66d965c4d5ccf12393386c90bbe6367de759130b5f94f06d37952871",
+  "render_hash": "5987946f4cae5b691c864c80849531215093ac2263940bbe269f5c7ed698fde1",
+  "fallback_detected": false
+}

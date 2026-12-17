@@ -1,0 +1,89 @@
+{
+  "id": "spacelab_91_would_a_flashlight_beam_look",
+  "niche": "dufkon_space_lab",
+  "language": "en",
+  "category_id": "28",
+  "contains_synthetic_media": true,
+  "voice": "en-US-AndrewMultilingualNeural",
+  "voices": {
+    "host": "en-US-AndrewMultilingualNeural",
+    "guest": "en-US-AvaMultilingualNeural"
+  },
+  "voice_rate": "+6%",
+  "character_setting_bible": "Photorealistic cinematic Dufkon Space Lab visual setting. Futuristic atmospheric chamber with volumetric laser lighting, deep dark backgrounds with high-contrast rim light, precise optical sensors, rendering photorealistic physical phenomena in high clarity.",
+  "title": "Would a Flashlight Beam Look Orange on Titan?",
+  "description": "What happens when you turn on a white LED flashlight inside Titan's thick atmosphere? We examine data from NASA's Cassini and ESA's Huygens probe. Next up: what happens to a laser beam on Venus? (AI-assisted scientific simulation where noted) #Shorts #DufkonSpaceLab #Titan #SpaceScience #Physics",
+  "tags": [
+    "titan",
+    "saturn moon",
+    "flashlight in space",
+    "cassini huygens",
+    "titan atmosphere",
+    "space science",
+    "dufkon space lab",
+    "physics"
+  ],
+  "story_mode": "type_a_predict",
+  "prop_object": "LED Flashlight",
+  "next_episode_hook": "Firing a green laser beam through Venus's dense carbon dioxide atmosphere",
+  "scenes": [
+    {
+      "index": 1,
+      "speaker": "host",
+      "clip_file": "clips/scene_01.mp4",
+      "narration": "If you shine a white flashlight on Saturn's moon Titan, will it cast a crisp white beam or turn deep orange?",
+      "flow_prompt": "Cinematic close-up of a heavy duty aluminum LED flashlight projecting a bright white beam into a split environment of clear vacuum versus dense orange smog, photorealistic 8k render, no text, no watermark",
+      "stock_query": "flashlight beam in darkness fog",
+      "source_citation": "NASA Cassini Mission Atmospheric Optics",
+      "transition": "auto",
+      "show_presenter": false
+    },
+    {
+      "index": 2,
+      "speaker": "guest",
+      "clip_file": "clips/scene_02.mp4",
+      "narration": "On Earth, light cuts straight through nitrogen. But NASA's Cassini probe revealed Titan is wrapped in thick organic smog.",
+      "flow_prompt": "Photorealistic orbital rendering of Saturn's moon Titan enveloped in a thick opaque amber hydrocarbon haze atmosphere with Saturn glowing in background, 8k resolution, no text, no watermark",
+      "stock_query": "titan saturn planet haze atmosphere",
+      "source_citation": "ESA Huygens Probe Atmospheric Data (2005)",
+      "transition": "smoothleft",
+      "show_presenter": false
+    },
+    {
+      "index": 3,
+      "speaker": "host",
+      "clip_file": "clips/scene_03.mp4",
+      "narration": "When ESA's Huygens lander descended, its onboard lamp switched on and short blue wavelengths disappeared immediately!",
+      "flow_prompt": "Detailed scientific visual of the Huygens probe descending through orange alien clouds with downward lamp beam filtering from white to deep amber, photorealistic CGI, 8k, no text, no watermark",
+      "stock_query": "huygens lander space probe titan surface",
+      "source_citation": "Tomasko et al. (2005) Nature - Huygens DISR",
+      "transition": "zoomin",
+      "show_presenter": false
+    },
+    {
+      "index": 4,
+      "speaker": "guest",
+      "clip_file": "clips/scene_04.mp4",
+      "narration": "Complex tholin particles absorb blue photons while letting red-orange light pass through at 21 psi surface pressure.",
+      "flow_prompt": "Microscopic physical simulation of atmospheric tholin aerosol particles scattering photon wavelengths, blue light absorbed while orange light passes through, photorealistic 3D diagram, 8k, no text, no watermark",
+      "stock_query": "particle light scattering optics physics simulation",
+      "source_citation": "Rayleigh and Mie Scattering in Titan Tholins",
+      "transition": "dissolve",
+      "show_presenter": false
+    },
+    {
+      "index": 5,
+      "speaker": "host",
+      "clip_file": "clips/scene_05.mp4",
+      "narration": "Your white beam turns blood orange! Next, what happens if we fire a green laser beam on Venus?",
+      "flow_prompt": "A bright flashlight beam cutting through dense orange atmosphere on Titan's surface beside liquid methane shoreline, cinematic lighting, photorealistic sci-fi render, 8k, no text, no watermark",
+      "stock_query": "glowing beam through dense smoke fog",
+      "source_citation": "Dufkon Space Lab Atmospheric Physics",
+      "transition": "wipeup",
+      "show_presenter": false
+    }
+  ],
+  "presenter_layout": "fullscreen",
+  "resolved_presenter_layout": "fullscreen",
+  "presenter_pair": "none"
+}

@@ -1,0 +1,9 @@
+{
+  "job_id": "spacelab_91_would_a_flashlight_beam_look",
+  "decision": "PASS",
+  "score": 100,
+  "reasons": [],
+  "script_hash": "90820db7ce72324f5c053b80bd64ca87d137654bc524df859ec6aebc56d6cb27",
+  "render_hash": "9f98d29591ce9b8b21f8278497efea0b9fdfa8d30059718861dabde85e833423",
+  "fallback_detected": false
+}

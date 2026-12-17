@@ -1,0 +1,89 @@
+{
+  "id": "spacelab_90_would_a_magnet_lose_its_magn",
+  "niche": "dufkon_space_lab",
+  "language": "en",
+  "category_id": "28",
+  "contains_synthetic_media": true,
+  "voice": "en-US-AndrewMultilingualNeural",
+  "voices": {
+    "host": "en-US-AndrewMultilingualNeural",
+    "guest": "en-US-AvaMultilingualNeural"
+  },
+  "voice_rate": "+6%",
+  "character_setting_bible": "Cinematic laboratory aesthetic with dark obsidian surfaces, glowing blue laser indicators, volumetric backlighting, and crisp high-contrast rim lighting, no text, no watermark",
+  "title": "Would a Magnet Lose Its Magnetism on Venus?",
+  "description": "Will an ordinary neodymium magnet lose its magnetic force in the scorching 900°F atmosphere of Venus? Watch to find out, and subscribe for our next test on liquid nitrogen at absolute zero. (AI-assisted scientific simulation where noted) #Shorts #DufkonSpaceLab",
+  "tags": [
+    "Venus magnet",
+    "Curie point",
+    "Space Lab",
+    "magnetism physics",
+    "Venus atmosphere",
+    "science experiment",
+    "neodymium magnet",
+    "extreme temperatures"
+  ],
+  "story_mode": "type_a_predict",
+  "prop_object": "",
+  "next_episode_hook": "",
+  "scenes": [
+    {
+      "index": 1,
+      "speaker": "host",
+      "clip_file": "clips/scene_01.mp4",
+      "narration": "Drop a powerful magnet into nine hundred degree heat on Venus. Does it completely die?",
+      "flow_prompt": "A glowing red neodymium magnet glowing intensely under harsh Venusian yellow skies, extreme heat distortion waves rising from volcanic rock, no text, no watermark",
+      "stock_query": "Venus surface probe",
+      "source_citation": "Venus surface temperature profile NASA JPL",
+      "transition": "auto",
+      "show_presenter": false
+    },
+    {
+      "index": 2,
+      "speaker": "guest",
+      "clip_file": "clips/scene_02.mp4",
+      "narration": "On Earth at room temperature, it holds strong. But Venus surface temperature hits 462 degrees Celsius.",
+      "flow_prompt": "Cross section diagram of a rare earth magnet showing magnetic domain alignment scattering under high thermal energy, no text, no watermark",
+      "stock_query": "magnetic domain heat simulation",
+      "source_citation": "Curie temperature threshold physics standard",
+      "transition": "smoothleft",
+      "show_presenter": false
+    },
+    {
+      "index": 3,
+      "speaker": "host",
+      "clip_file": "clips/scene_03.mp4",
+      "narration": "Look at the digital gauss meter touching the metal right here in our simulation chamber.",
+      "flow_prompt": "Digital gauss meter gauge dropping rapidly as thermal infrared lasers heat a metal alloy cube, no text, no watermark",
+      "stock_query": "digital gauss meter reading",
+      "source_citation": "Thermomagnetic test protocol",
+      "transition": "dissolve",
+      "show_presenter": false
+    },
+    {
+      "index": 4,
+      "speaker": "guest",
+      "clip_file": "clips/scene_04.mp4",
+      "narration": "NdFeB magnets hit their Curie point around 310 degrees Celsius, wiping out permanent ferromagnetism entirely.",
+      "flow_prompt": "Molecular close up of atomic spins randomizing due to thermal vibration inside a crystal lattice, no text, no watermark",
+      "stock_query": "atomic lattice thermal vibration",
+      "source_citation": "Neodymium magnet thermal demagnetization curves",
+      "transition": "zoomin",
+      "show_presenter": false
+    },
+    {
+      "index": 5,
+      "speaker": "host",
+      "clip_file": "clips/scene_05.mp4",
+      "narration": "It becomes completely non magnetic. Subscribe to see what happens at absolute zero next.",
+      "flow_prompt": "A metallic disc resting dead and inert on volcanic basalt gravel under acidic sulfur clouds, no text, no watermark",
+      "stock_query": "inert metal on planet surface",
+      "source_citation": "Thermodynamic state analysis",
+      "transition": "wipeup",
+      "show_presenter": false
+    }
+  ],
+  "presenter_layout": "fullscreen",
+  "resolved_presenter_layout": "fullscreen",
+  "presenter_pair": "none"
+}

@@ -1,0 +1,88 @@
+{
+  "id": "spacelab_92_would_a_thermometer_shatter_",
+  "niche": "dufkon_space_lab",
+  "language": "en",
+  "category_id": "28",
+  "contains_synthetic_media": true,
+  "voice": "en-US-AndrewMultilingualNeural",
+  "voices": {
+    "host": "en-US-AndrewMultilingualNeural",
+    "guest": "en-US-AvaMultilingualNeural"
+  },
+  "voice_rate": "+6%",
+  "character_setting_bible": "Cinematic high-contrast laboratory lighting, dark slate background with glowing blue and amber diagnostic readouts, sharp photorealistic details, no text, no watermark",
+  "title": "Would a Thermometer Shatter on Mercury?",
+  "description": "Will a standard glass mercury thermometer shatter on the planet Mercury, or will the extreme temperature extremes melt it first? Find out in this Space Lab simulation, and subscribe for the next extraterrestrial stress test. (AI-assisted scientific simulation where noted) #Shorts #DufkonSpaceLab",
+  "tags": [
+    "planet mercury",
+    "thermometer test",
+    "space lab",
+    "surface temperature",
+    "extreme physics",
+    "nasa science",
+    "solar system"
+  ],
+  "story_mode": "type_a_predict",
+  "prop_object": "",
+  "next_episode_hook": "",
+  "scenes": [
+    {
+      "index": 1,
+      "speaker": "host",
+      "clip_file": "clips/scene_01.mp4",
+      "narration": "Drop a glass thermometer on planet Mercury: does it instantly shatter from the heat, or survive?",
+      "flow_prompt": "Extreme closeup of a glowing glass laboratory thermometer sitting on cracked volcanic rock under a blazing sun, volumetric lens flare, photorealistic, cinematic lighting, no text, no watermark",
+      "stock_query": "mercury planet surface",
+      "source_citation": "NASA MESSENGER Surface Temperature Data",
+      "transition": "auto",
+      "show_presenter": false
+    },
+    {
+      "index": 2,
+      "speaker": "guest",
+      "clip_file": "clips/scene_02.mp4",
+      "narration": "On Earth, standard glass maxes out at nine hundred degrees Fahrenheit. But Mercury swings from negative three hundred to eight hundred degrees.",
+      "flow_prompt": "Thermal radiation cross-section of a digital pyrometer scanning glowing basalt rock fields, intense infrared heat waves shimmering, no text, no watermark",
+      "stock_query": "infrared thermal imaging",
+      "source_citation": "Thermal physics of silicate glasses",
+      "transition": "smoothleft",
+      "show_presenter": false
+    },
+    {
+      "index": 3,
+      "speaker": "host",
+      "clip_file": "clips/scene_03.mp4",
+      "narration": "Watch the thermal stress gauge spike the exact second sunlight hits the calibration bulb.",
+      "flow_prompt": "Digital pressure and temperature diagnostic gauge rapidly ticking upward into deep red zones, metallic telemetry panel, studio lighting, no text, no watermark",
+      "stock_query": "digital gauge telemetry",
+      "source_citation": "Thermal shock coefficients of borosilicate",
+      "transition": "zoomin",
+      "show_presenter": false
+    },
+    {
+      "index": 4,
+      "speaker": "guest",
+      "clip_file": "clips/scene_04.mp4",
+      "narration": "Thermal shock fractures the molecular lattice in milliseconds, causing explosive micro-cracks before the fluid even boils.",
+      "flow_prompt": "Macro slow motion shot of a glass vial cracking under extreme thermal gradient, microscopic fracture lines glowing orange, no text, no watermark",
+      "stock_query": "glass thermal shock",
+      "source_citation": "ASTM C1525 Thermal Shock Standard",
+      "transition": "dissolve",
+      "show_presenter": false
+    },
+    {
+      "index": 5,
+      "speaker": "host",
+      "clip_file": "clips/scene_05.mp4",
+      "narration": "It shatters instantly. Next in Space Lab: can titanium survive a dive into Venus?",
+      "flow_prompt": "Sparks flying off a stressed metallic sensor probe against a dark space background, glowing telemetry embers, cinematic rim lighting, no text, no watermark",
+      "stock_query": "titanium probe spark",
+      "source_citation": "Venus atmospheric entry thermal loads",
+      "transition": "circleopen",
+      "show_presenter": false
+    }
+  ],
+  "presenter_layout": "fullscreen",
+  "resolved_presenter_layout": "fullscreen",
+  "presenter_pair": "none"
+}

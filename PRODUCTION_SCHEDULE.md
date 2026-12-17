@@ -1,11 +1,11 @@
 # BẢNG ĐỐI CHIẾU SẢN XUẤT & LỊCH ĐĂNG YOUTUBE SHORTS (Dufkon)
 
-- **Cập nhật lần cuối:** `2026-12-18T00:24:49.190287+07:00`
+- **Cập nhật lần cuối:** `2026-12-18T02:11:52.292515+07:00`
 - **Kênh YouTube:** `Dufkon` (`UCVEH1Fr34ceSw4FY27i656A`)
 - **Khung giờ đăng cố định:** `02:00, 19:00` hàng ngày (`2 video/ngày`, Múi giờ `+07:00`)
-- **Tổng số Job đã tạo:** `102` | **Đã Render MP4:** `101` | **Đã Upload & Lên lịch:** `101`
-- **Số video đã Công khai (Public):** `48` | **Quỹ dự trữ đã hẹn giờ:** `53 video (26.5 ngày)`
-- **Số video bỏ sót chưa lên lịch (Orphans):** `1` (spacelab_92_would_a_thermometer_shatter_)
+- **Tổng số Job đã tạo:** `102` | **Đã Render MP4:** `102` | **Đã Upload & Lên lịch:** `102`
+- **Số video đã Công khai (Public):** `49` | **Quỹ dự trữ đã hẹn giờ:** `53 video (26.5 ngày)`
+- **Số video bỏ sót chưa lên lịch (Orphans):** `0` (Không có - 0% bỏ sót)
 
 | STT | Mã Job (`job_id`) | Video ID | Trạng thái YouTube | Lịch phát sóng (`+07:00`) | Thời lượng / Size | Views / Likes | Tiêu đề |
 | :-: | :--- | :--- | :--- | :--- | :---: | :---: | :--- |
@@ -53,11 +53,11 @@
 | 42 | `batch_39_what_if_the_mariana_trench_e` | [`9CSMUKjAigI`](https://www.youtube.com/shorts/9CSMUKjAigI) | **PUBLIC_LIVE** | `2026-12-14T19:00:00+07:00` | 28.51s / 27.3 MB | 1215 views / 6 likes | What If The Mariana Trench Drained Into Earth's Core? |
 | 43 | `hist_01_cleopatra_real_face` | [`ooum-w2AnM0`](https://www.youtube.com/shorts/ooum-w2AnM0) | **PUBLIC_LIVE** | `2026-12-15T02:00:00+07:00` | 29.33s / 34.38 MB | 147 views / 0 likes | What Cleopatra REALLY Looked Like: Coin Proof |
 | 44 | `sci_26_carrington_solar_superflare` | [`r7MfPFG2WKE`](https://www.youtube.com/shorts/r7MfPFG2WKE) | **PUBLIC_LIVE** | `2026-12-15T19:00:00+07:00` | 32.35s / 34.48 MB | 71 views / 0 likes | What If A Carrington Solar Superflare Hit Earth Today? |
-| 45 | `hist_02_tutankhamun_ct_scan` | [`dB3NZ_j1WzE`](https://www.youtube.com/shorts/dB3NZ_j1WzE) | **PUBLIC_LIVE** | `2026-12-16T02:00:00+07:00` | 24.9s / 37.3 MB | 1038 views / 18 likes | King Tut's Face: Golden Mask vs. 2005 CT-Scan |
+| 45 | `hist_02_tutankhamun_ct_scan` | [`dB3NZ_j1WzE`](https://www.youtube.com/shorts/dB3NZ_j1WzE) | **PUBLIC_LIVE** | `2026-12-16T02:00:00+07:00` | 24.9s / 37.3 MB | 1041 views / 18 likes | King Tut's Face: Golden Mask vs. 2005 CT-Scan |
 | 46 | `sci_27_mars_replaces_moon` | [`R7CwCy92_Hw`](https://www.youtube.com/shorts/R7CwCy92_Hw) | **PUBLIC_LIVE** | `2026-12-16T19:00:00+07:00` | 27.81s / 26.3 MB | 573 views / 3 likes | What If Mars Replaced Our Moon Tonight? |
-| 47 | `hist_03_polychrome_greek_statues` | [`y4VRB10lSJs`](https://www.youtube.com/shorts/y4VRB10lSJs) | **PUBLIC_LIVE** | `2026-12-17T02:00:00+07:00` | 29.83s / 51.72 MB | 172 views / 0 likes | The Lie About White Marble Statues They Taught You |
+| 47 | `hist_03_polychrome_greek_statues` | [`y4VRB10lSJs`](https://www.youtube.com/shorts/y4VRB10lSJs) | **PUBLIC_LIVE** | `2026-12-17T02:00:00+07:00` | 29.83s / 51.72 MB | 170 views / 0 likes | The Lie About White Marble Statues They Taught You |
 | 48 | `sci_28_pure_oxygen_atmosphere` | [`T01Wx0I2tDg`](https://www.youtube.com/shorts/T01Wx0I2tDg) | **PUBLIC_LIVE** | `2026-12-17T19:00:00+07:00` | 32.97s / 49.02 MB | 59 views / 0 likes | What If Earth's Air Turned To 100% Pure Oxygen? |
-| 49 | `hist_04_greek_gods_anthropology` | [`NvOZckvTlN4`](https://www.youtube.com/shorts/NvOZckvTlN4) | **SCHEDULED_ON_YOUTUBE** | `2026-12-18T02:00:00+07:00` | 31.44s / 46.16 MB | 0 views / 0 likes | What Ancient Greek Gods REALLY Looked Like |
+| 49 | `hist_04_greek_gods_anthropology` | [`NvOZckvTlN4`](https://www.youtube.com/shorts/NvOZckvTlN4) | **PUBLIC_LIVE** | `2026-12-18T02:00:00+07:00` | 31.44s / 46.16 MB | 1 views / 0 likes | What Ancient Greek Gods REALLY Looked Like |
 | 50 | `sci_29_europa_subsurface_ocean` | [`kObp7NBRBNE`](https://www.youtube.com/shorts/kObp7NBRBNE) | **SCHEDULED_ON_YOUTUBE** | `2026-12-18T19:00:00+07:00` | 34.73s / 39.33 MB | 0 views / 0 likes | Diving 100km Into Europa's Hidden Ocean! |
 | 51 | `hist_05_julius_caesar_tusculum` | [`0lOj-74Ug2I`](https://www.youtube.com/shorts/0lOj-74Ug2I) | **SCHEDULED_ON_YOUTUBE** | `2026-12-19T02:00:00+07:00` | 34.96s / 38.17 MB | 0 views / 0 likes | Julius Caesar's Real Face Revealed by 44 BC Bust |
 | 52 | `spacelab_a4_moon_compass` | [`n0nUwhpKo5I`](https://www.youtube.com/shorts/n0nUwhpKo5I) | **SCHEDULED_ON_YOUTUBE** | `2026-12-19T19:00:00+07:00` | 35.27s / 37.99 MB | 0 views / 0 likes | Would a Compass Work on the Moon? |
@@ -110,4 +110,4 @@
 | 99 | `spacelab_89_would_a_helium_balloon_sink_` | [`qJtuOr9Lux4`](https://www.youtube.com/shorts/qJtuOr9Lux4) | **SCHEDULED_ON_YOUTUBE** | `2027-01-11T02:00:00+07:00` | 31.1s / 13.65 MB | 0 views / 0 likes | Would a Helium Balloon Sink on Jupiter? |
 | 100 | `spacelab_90_would_a_magnet_lose_its_magn` | [`ZT8qd7lP8nw`](https://www.youtube.com/shorts/ZT8qd7lP8nw) | **SCHEDULED_ON_YOUTUBE** | `2027-01-11T19:00:00+07:00` | 32.42s / 8.11 MB | 0 views / 0 likes | Would a Magnet Lose Its Magnetism on Venus? |
 | 101 | `spacelab_91_would_a_flashlight_beam_look` | [`tkaK1SD-dXU`](https://www.youtube.com/shorts/tkaK1SD-dXU) | **SCHEDULED_ON_YOUTUBE** | `2027-01-12T02:00:00+07:00` | 36.57s / 15.61 MB | 0 views / 0 likes | Would a Flashlight Beam Look Orange on Titan? |
-| 102 | `spacelab_92_would_a_thermometer_shatter_` | ❌ Chưa upload | **ORPHAN_UNSCHEDULED** | `Chưa hẹn giờ` | Chưa render | 0 views / 0 likes | Would a Thermometer Shatter on Mercury? |
+| 102 | `spacelab_92_would_a_thermometer_shatter_` | [`Cc-M54oJ--0`](https://www.youtube.com/shorts/Cc-M54oJ--0) | **SCHEDULED_ON_YOUTUBE** | `2027-01-12T19:00:00+07:00` | 32.13s / 11.86 MB | 0 views / 0 likes | Would a Thermometer Shatter on Mercury? |

@@ -1,0 +1,9 @@
+{
+  "job_id": "spacelab_92_would_a_thermometer_shatter_",
+  "decision": "PASS",
+  "score": 100,
+  "reasons": [],
+  "script_hash": "13de2d056908a0907bd1b8482cb577903a01f25f422853effe982d51d30b0c69",
+  "render_hash": "4436bb3e19bb685ce7fa4597179c1c0c610e5055fe16c8ece100410706c9166e",
+  "fallback_detected": false
+}

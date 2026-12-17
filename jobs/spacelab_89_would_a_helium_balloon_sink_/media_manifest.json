@@ -10,7 +10,7 @@
       "commercial_allowed": true,
       "checksum_sha256": "f6b31811635d7661b5579180ec2fae7fd447f535569c311acf5e4c8b8bd013c5",
       "local_path": "clips/scene_01.jpg",
-      "fetched_at": "2026-12-16T19:41:31.728525+00:00"
+      "fetched_at": "2026-12-17T06:50:24.759506+00:00"
     },
     {
       "scene_index": 2,
@@ -21,7 +21,7 @@
       "commercial_allowed": true,
       "checksum_sha256": "06107056e45c02526c3300d0a697d9190e909055598315145caa4e05e7172045",
       "local_path": "clips/scene_02.mp4",
-      "fetched_at": "2026-12-16T19:41:34.401803+00:00"
+      "fetched_at": "2026-12-17T06:50:26.160815+00:00"
     },
     {
       "scene_index": 3,
@@ -32,7 +32,7 @@
       "commercial_allowed": true,
       "checksum_sha256": "ec658407382920ed13e01927cb6402ca9eae7a602ce1e6bcb8f05ed6d51d7487",
       "local_path": "clips/scene_03.jpg",
-      "fetched_at": "2026-12-16T19:41:36.437193+00:00"
+      "fetched_at": "2026-12-17T06:50:26.921933+00:00"
     },
     {
       "scene_index": 4,
@@ -43,18 +43,18 @@
       "commercial_allowed": true,
       "checksum_sha256": "71f5154ddc61cfaff9667c70fe5b5a9708b720b6fb2046afdc8e3edc614052c3",
       "local_path": "clips/scene_04.mp4",
-      "fetched_at": "2026-12-16T19:41:38.955713+00:00"
+      "fetched_at": "2026-12-17T06:50:27.996975+00:00"
     },
     {
       "scene_index": 5,
-      "source_provider": "wikimedia",
-      "source_url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Fictional_planet_system_ramses_1.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "matched_query": "planet float equilibrium",
-      "license_name": "Wikimedia Commons (Check Attribution)",
+      "source_provider": "nasa",
+      "source_url": "http://images-assets.nasa.gov/video/ksc_020105_why_jpl/ksc_020105_why_jpl~mobile.mp4",
+      "matched_query": "planet float",
+      "license_name": "NASA Public Domain (No Copyright)",
       "commercial_allowed": true,
-      "checksum_sha256": "6a6c99b014d1274f719bd60b24ac4260cdd36631250304a898a9727baed41a91",
-      "local_path": "clips/scene_05.png",
-      "fetched_at": "2026-12-16T19:41:40.172750+00:00"
+      "checksum_sha256": "33284139ed35da4e7b3f822f621547f93d192ba4c783b1d40a5794e967f02e9c",
+      "local_path": "clips/scene_05.mp4",
+      "fetched_at": "2026-12-17T06:50:29.074588+00:00"
     }
   ]
 }

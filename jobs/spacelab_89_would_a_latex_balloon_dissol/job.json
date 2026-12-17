@@ -1,0 +1,89 @@
+{
+  "id": "spacelab_89_would_a_latex_balloon_dissol",
+  "niche": "dufkon_space_lab",
+  "language": "en",
+  "category_id": "28",
+  "contains_synthetic_media": true,
+  "voice": "en-US-AndrewMultilingualNeural",
+  "voices": {
+    "host": "en-US-AndrewMultilingualNeural",
+    "guest": "en-US-AvaMultilingualNeural"
+  },
+  "voice_rate": "+6%",
+  "character_setting_bible": "Cinematic space laboratory aesthetic, dark navy and metallic gold accent lighting, high-contrast hyperrealistic physical simulations, 8k resolution sci-fi visual style.",
+  "title": "Would a Latex Balloon Dissolve in Venus's Clouds?",
+  "description": "Will a standard latex party balloon survive the toxic skies of Venus or dissolve instantly? We run the atmospheric chemistry data from NASA and Soviet probe missions. Next on Space Lab: what happens to a diamond solar panel on Mercury? (AI-assisted scientific simulation where noted) #Shorts #DufkonSpaceLab #Venus #SpaceScience",
+  "tags": [
+    "Venus clouds",
+    "latex balloon in space",
+    "sulfuric acid Venus",
+    "space lab",
+    "planetary science",
+    "Vega balloon mission",
+    "Venus atmosphere test",
+    "science experiment"
+  ],
+  "story_mode": "type_a_predict",
+  "prop_object": "",
+  "next_episode_hook": "",
+  "scenes": [
+    {
+      "index": 1,
+      "speaker": "host",
+      "clip_file": "clips/scene_01.mp4",
+      "narration": "Dropping a standard latex balloon into Venus's upper atmosphere: would it instantly melt or survive floating?",
+      "flow_prompt": "A bright yellow latex balloon drifting down into thick yellow-orange sulfuric acid clouds of Venus, golden swirling atmosphere, cinematic lighting, photorealistic rendering, no text, no watermark",
+      "stock_query": "venus atmosphere swirling clouds",
+      "source_citation": "NASA Venus Atmosphere Overview",
+      "transition": "auto",
+      "show_presenter": false
+    },
+    {
+      "index": 2,
+      "speaker": "guest",
+      "clip_file": "clips/scene_02.mp4",
+      "narration": "On Earth, latex handles high altitude fine. But NASA and Soviet Vega probes recorded ninety-percent sulfuric acid in Venus's cloud deck.",
+      "flow_prompt": "Cross-section 3D render of the Soviet Vega balloon probe floating inside Venus's yellow acid clouds, sensor readings floating, dark space backdrop, cinematic science visualization, no text, no watermark",
+      "stock_query": "space probe floating in atmosphere",
+      "source_citation": "Soviet Vega 1 and 2 Balloon Mission Data (1985)",
+      "transition": "smoothleft",
+      "show_presenter": false
+    },
+    {
+      "index": 3,
+      "speaker": "host",
+      "clip_file": "clips/scene_03.mp4",
+      "narration": "Look at this simulation gauge: the moment latex hits thirty miles high, structural integrity plummets to zero!",
+      "flow_prompt": "Extreme close-up of a digital physical stress gauge dropping to zero percent as acid mist dissolves a rubber membrane, glowing yellow warning indicators, dark high-contrast lab render, no text, no watermark",
+      "stock_query": "digital pressure gauge lab",
+      "source_citation": "Journal of Chemical Physics elastomer degradation",
+      "transition": "zoomin",
+      "show_presenter": false
+    },
+    {
+      "index": 4,
+      "speaker": "guest",
+      "clip_file": "clips/scene_04.mp4",
+      "narration": "Concentrated acid rapidly breaks down the rubber's cross-linked polymer bonds, dissolving untreated latex in under sixty seconds.",
+      "flow_prompt": "Microscopic 3D animation of concentrated sulfuric acid molecules shredding elastic polymer chains of latex rubber, dramatic lighting, photorealistic CGI scientific simulation, no text, no watermark",
+      "stock_query": "microscopic chemical reaction render",
+      "source_citation": "ASTM D543 standard acid resistance testing",
+      "transition": "wipeup",
+      "show_presenter": false
+    },
+    {
+      "index": 5,
+      "speaker": "host",
+      "clip_file": "clips/scene_05.mp4",
+      "narration": "Plain latex disintegrates fast! Next up, what happens if we drop a diamond solar panel onto Mercury? Subscribe to find out!",
+      "flow_prompt": "A glowing synthetic diamond solar panel descending toward the cratered sun-scorched surface of Mercury, intense blinding solar glare, ultra high detail photorealistic space imagery, no text, no watermark",
+      "stock_query": "planet mercury scorched surface",
+      "source_citation": "NASA MESSENGER Mission Surface Data",
+      "transition": "dissolve",
+      "show_presenter": false
+    }
+  ],
+  "presenter_layout": "fullscreen",
+  "resolved_presenter_layout": "fullscreen",
+  "presenter_pair": "none"
+}

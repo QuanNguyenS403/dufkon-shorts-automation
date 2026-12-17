@@ -1,0 +1,9 @@
+{
+  "job_id": "spacelab_89_would_a_latex_balloon_dissol",
+  "decision": "PASS",
+  "score": 100,
+  "reasons": [],
+  "script_hash": "3f99e3d34a05834298cdb4d08bffa6baa1db9c5fa71113081d8c24a9299c6285",
+  "render_hash": "e324433ca777f75c46f76c229500210a592c2ca4acc89db310999d5796551372",
+  "fallback_detected": false
+}

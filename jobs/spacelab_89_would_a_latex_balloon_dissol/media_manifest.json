@@ -1,0 +1,60 @@
+{
+  "job_id": "spacelab_89_would_a_latex_balloon_dissol",
+  "assets": [
+    {
+      "scene_index": 1,
+      "source_provider": "nasa",
+      "source_url": "http://images-assets.nasa.gov/video/GSFC_20160620_Venus_m12208_ElectricWind/GSFC_20160620_Venus_m12208_ElectricWind~small.mp4",
+      "matched_query": "venus atmosphere",
+      "license_name": "NASA Public Domain (No Copyright)",
+      "commercial_allowed": true,
+      "checksum_sha256": "b52f04450278c6c7110eef5232d17fc1b6e3892c4969d1af5a4260a8c3e84a42",
+      "local_path": "clips\\scene_01.mp4",
+      "fetched_at": "2026-12-17T13:18:06.731951+00:00"
+    },
+    {
+      "scene_index": 2,
+      "source_provider": "nasa",
+      "source_url": "http://images-assets.nasa.gov/video/ksc_020105_why_jpl/ksc_020105_why_jpl~mobile.mp4",
+      "matched_query": "space probe floating in atmosphere",
+      "license_name": "NASA Public Domain (No Copyright)",
+      "commercial_allowed": true,
+      "checksum_sha256": "33284139ed35da4e7b3f822f621547f93d192ba4c783b1d40a5794e967f02e9c",
+      "local_path": "clips\\scene_02.mp4",
+      "fetched_at": "2026-12-17T13:18:11.989252+00:00"
+    },
+    {
+      "scene_index": 3,
+      "source_provider": "wikimedia",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/HYBLA_GOLD_PRESSURE_GAUGE_INST%2C_NEVADA_TEST_SITE_-_DPLA_-_3f44755a923f71dcfbb5d15d520cf5cd.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "matched_query": "digital pressure gauge lab",
+      "license_name": "Wikimedia Commons (Check Attribution)",
+      "commercial_allowed": true,
+      "checksum_sha256": "3dbb396613f4f2cdab250c33a249585340d65a53109673344d9858b1f07b8120",
+      "local_path": "clips\\scene_03.jpg",
+      "fetched_at": "2026-12-17T13:18:17.090325+00:00"
+    },
+    {
+      "scene_index": 4,
+      "source_provider": "nasa",
+      "source_url": "http://images-assets.nasa.gov/image/sts085-502-104/sts085-502-104~orig.jpg",
+      "matched_query": "microscopic chemical",
+      "license_name": "NASA Public Domain (No Copyright)",
+      "commercial_allowed": true,
+      "checksum_sha256": "32d6c54bd37fabe12cf0e852a1b40036114ea09846a3220e7e810d2e6d9b5727",
+      "local_path": "clips\\scene_04.jpg",
+      "fetched_at": "2026-12-17T13:18:23.396861+00:00"
+    },
+    {
+      "scene_index": 5,
+      "source_provider": "nasa",
+      "source_url": "http://images-assets.nasa.gov/video/GSFC_20160601_Mercury_m12268_Transit/GSFC_20160601_Mercury_m12268_Transit~small.mp4",
+      "matched_query": "planet mercury",
+      "license_name": "NASA Public Domain (No Copyright)",
+      "commercial_allowed": true,
+      "checksum_sha256": "b40221033d1e8965887537b205dd0b27058b7870484584e115b3db054dac12d8",
+      "local_path": "clips\\scene_05.mp4",
+      "fetched_at": "2026-12-17T13:18:32.296980+00:00"
+    }
+  ]
+}

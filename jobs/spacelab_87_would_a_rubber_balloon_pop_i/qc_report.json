@@ -1,0 +1,9 @@
+{
+  "job_id": "spacelab_87_would_a_rubber_balloon_pop_i",
+  "decision": "PASS",
+  "score": 100,
+  "reasons": [],
+  "script_hash": "0639ca8f93ead156a2a3530a601c828e96c186bb60463427f142ba7d5f3e9ce4",
+  "render_hash": "9791396c7b45f25d188a074742ea73054d69f3a5d37d9f890f4d351853c8485d",
+  "fallback_detected": false
+}

@@ -1,0 +1,9 @@
+{
+  "job_id": "spacelab_88_would_a_candle_burn_on_mars",
+  "decision": "PASS",
+  "score": 100,
+  "reasons": [],
+  "script_hash": "d1e3c3029bb451ecc83c4e45e0349d81134ab363d9fd5042c581f4bfbb454353",
+  "render_hash": "168cafafd3522dec47531ee99ab9df3d77621fc9cfa044acd35271d6eb1188ee",
+  "fallback_detected": false
+}

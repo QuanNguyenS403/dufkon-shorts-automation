@@ -45,7 +45,7 @@ Before generating `job.json`, lock an 8-field episode brief:
 ## Step 3: Evidence-First Visual & Audio Assembly (9:16)
 - Write a 1-sentence functional spec per scene (e.g., *"freeze-frame horizontal line proving hammer and feather touch lunar soil on the exact same frame"*).
 - **Ban irrelevant human/office B-roll** during physical explanations (never show generic people behind desks when explaining planetary pressure/temperature).
-- **Fullscreen Evidence Default:** Keep `presenter_layout` set to `fullscreen` for `dufkon_space_lab` (avoid split-screen AI avatars with lip-sync drift). Place any `end_card_overlay` in the upper-middle safe zone (`y ≈ 220–420px`, last `3.5s`) so it never collides with `MarginV=430` subtitles.
+- **Output Frame & Fullscreen Evidence Default:** Every rendered Short MUST be vertical **`9:16`** at **`1080 x 1920` px (Full HD)** (`SAR=1:1`, `DAR=9:16`). Keep `presenter_layout` locked to `fullscreen` (`allow_unsynced_presenter: false`) to prevent lip-sync drift. Frame non-9:16 media inside the safe box (`900x1080` at `y=220–1300`) over a blurred `1080x1920` backdrop without destructive center-cropping, keep subtitles inside `MarginL=60, MarginR=165, MarginV=500`, and place any `end_card_overlay` in `y ≈ 220–420px` (last `3.5s`) so it never collides with captions or YouTube UI.
 - **Separate Archival Evidence vs. Simulation:**
   - Label realistic AI/CGI reconstructions with `"Simulation"` or `"Illustration"` on-screen, and set `contains_synthetic_media: true`.
   - Verify per-file credits on NASA assets for third-party copyright restrictions; record source ID, author/license, clip timestamp, and reviewer in `media_manifest.json`.
@@ -57,6 +57,7 @@ Run `python scripts/qc_gate.py --job jobs/<job_id>` AND verify:
 2. Final 2 seconds of rendered MP4 have **no unintended black frame** and no generic fallback CTA.
 3. Pass two playback checks: **(a) Muted mobile view** (visual proof answers the question without audio) and **(b) Audio-only listen** (natural pacing, crisp beat before reveal).
 4. Confirm `qc_gate.py` reads `ledger.get("videos", [])` (not `"records"`) and `build_fallback_job_spec()` is disabled for `dufkon_space_lab`.
+5. Confirm `qc_gate.py` verifies exact `1080x1920` (`9:16`, `SAR=1:1`, `DAR=9:16`) and rejects any `split`/`hybrid` unsynced presenter layout.
 
 ## Step 5: Channel Packaging & Episode Chaining (`@dufkon`)
 - **Banner:** `What would happen on another world?`

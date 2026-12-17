@@ -1,0 +1,88 @@
+{
+  "id": "spacelab_88_would_a_candle_burn_on_mars",
+  "niche": "dufkon_space_lab",
+  "language": "en",
+  "category_id": "28",
+  "contains_synthetic_media": true,
+  "voice": "en-US-AndrewMultilingualNeural",
+  "voices": {
+    "host": "en-US-AndrewMultilingualNeural",
+    "guest": "en-US-AvaMultilingualNeural"
+  },
+  "voice_rate": "+6%",
+  "character_setting_bible": "Cinematic laboratory aesthetic with dark obsidian surfaces, stark high-contrast rim lighting in cold cobalt blue and warm amber, highly detailed 8k macro photography style, no text, no watermark",
+  "title": "Would a Candle Burn on Mars?",
+  "description": "If you lit a birthday candle on the Martian surface, would the flame survive the thin atmosphere, or instantly extinguish? Watch to find out what NASA data reveals! (AI-assisted scientific simulation where noted) #Shorts #DufkonSpaceLab",
+  "tags": [
+    "Mars candle",
+    "space experiment",
+    "Mars atmosphere",
+    "NASA science",
+    "physics experiments",
+    "Dufkon Space Lab",
+    "science shorts"
+  ],
+  "story_mode": "type_a_predict",
+  "prop_object": "wax candle",
+  "next_episode_hook": "testing how a jet engine ignites in the vacuum of a lunar lava tube",
+  "scenes": [
+    {
+      "index": 1,
+      "speaker": "host",
+      "clip_file": "clips/scene_01.mp4",
+      "narration": "If you strike a match and light a candle on Mars, does the flame roar to life or vanish instantly?",
+      "flow_prompt": "A single red wax candle burning on a desolate, rust-colored Martian rock field under a dim amber sky, sharp focus, cinematic rim lighting, no text, no watermark",
+      "stock_query": "Mars surface landscape",
+      "source_citation": "NASA Mars Atmosphere and Volatile Evolution Mission",
+      "transition": "auto",
+      "show_presenter": false
+    },
+    {
+      "index": 2,
+      "speaker": "guest",
+      "clip_file": "clips/scene_02.mp4",
+      "narration": "Earth candles rely on twenty-one percent oxygen and thick air currents, but Mars throws a completely different curveball.",
+      "flow_prompt": "Cross section diagram of an Earth candle flame showing convection currents and oxygen flow in one atmosphere of pressure, high contrast, no text, no watermark",
+      "stock_query": "candle flame close up",
+      "source_citation": "Standard atmospheric chemistry textbook",
+      "transition": "smoothleft",
+      "show_presenter": false
+    },
+    {
+      "index": 3,
+      "speaker": "host",
+      "clip_file": "clips/scene_03.mp4",
+      "narration": "Look at this digital pressure gauge reading just zero point nine psi of carbon dioxide.",
+      "flow_prompt": "Extreme close-up of a futuristic digital pressure gauge glowing with amber numbers on a dark metallic panel, shallow depth of field, no text, no watermark",
+      "stock_query": "digital pressure gauge",
+      "source_citation": "NASA Curiosity Rover Environmental Monitoring Station",
+      "transition": "zoomin",
+      "show_presenter": false
+    },
+    {
+      "index": 4,
+      "speaker": "guest",
+      "clip_file": "clips/scene_04.mp4",
+      "narration": "Because the air is ninety-five percent carbon dioxide and extremely thin, the flame stretches into a faint, ghost-like blue sphere.",
+      "flow_prompt": "A microscopic view of a distorted blue flame struggling to maintain combustion in a low pressure carbon dioxide chamber, dramatic lighting, no text, no watermark",
+      "stock_query": "blue flame micro",
+      "source_citation": "NASA combustion research in reduced gravity and pressure",
+      "transition": "dissolve",
+      "show_presenter": false
+    },
+    {
+      "index": 5,
+      "speaker": "host",
+      "clip_file": "clips/scene_05.mp4",
+      "narration": "Yes, it burns, but barely! Next time, we are testing how a jet engine ignites inside a lunar lava tube.",
+      "flow_prompt": "A glowing plasma jet test inside a dark, cavernous underground lava tube on the Moon, cinematic lighting, no text, no watermark",
+      "stock_query": "lunar lava tube",
+      "source_citation": "NASA Lunar Reconnaissance Orbiter data on lava tubes",
+      "transition": "circleopen",
+      "show_presenter": false
+    }
+  ],
+  "presenter_layout": "fullscreen",
+  "resolved_presenter_layout": "fullscreen",
+  "presenter_pair": "none"
+}

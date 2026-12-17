@@ -1,0 +1,9 @@
+{
+  "job_id": "spacelab_86_would_a_pendulum_stopwatch_r",
+  "decision": "PASS",
+  "score": 100,
+  "reasons": [],
+  "script_hash": "3eba4aba4230435bf35d89834441aad4c2280b9e04afb196626d29f9b76e93ac",
+  "render_hash": "816da2aae3061245c6221f9c2cef080313dadf9321038fa58222b3038df42ffe",
+  "fallback_detected": false
+}

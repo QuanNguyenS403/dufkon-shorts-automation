@@ -1,0 +1,89 @@
+{
+  "id": "spacelab_85_would_a_flashlight_beam_curv",
+  "niche": "dufkon_space_lab",
+  "language": "en",
+  "category_id": "28",
+  "contains_synthetic_media": true,
+  "voice": "en-US-AndrewMultilingualNeural",
+  "voices": {
+    "host": "en-US-AndrewMultilingualNeural",
+    "guest": "en-US-AvaMultilingualNeural"
+  },
+  "voice_rate": "+6%",
+  "character_setting_bible": "Photorealistic space physics simulation with deep amber and orange planetary lighting, dramatic volcanic basalt terrain, atmospheric volumetric haze, hyper-detailed rendering, cinematic rim light, crisp optical beam effects, no text, no watermark",
+  "title": "Would a Flashlight Beam Curve on Venus?",
+  "description": "Can extreme atmospheric pressure bend a simple light beam on the surface of Venus? We test how super-refraction twists light photons on Earth's twin planet. Next up: what happens to a laser beam inside Jupiter's metallic hydrogen ocean? (AI-assisted scientific simulation where noted) #Shorts #DufkonSpaceLab #Physics #Venus",
+  "tags": [
+    "venus flashlight",
+    "light bending venus",
+    "atmospheric refraction",
+    "venus atmosphere pressure",
+    "physics simulation",
+    "space lab",
+    "dufkon space lab",
+    "science shorts"
+  ],
+  "story_mode": "type_a_predict",
+  "prop_object": "tactical LED flashlight",
+  "next_episode_hook": "Laser beam test inside Jupiter's metallic hydrogen ocean",
+  "scenes": [
+    {
+      "index": 1,
+      "speaker": "host",
+      "clip_file": "clips/scene_01.mp4",
+      "narration": "If you shine a powerful flashlight on Venus, does the beam travel straight, or does it visibly curve?",
+      "flow_prompt": "A high-powered tactical flashlight emitting a bright beam into a thick yellow-orange alien planetary atmosphere, hyper-detailed physics visualization, volumetric light ray, high contrast lighting, no text, no watermark",
+      "stock_query": "flashlight beam atmosphere space",
+      "source_citation": "Fermat's Principle & Atmospheric Optics",
+      "transition": "auto",
+      "show_presenter": false
+    },
+    {
+      "index": 2,
+      "speaker": "guest",
+      "clip_file": "clips/scene_02.mp4",
+      "narration": "On Earth, light travels straight. But Venus packs ninety-two atmospheres of dense carbon dioxide at ground level.",
+      "flow_prompt": "Side-by-side visual comparison, clear Earth atmosphere showing straight light ray versus dense Venusian carbon dioxide gas layer, ultra-realistic sci-fi render, volumetric dust, no text, no watermark",
+      "stock_query": "venus atmosphere surface simulation",
+      "source_citation": "NASA Venus Atmosphere Model & Venera Mission Data",
+      "transition": "smoothleft",
+      "show_presenter": false
+    },
+    {
+      "index": 3,
+      "speaker": "host",
+      "clip_file": "clips/scene_03.mp4",
+      "narration": "Look at this optical simulation. The light beam literally arcs downward toward the glowing basalt surface!",
+      "flow_prompt": "A vivid light beam bending gracefully downward in a curved arc toward glowing cracked basalt terrain, dense amber atmosphere gradient, dramatic cinematic lighting, photorealistic physics, no text, no watermark",
+      "stock_query": "light refraction bending beam",
+      "source_citation": "CO2 Refractive Index Gradient at 92 Bar",
+      "transition": "zoomin",
+      "show_presenter": false
+    },
+    {
+      "index": 4,
+      "speaker": "guest",
+      "clip_file": "clips/scene_04.mp4",
+      "narration": "At thirteen hundred psi, extreme super-refraction bends photons faster than the planet's curvature, warping the horizon.",
+      "flow_prompt": "Macro cross-section graphic of light photons curving downward along the curvature of a planet in a dense atmosphere layer, amber photon trail, hyper-detailed optical diagram, no text, no watermark",
+      "stock_query": "atmospheric superrefraction physics diagram",
+      "source_citation": "Journal of Atmospheric Sciences - Terrestrial Super-refraction",
+      "transition": "dissolve",
+      "show_presenter": false
+    },
+    {
+      "index": 5,
+      "speaker": "host",
+      "clip_file": "clips/scene_05.mp4",
+      "narration": "So light really curves on Venus! Next, what happens to a laser inside Jupiter's metallic hydrogen ocean?",
+      "flow_prompt": "A powerful green laser beam penetrating deep into a turbulent swirling blue ocean of liquid metallic hydrogen on Jupiter, epic sci-fi physics simulation, cinematic volumetric render, no text, no watermark",
+      "stock_query": "jupiter interior metallic hydrogen",
+      "source_citation": "Jupiter High-Pressure Metallic Hydrogen Models",
+      "transition": "wipeup",
+      "show_presenter": false
+    }
+  ],
+  "presenter_layout": "fullscreen",
+  "resolved_presenter_layout": "fullscreen",
+  "presenter_pair": "none"
+}

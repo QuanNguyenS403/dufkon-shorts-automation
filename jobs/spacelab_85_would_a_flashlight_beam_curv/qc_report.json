@@ -1,0 +1,9 @@
+{
+  "job_id": "spacelab_85_would_a_flashlight_beam_curv",
+  "decision": "PASS",
+  "score": 100,
+  "reasons": [],
+  "script_hash": "167ca41a761a03ed493a009ff5452c386b08b5091ebfca19f9cb73a35fb703f8",
+  "render_hash": "b84640216546f9a01c11346d84a6984ef1c4e1defd35eccde4f77f11fc441d91",
+  "fallback_detected": false
+}

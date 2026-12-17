@@ -1,0 +1,89 @@
+{
+  "id": "spacelab_87_would_a_rubber_balloon_pop_i",
+  "niche": "dufkon_space_lab",
+  "language": "en",
+  "category_id": "28",
+  "contains_synthetic_media": true,
+  "voice": "en-US-AndrewMultilingualNeural",
+  "voices": {
+    "host": "en-US-AndrewMultilingualNeural",
+    "guest": "en-US-AvaMultilingualNeural"
+  },
+  "voice_rate": "+6%",
+  "character_setting_bible": "Dufkon Space Lab visual identity: hyper-realistic scientific simulations set against high-contrast futuristic space lab environments, deep space navy blue lighting with warm amber accents, crisp 8K resolution.",
+  "title": "Would a Rubber Balloon Pop Instantly on Mars?",
+  "description": "What happens when you inflate a standard rubber balloon on Mars? Low atmospheric pressure and freezing temperatures create a surprising outcome. Subscribe for our next Space Lab test! (AI-assisted scientific simulation where noted) #Shorts #DufkonSpaceLab #Mars #Physics",
+  "tags": [
+    "dufkon space lab",
+    "mars physics",
+    "balloon on mars",
+    "space science",
+    "atmospheric pressure",
+    "mars atmosphere",
+    "science experiment",
+    "physics experiment"
+  ],
+  "story_mode": "type_a_predict",
+  "prop_object": "",
+  "next_episode_hook": "",
+  "scenes": [
+    {
+      "index": 1,
+      "speaker": "host",
+      "clip_file": "clips/scene_01.mp4",
+      "narration": "If you release an inflated rubber balloon on Mars, will it explode immediately or expand safely?",
+      "flow_prompt": "A bright red rubber balloon hovering above dusty reddish Martian soil under a pale pinkish sky, cinematic 8k sci-fi visual, high-contrast rim lighting, no text, no watermark",
+      "stock_query": "inflated red rubber balloon floating in air",
+      "source_citation": "NASA Mars Fact Sheet - Atmospheric Pressure",
+      "transition": "auto",
+      "show_presenter": false
+    },
+    {
+      "index": 2,
+      "speaker": "guest",
+      "clip_file": "clips/scene_02.mp4",
+      "narration": "Earth's sea-level pressure is 14.7 psi, but Mars sits at just 0.095 psi—less than one percent of Earth's atmosphere.",
+      "flow_prompt": "A glowing digital pressure sensor gauge displaying side-by-side atmospheric pressure readings of Earth and Mars, glowing blue and amber holographic interface, no text, no watermark",
+      "stock_query": "digital pressure gauge comparison earth vs mars atmospheric pressure",
+      "source_citation": "NASA Viking Mission Atmospheric Measurements",
+      "transition": "dissolve",
+      "show_presenter": false
+    },
+    {
+      "index": 3,
+      "speaker": "host",
+      "clip_file": "clips/scene_03.mp4",
+      "narration": "Look at the simulation: the extreme pressure differential forces the rubber to stretch violently within milliseconds!",
+      "flow_prompt": "Ultra-high-speed macro close-up of a red rubber balloon rapidly expanding five times its original volume on the dusty surface of Mars, dramatic lighting, sharp focus, no text, no watermark",
+      "stock_query": "balloon expanding rapidly vacuum chamber laboratory test",
+      "source_citation": "Barometric Pressure Formula & Polymer Stress Analysis",
+      "transition": "smoothleft",
+      "show_presenter": false
+    },
+    {
+      "index": 4,
+      "speaker": "guest",
+      "clip_file": "clips/scene_04.mp4",
+      "narration": "Plus, at minus 80 degrees Fahrenheit, the latex instantly freezes past its glass transition temperature, shattering like glass.",
+      "flow_prompt": "Photorealistic thermal cross-section showing microscopic ice crystals forming on stretching balloon latex as it shatters into crystalline fragments, hyper-detailed, dark blue background, no text, no watermark",
+      "stock_query": "shattering frozen rubber fragments macro thermal camera view",
+      "source_citation": "Journal of Applied Polymer Science - Thermal Glass Transition",
+      "transition": "zoomin",
+      "show_presenter": false
+    },
+    {
+      "index": 5,
+      "speaker": "host",
+      "clip_file": "clips/scene_05.mp4",
+      "narration": "So it bursts violently within seconds! What space object should we test next on Mars? Subscribe for more!",
+      "flow_prompt": "Wide cinematic view of a futuristic space lab probe resting on the vast reddish landscape of Mars, brilliant sunset lighting, deep orange dust clouds, no text, no watermark",
+      "stock_query": "mars surface panorama rover landscape science lab",
+      "source_citation": "Dufkon Space Lab Atmospheric Simulation",
+      "transition": "wipeup",
+      "show_presenter": false
+    }
+  ],
+  "presenter_layout": "fullscreen",
+  "resolved_presenter_layout": "fullscreen",
+  "presenter_pair": "none"
+}

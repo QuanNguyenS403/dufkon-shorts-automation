@@ -1,0 +1,88 @@
+{
+  "id": "spacelab_86_would_a_pendulum_stopwatch_r",
+  "niche": "dufkon_space_lab",
+  "language": "en",
+  "category_id": "28",
+  "contains_synthetic_media": true,
+  "voice": "en-US-AndrewMultilingualNeural",
+  "voices": {
+    "host": "en-US-AndrewMultilingualNeural",
+    "guest": "en-US-AvaMultilingualNeural"
+  },
+  "voice_rate": "+6%",
+  "character_setting_bible": "Cinematic sci-fi laboratory, high-contrast cool rim lighting, hyper-realistic macro textures, dark obsidian surfaces, moody volumetric fog, no text, no watermark",
+  "title": "Would a Pendulum Stopwatch Run Slow on the Moon?",
+  "description": "Will a classic grandfather clock pendulum tick slower, faster, or stop completely in lunar gravity? Watch to discover the startling physics, and join us next time as we test a boiling water kettle in absolute vacuum. (AI-assisted scientific simulation where noted) #Shorts #DufkonSpaceLab #Physics #Space",
+  "tags": [
+    "pendulum clock moon",
+    "lunar gravity physics",
+    "stopwatch space experiment",
+    "dufkon space lab",
+    "science shorts",
+    "gravity comparison earth moon",
+    "time dilation physics"
+  ],
+  "story_mode": "type_a_predict",
+  "prop_object": "",
+  "next_episode_hook": "",
+  "scenes": [
+    {
+      "index": 1,
+      "speaker": "host",
+      "clip_file": "clips/scene_01.mp4",
+      "narration": "Would a brass pendulum stopwatch tick at the exact same speed on the Moon as it does on Earth?",
+      "flow_prompt": "Extreme macro close-up of a swinging brass pendulum inside a sleek transparent vacuum chamber, hyper-detailed metal gears ticking, dramatic rim lighting, no text, no watermark",
+      "stock_query": "pendulum clock mechanism",
+      "source_citation": "Newtonian gravity and simple pendulum harmonic motion equations",
+      "transition": "auto",
+      "show_presenter": false
+    },
+    {
+      "index": 2,
+      "speaker": "guest",
+      "clip_file": "clips/scene_02.mp4",
+      "narration": "On Earth, gravity pulls at nine point eight meters per second squared. But lunar gravity drops to just one point six two meters.",
+      "flow_prompt": "Cinematic split graphic comparing Earth globe with gravitational vector arrows against the cratered grey surface of the lunar regolith, high contrast, no text, no watermark",
+      "stock_query": "moon surface gravity",
+      "source_citation": "NASA Lunar Reconnaissance Orbiter gravitational field data",
+      "transition": "smoothleft",
+      "show_presenter": false
+    },
+    {
+      "index": 3,
+      "speaker": "host",
+      "clip_file": "clips/scene_03.mp4",
+      "narration": "Look at this digital lunar stopwatch gauge. The swing cycle visibly elongates the exact moment surface gravity decreases.",
+      "flow_prompt": "Futuristic transparent digital gauge displaying sluggish pendulum oscillation metrics over a glowing lunar horizon, sharp focus, volumetric glow, no text, no watermark",
+      "stock_query": "digital physics gauge",
+      "source_citation": "Apollo 11 lunar surface surface-gravity benchmark records",
+      "transition": "zoomin",
+      "show_presenter": false
+    },
+    {
+      "index": 4,
+      "speaker": "guest",
+      "clip_file": "clips/scene_04.mp4",
+      "narration": "Because restoring force weakens, the period squares. That stopwatch loses nearly sixty percent of its normal tick speed.",
+      "flow_prompt": "Mathematical physics chalkboard overlay dissolving into a glowing 3D wireframe cross-section of a pendulum pivot point in low gravity, cinematic blue and orange tones, no text, no watermark",
+      "stock_query": "physics equations math",
+      "source_citation": "Standard harmonic oscillator frequency formula T equals 2 pi square root of L over g",
+      "transition": "dissolve",
+      "show_presenter": false
+    },
+    {
+      "index": 5,
+      "speaker": "host",
+      "clip_file": "clips/scene_05.mp4",
+      "narration": "Weak gravity means sluggish time. Subscribe now to see what happens when we boil a kettle in absolute vacuum!",
+      "flow_prompt": "Dramatic slow-motion shot of a glowing metallic chamber sealing shut under intense vacuum pressure, sparks flying, cinematic sci-fi aesthetic, no text, no watermark",
+      "stock_query": "vacuum chamber science",
+      "source_citation": "Thermodynamic phase change under reduced atmospheric pressure",
+      "transition": "circleopen",
+      "show_presenter": false
+    }
+  ],
+  "presenter_layout": "fullscreen",
+  "resolved_presenter_layout": "fullscreen",
+  "presenter_pair": "none"
+}

@@ -1,0 +1,60 @@
+{
+  "job_id": "spacelab_85_would_a_flashlight_beam_curv",
+  "assets": [
+    {
+      "scene_index": 1,
+      "source_provider": "nasa",
+      "source_url": "http://images-assets.nasa.gov/image/PIA24574/PIA24574~orig.jpg",
+      "matched_query": "flashlight beam",
+      "license_name": "NASA Public Domain (No Copyright)",
+      "commercial_allowed": true,
+      "checksum_sha256": "3df32bc654e33cdd5a50aa69dacc6bf42219dd8b873ff9b565e8c557e011b432",
+      "local_path": "clips\\scene_01.jpg",
+      "fetched_at": "2026-12-16T15:04:06.773790+00:00"
+    },
+    {
+      "scene_index": 2,
+      "source_provider": "nasa",
+      "source_url": "http://images-assets.nasa.gov/image/PIA18175/PIA18175~orig.jpg",
+      "matched_query": "venus atmosphere surface simulation",
+      "license_name": "NASA Public Domain (No Copyright)",
+      "commercial_allowed": true,
+      "checksum_sha256": "91081601421d33428ce81e8f5b68603122b1b5718c1cebefe6779c821274de99",
+      "local_path": "clips\\scene_02.jpg",
+      "fetched_at": "2026-12-16T15:04:10.137836+00:00"
+    },
+    {
+      "scene_index": 3,
+      "source_provider": "nasa",
+      "source_url": "http://images-assets.nasa.gov/image/iss072e978997/iss072e978997~orig.jpg",
+      "matched_query": "light refraction",
+      "license_name": "NASA Public Domain (No Copyright)",
+      "commercial_allowed": true,
+      "checksum_sha256": "1ccf85e5d0d3fced95487aba6626c59e0139d2b52c3f65a2d46fa0b2191a1b8a",
+      "local_path": "clips\\scene_03.jpg",
+      "fetched_at": "2026-12-16T15:04:16.247171+00:00"
+    },
+    {
+      "scene_index": 5,
+      "source_provider": "nasa",
+      "source_url": "http://images-assets.nasa.gov/image/PIA25062/PIA25062~orig.jpg",
+      "matched_query": "jupiter interior metallic hydrogen",
+      "license_name": "NASA Public Domain (No Copyright)",
+      "commercial_allowed": true,
+      "checksum_sha256": "c012120f14c7d253d3d4575816cc228413b3205d6118bffbf12c816a4fd6e495",
+      "local_path": "clips\\scene_05.jpg",
+      "fetched_at": "2026-12-16T15:04:25.005632+00:00"
+    },
+    {
+      "scene_index": 4,
+      "source_provider": "wikimedia",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Dichroitisches_Prisma_--_2020_--_5123.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "matched_query": "would flashlight beam",
+      "license_name": "Wikimedia Commons (Check Attribution)",
+      "commercial_allowed": true,
+      "checksum_sha256": "da29b56f23e1105cfdef9816d314f02559f0cbe73466bd0b02a7690bfca1e9d4",
+      "local_path": "clips\\scene_04.jpg",
+      "fetched_at": "2026-12-17T01:17:04.993647+00:00"
+    }
+  ]
+}

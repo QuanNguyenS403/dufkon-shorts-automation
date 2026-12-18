@@ -1,0 +1,60 @@
+{
+  "job_id": "spacelab_98_would_a_candle_ignite_titan_",
+  "assets": [
+    {
+      "scene_index": 1,
+      "source_provider": "nasa",
+      "source_url": "http://images-assets.nasa.gov/video/GSFC_20101216_Titan_m10705_Anderson/GSFC_20101216_Titan_m10705_Anderson~small.mp4",
+      "matched_query": "Titan moon atmosphere NASA",
+      "license_name": "NASA Public Domain (No Copyright)",
+      "commercial_allowed": true,
+      "checksum_sha256": "3a6fd4118599563f9be7d17939fc509ae46f5c07c9290185bdcd5fe697a4de58",
+      "local_path": "clips/scene_01.mp4",
+      "fetched_at": "2026-12-18T15:48:23.063899+00:00"
+    },
+    {
+      "scene_index": 2,
+      "source_provider": "nasa",
+      "source_url": "http://images-assets.nasa.gov/video/SoFIE-GEL/SoFIE-GEL~small.mp4",
+      "matched_query": "fire combustion",
+      "license_name": "NASA Public Domain (No Copyright)",
+      "commercial_allowed": true,
+      "checksum_sha256": "d6620b12839a927685774f59d4c167f0f9f8627a9c977bcfc486c0b56c5afe52",
+      "local_path": "clips/scene_02.mp4",
+      "fetched_at": "2026-12-18T15:48:25.207393+00:00"
+    },
+    {
+      "scene_index": 3,
+      "source_provider": "wikimedia",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/ANIMATION-_SRC_Touchdown_%2853141861434%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "matched_query": "space probe descent animation",
+      "license_name": "Wikimedia Commons (Check Attribution)",
+      "commercial_allowed": true,
+      "checksum_sha256": "c5f84d7c07ab54d5fbba0f637394317ecb63e3d0417c83d1c3276990a12914dd",
+      "local_path": "clips/scene_03.jpg",
+      "fetched_at": "2026-12-18T15:48:26.531962+00:00"
+    },
+    {
+      "scene_index": 4,
+      "source_provider": "nasa",
+      "source_url": "http://images-assets.nasa.gov/video/GSFC_20160829_ATom_m12350_Ozone/GSFC_20160829_ATom_m12350_Ozone~small.mp4",
+      "matched_query": "methane nitrogen",
+      "license_name": "NASA Public Domain (No Copyright)",
+      "commercial_allowed": true,
+      "checksum_sha256": "067f6ff60fba99bd4269845d06d0c6708cdbd1305eff057ddc262ae040178ea9",
+      "local_path": "clips/scene_04.mp4",
+      "fetched_at": "2026-12-18T15:48:29.243598+00:00"
+    },
+    {
+      "scene_index": 5,
+      "source_provider": "wikimedia",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Manually_Cryogrinding_Black_Walnut_Shells.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "matched_query": "cryogenic liquid nitrogen experiment",
+      "license_name": "Wikimedia Commons (Check Attribution)",
+      "commercial_allowed": true,
+      "checksum_sha256": "8d948b9f0f8147a777f58aed73c373dc39f1fb7f8d480c84f8d6de1af780271b",
+      "local_path": "clips/scene_05.jpg",
+      "fetched_at": "2026-12-18T15:48:30.295996+00:00"
+    }
+  ]
+}

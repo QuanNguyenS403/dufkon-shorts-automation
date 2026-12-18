@@ -1,0 +1,89 @@
+{
+  "id": "spacelab_98_would_a_candle_ignite_titan_",
+  "niche": "dufkon_space_lab",
+  "language": "en",
+  "category_id": "28",
+  "contains_synthetic_media": true,
+  "voice": "en-US-AndrewMultilingualNeural",
+  "voices": {
+    "host": "en-US-AndrewMultilingualNeural",
+    "guest": "en-US-AvaMultilingualNeural"
+  },
+  "voice_rate": "+6%",
+  "character_setting_bible": "Cinematic high-contrast laboratory lighting, dark metallic blue and amber rim lighting, ultra-detailed physical surfaces, no text, no watermark",
+  "title": "Would a Candle Ignite Titan's Methane Atmosphere?",
+  "description": "Drop a lit match on Saturn's largest moon—does it spark a planetary inferno or immediately die out? Watch to find out, and subscribe for more extreme astrophysics experiments. (AI-assisted scientific simulation where noted) #Shorts #DufkonSpaceLab",
+  "tags": [
+    "Titan atmosphere",
+    "methane atmosphere",
+    "space science",
+    "astronomy experiments",
+    "Cassini Huygens",
+    "space lab",
+    "planetary science",
+    "physics simulation"
+  ],
+  "story_mode": "type_a_predict",
+  "prop_object": "",
+  "next_episode_hook": "",
+  "scenes": [
+    {
+      "index": 1,
+      "speaker": "host",
+      "clip_file": "clips/scene_01.mp4",
+      "narration": "If you strike a match on Saturn's moon Titan, does the entire methane atmosphere ignite, or does the flame suffocate?",
+      "flow_prompt": "Cinematic wide shot of Saturn's glowing orange hazy atmosphere hovering over dark liquid methane lakes, realistic lighting, no text, no watermark",
+      "stock_query": "Titan moon atmosphere NASA",
+      "source_citation": "Cassini-Huygens mission data on Titan atmospheric composition",
+      "transition": "auto",
+      "show_presenter": false
+    },
+    {
+      "index": 2,
+      "speaker": "guest",
+      "clip_file": "clips/scene_02.mp4",
+      "narration": "On Earth, a spark easily ignites fuel because our atmosphere contains twenty-one percent oxygen to sustain rapid combustion.",
+      "flow_prompt": "Close-up macro shot of a bright yellow match flame burning intensely in a high-oxygen laboratory chamber, hyper-detailed sparks, no text, no watermark",
+      "stock_query": "fire combustion oxygen lab",
+      "source_citation": "Fire triangle chemical requirements and Earth atmospheric composition",
+      "transition": "smoothleft",
+      "show_presenter": false
+    },
+    {
+      "index": 3,
+      "speaker": "host",
+      "clip_file": "clips/scene_03.mp4",
+      "narration": "Here is the exact test gauge on our simulation probe dropping into the nitrogen and methane haze.",
+      "flow_prompt": "Futuristic digital descent probe entering a dense nitrogen-methane cloud layer with glowing telemetry readouts, no text, no watermark",
+      "stock_query": "space probe descent animation",
+      "source_citation": "Huygens probe atmospheric entry profile",
+      "transition": "zoomin",
+      "show_presenter": false
+    },
+    {
+      "index": 4,
+      "speaker": "guest",
+      "clip_file": "clips/scene_04.mp4",
+      "narration": "Titan holds ninety-eight percent nitrogen and one point four percent methane, but zero free oxygen, making combustion physically impossible.",
+      "flow_prompt": "3D molecular cross-section diagram showing nitrogen and methane molecules floating in a vacuum with zero oxygen atoms present, no text, no watermark",
+      "stock_query": "methane nitrogen molecular structure",
+      "source_citation": "JPL Titan atmospheric chemistry models",
+      "transition": "dissolve",
+      "show_presenter": false
+    },
+    {
+      "index": 5,
+      "speaker": "host",
+      "clip_file": "clips/scene_05.mp4",
+      "narration": "The flame instantly starves and dies out. Next in Space Lab, we test what happens when you drop water into liquid nitrogen at negative three hundred twenty degrees Fahrenheit!",
+      "flow_prompt": "Dramatic close-up of a match flame sputtering out instantly inside a chamber of dense cryogenic gas, no text, no watermark",
+      "stock_query": "cryogenic liquid nitrogen experiment",
+      "source_citation": "Thermodynamics of combustion in anoxic environments",
+      "transition": "circleopen",
+      "show_presenter": false
+    }
+  ],
+  "presenter_layout": "fullscreen",
+  "resolved_presenter_layout": "fullscreen",
+  "presenter_pair": "none"
+}

@@ -1,0 +1,9 @@
+{
+  "job_id": "spacelab_98_would_a_candle_ignite_titan_",
+  "decision": "PASS",
+  "score": 100,
+  "reasons": [],
+  "script_hash": "3a7e8f0a5c11b8c4b4af522aa4d397b7e44648f2ecd60d6603a6f62630524575",
+  "render_hash": "de014f3b6a5a800f6324f14de095780f50e97d82d7b12751a4a1e047eee6aa9e",
+  "fallback_detected": false
+}

@@ -693,3 +693,6 @@
 [2026-12-18 15:57:06] ❌ Error producing spacelab_99_does_a_thermometer_read_warm: GEMINI_UNAVAILABLE (TimeoutError()): Generic fallback is blocked by Dufkon QC policy.
 [2026-12-18 16:03:51] ❌ Error producing spacelab_99_would_an_air_filled_balloon_: GEMINI_UNAVAILABLE (TimeoutError()): Generic fallback is blocked by Dufkon QC policy.
 [2026-12-18 16:08:20] ❌ Error producing spacelab_99_would_a_magnet_stick_to_aste: GEMINI_UNAVAILABLE (TimeoutError()): Generic fallback is blocked by Dufkon QC policy.
+[2026-12-18 20:55:53] 📊 [STATUS] Current Buffer: 52 scheduled Shorts | Target Date: 2027-01-31 | Unbooked slots through 2027-01-31: 35 (Latest: 2027-01-14T02:00:00+07:00).
+[2026-12-18 20:55:53] 🚀 Producing & immediately scheduling 5 Short(s) in this cycle (niche_mode=dufkon_space_lab, deficit=35)...
+[2026-12-18 21:02:01] ❌ Error producing spacelab_99_would_a_candle_melt_before_l: GEMINI_UNAVAILABLE (TimeoutError()): Generic fallback is blocked by Dufkon QC policy.

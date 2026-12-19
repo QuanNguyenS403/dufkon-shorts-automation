@@ -1,0 +1,9 @@
+{
+  "job_id": "spacelab_p03_bell_mic_vacuum",
+  "decision": "PASS",
+  "score": 100,
+  "reasons": [],
+  "script_hash": "08759705fca6771c9501526aec05d6261515a85eae0b303c4d6580db62966ffb",
+  "render_hash": "f57b05ce69e1b3396c1e10742ed1556a1468ecfc557319c5c0186a421be1ee84",
+  "fallback_detected": false
+}

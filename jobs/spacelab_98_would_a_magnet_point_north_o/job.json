@@ -1,0 +1,89 @@
+{
+  "id": "spacelab_98_would_a_magnet_point_north_o",
+  "niche": "dufkon_space_lab",
+  "language": "en",
+  "category_id": "28",
+  "contains_synthetic_media": true,
+  "voice": "en-US-AndrewMultilingualNeural",
+  "voices": {
+    "host": "en-US-AndrewMultilingualNeural",
+    "guest": "en-US-AvaMultilingualNeural"
+  },
+  "voice_rate": "+6%",
+  "character_setting_bible": "Cinematic laboratory with sleek metallic surfaces, cold blue and warm amber rim lighting, high contrast, sharp focus, 8k resolution, highly detailed physical instruments",
+  "title": "Would a Magnet Point North on Mercury?",
+  "description": "If you carried a standard compass to Mercury, would it point north or spin wildly? Watch to find out, and stay tuned for our next experiment on rogue magnetic fields. #Shorts #DufkonSpaceLab (AI-assisted scientific simulation where noted)",
+  "tags": [
+    "Mercury magnetic field",
+    "Space Lab",
+    "planet Mercury",
+    "compass needle",
+    "NASA MESSENGER",
+    "planetary science",
+    "magnetism in space",
+    "astronomy facts"
+  ],
+  "story_mode": "type_a_predict",
+  "prop_object": "magnetic compass",
+  "next_episode_hook": "Testing if a compass works inside the core of Ganymede",
+  "scenes": [
+    {
+      "index": 1,
+      "speaker": "host",
+      "clip_file": "clips/scene_01.mp4",
+      "narration": "If you carried a magnetic compass to Mercury, would it point north or spin wildly?",
+      "flow_prompt": "Macro shot of a vintage brass magnetic compass resting on a scorched rocky planetary surface with harsh solar glare, no text, no watermark",
+      "stock_query": "compass needle spinning",
+      "source_citation": "Earth and planetary magnetism baseline physics",
+      "transition": "auto",
+      "show_presenter": false
+    },
+    {
+      "index": 2,
+      "speaker": "guest",
+      "clip_file": "clips/scene_02.mp4",
+      "narration": "Earth features a robust dipolar magnetic field driven by outer core convection. But Mercury operates on a vastly weaker scale.",
+      "flow_prompt": "Cutaway 3D cross-section diagram of Mercury showing its oversized iron core and feeble magnetic lines, no text, no watermark",
+      "stock_query": "Mercury planet core diagram",
+      "source_citation": "NASA MESSENGER magnetometer data",
+      "transition": "smoothleft",
+      "show_presenter": false
+    },
+    {
+      "index": 3,
+      "speaker": "host",
+      "clip_file": "clips/scene_03.mp4",
+      "narration": "Look at this simulated gauge reading from the MESSENGER spacecraft orbiting just four hundred miles above the surface.",
+      "flow_prompt": "Digital spacecraft control panel displaying a weak magnetic field intensity gauge fluctuating at one percent of Earth levels, no text, no watermark",
+      "stock_query": "spacecraft control panel gauges",
+      "source_citation": "MESSENGER orbital telemetry archives",
+      "transition": "zoomin",
+      "show_presenter": false
+    },
+    {
+      "index": 4,
+      "speaker": "guest",
+      "clip_file": "clips/scene_04.mp4",
+      "narration": "Mercury's magnetic field is one-hundredth of Earth's strength, overwhelmed by intense solar wind pressure reaching over four nanopascal equivalents.",
+      "flow_prompt": "Cinematic visualization of solar wind particles slamming into Mercury and distorting its magnetosphere, no text, no watermark",
+      "stock_query": "solar wind magnetosphere interaction",
+      "source_citation": "Journal of Geophysical Research: Space Physics",
+      "transition": "dissolve",
+      "show_presenter": false
+    },
+    {
+      "index": 5,
+      "speaker": "host",
+      "clip_file": "clips/scene_05.mp4",
+      "narration": "The compass needle points vaguely toward the magnetic equator, not north! Subscribe to test Ganymede's core next.",
+      "flow_prompt": "Close-up of a compass needle deflected sideways on a barren cratered landscape under a blazing red sun, no text, no watermark",
+      "stock_query": "compass on rocky ground",
+      "source_citation": "Space Science Reviews Mercury magnetism",
+      "transition": "circleopen",
+      "show_presenter": false
+    }
+  ],
+  "presenter_layout": "fullscreen",
+  "resolved_presenter_layout": "fullscreen",
+  "presenter_pair": "none"
+}

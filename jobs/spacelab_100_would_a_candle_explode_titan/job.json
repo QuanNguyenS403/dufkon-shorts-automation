@@ -1,0 +1,89 @@
+{
+  "id": "spacelab_100_would_a_candle_explode_titan",
+  "niche": "dufkon_space_lab",
+  "language": "en",
+  "category_id": "28",
+  "contains_synthetic_media": true,
+  "voice": "en-US-AndrewMultilingualNeural",
+  "voices": {
+    "host": "en-US-AndrewMultilingualNeural",
+    "guest": "en-US-AvaMultilingualNeural"
+  },
+  "voice_rate": "+6%",
+  "character_setting_bible": "Cinematic sci-fi laboratory aesthetic with deep indigo and amber lighting, high-contrast rim lighting, sharp focus on physical instrumentation and planetary simulation chambers, no text, no watermark",
+  "title": "Would a Candle Explode Titan's Atmosphere?",
+  "description": "Drop a lit candle into Saturn's moon Titan and watch what happens to its thick methane skies. Will it ignite a planetary fireball or instantly extinguish? (AI-assisted scientific simulation where noted) #Shorts #DufkonSpaceLab #Titan #SpaceScience",
+  "tags": [
+    "Titan atmosphere",
+    "Saturn moon",
+    "space science",
+    "methane atmosphere",
+    "combustion physics",
+    "space lab",
+    "astronomy",
+    "planetary science"
+  ],
+  "story_mode": "type_a_predict",
+  "prop_object": "wax candle",
+  "next_episode_hook": "What happens when we detonate a high-voltage spark inside Europa's subsurface ocean?",
+  "scenes": [
+    {
+      "index": 1,
+      "speaker": "host",
+      "clip_file": "clips/scene_01.mp4",
+      "narration": "If you strike a match on Saturn's moon Titan, does the entire atmosphere instantly explode into a fireball?",
+      "flow_prompt": "Cinematic extreme close-up of a glowing matchstick igniting above an alien landscape of liquid methane lakes, deep indigo and amber lighting, hyper-realistic 8k, no text, no watermark",
+      "stock_query": "Titan surface methane lakes NASA",
+      "source_citation": "Huygens Probe atmospheric composition data, NASA/ESA",
+      "transition": "auto",
+      "show_presenter": false
+    },
+    {
+      "index": 2,
+      "speaker": "guest",
+      "clip_file": "clips/scene_02.mp4",
+      "narration": "On Earth, oxygen fuels the fire. But Titan's atmosphere is ninety-four percent nitrogen with zero free oxygen gas.",
+      "flow_prompt": "Scientific cross-section diagram of Saturn moon Titan atmospheric layers showing ninety-four percent nitrogen and methane constituents, dark space background, high-contrast rim lighting, no text, no watermark",
+      "stock_query": "Titan atmosphere layers diagram",
+      "source_citation": "Cassini-Huygens mission spectrometry reports",
+      "transition": "dissolve",
+      "show_presenter": false
+    },
+    {
+      "index": 3,
+      "speaker": "host",
+      "clip_file": "clips/scene_03.mp4",
+      "narration": "Our chamber test proves the flame doesn't trigger a global chain reaction. Watch the wick.",
+      "flow_prompt": "High-speed macro footage of a candle flame instantly extinguishing inside a high-pressure nitrogen simulation chamber, cold amber glow, crisp focus, no text, no watermark",
+      "stock_query": "candle flame extinguishing in nitrogen",
+      "source_citation": "Thermodynamic combustion limits in inert gas environments",
+      "transition": "zoomin",
+      "show_presenter": false
+    },
+    {
+      "index": 4,
+      "speaker": "guest",
+      "clip_file": "clips/scene_04.mp4",
+      "narration": "Without an oxidizer like oxygen, combustion is impossible. The flame simply starves and snuffs out at one point four psi surface pressure.",
+      "flow_prompt": "Detailed digital readout gauge displaying one point four psi pressure against a dark cosmic backdrop, neon amber indicators, sharp focus, no text, no watermark",
+      "stock_query": "digital pressure gauge scientific instrument",
+      "source_citation": "Ideal gas law and stoichiometric oxidation limits",
+      "transition": "smoothleft",
+      "show_presenter": false
+    },
+    {
+      "index": 5,
+      "speaker": "host",
+      "clip_file": "clips/scene_05.mp4",
+      "narration": "Titan is fireproof! Subscribe for more Space Lab experiments every week.",
+      "flow_prompt": "Cinematic wide shot of the Cassini spacecraft sweeping past Saturn and its hazy orange moon Titan, dramatic solar lighting, hyper-detailed, no text, no watermark",
+      "stock_query": "Cassini spacecraft Saturn Titan",
+      "source_citation": "NASA Jet Propulsion Laboratory mission archives",
+      "transition": "circleopen",
+      "show_presenter": false
+    }
+  ],
+  "presenter_layout": "fullscreen",
+  "resolved_presenter_layout": "fullscreen",
+  "presenter_pair": "none"
+}

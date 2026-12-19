@@ -1,0 +1,88 @@
+{
+  "id": "spacelab_103_would_a_magnet_spin_wildly_o",
+  "niche": "dufkon_space_lab",
+  "language": "en",
+  "category_id": "28",
+  "contains_synthetic_media": true,
+  "voice": "en-US-AndrewMultilingualNeural",
+  "voices": {
+    "host": "en-US-AndrewMultilingualNeural",
+    "guest": "en-US-AvaMultilingualNeural"
+  },
+  "voice_rate": "+6%",
+  "character_setting_bible": "Cinematic laboratory with dark slate background, neon blue volumetric rim lighting, high contrast, ultra-sharp focus, photorealistic CGI, no text, no watermark",
+  "title": "Would a Magnet Spin Wildly on Jupiter?",
+  "description": "Will a neodymium magnet spin wildly or lock completely rigid inside Jupiter's intense magnetic field? Watch to find out how Jupiter's liquid metallic hydrogen dynamo aligns magnetic needles. #Shorts #DufkonSpaceLab #Science (AI-assisted scientific simulation where noted)",
+  "tags": [
+    "Jupiter magnetic field",
+    "neodymium magnet",
+    "space science",
+    "physics experiment",
+    "Juno spacecraft",
+    "planetary science",
+    "Dufkon Space Lab"
+  ],
+  "story_mode": "type_a_predict",
+  "prop_object": "neodymium magnet",
+  "next_episode_hook": "Follow Dufkon Space Lab for more extreme planetary physics tests.",
+  "scenes": [
+    {
+      "index": 1,
+      "speaker": "host",
+      "clip_file": "clips/scene_01.mp4",
+      "narration": "Drop a powerful neodymium magnet onto Jupiter. Does it spin wildly, or snap completely rigid?",
+      "flow_prompt": "Cinematic hyper-realistic closeup of a glowing neodymium magnet suspended above a turbulent orange swirling gas giant storm with intense lightning discharges, dark slate background, volumetric neon blue rim lighting, sharp focus, no text, no watermark",
+      "stock_query": "Jupiter storm lightning NASA",
+      "source_citation": "Juno magnetometer data on Jovian magnetic field strength",
+      "transition": "auto",
+      "show_presenter": false
+    },
+    {
+      "index": 2,
+      "speaker": "guest",
+      "clip_file": "clips/scene_02.mp4",
+      "narration": "On Earth, our geomagnetic field measures about zero point five Gauss. Jupiter clocks in at a staggering four point two Gauss.",
+      "flow_prompt": "Photorealistic scientific cross-section of Earth versus Jupiter showing massive invisible magnetic field lines wrapping around the planet, glowing cyan and gold, dark slate background, volumetric rim lighting, no text, no watermark",
+      "stock_query": "Earth and Jupiter magnetic field comparison",
+      "source_citation": "NASA Planetary Magnetospheres database",
+      "transition": "smoothleft",
+      "show_presenter": false
+    },
+    {
+      "index": 3,
+      "speaker": "host",
+      "clip_file": "clips/scene_03.mp4",
+      "narration": "Look at this digital flux gauge slamming past twenty thousand Gauss inside our simulated Jovian lower atmosphere test.",
+      "flow_prompt": "Ultra-clear digital laboratory flux meter gauge glowing bright red and flashing rapidly, severe electromagnetic distortion ripples in the air around the sensor, dark slate background, volumetric neon blue rim lighting, no text, no watermark",
+      "stock_query": "digital magnetic flux meter laboratory",
+      "source_citation": "Jovian atmospheric metallic hydrogen dynamo physics",
+      "transition": "zoomin",
+      "show_presenter": false
+    },
+    {
+      "index": 4,
+      "speaker": "guest",
+      "clip_file": "clips/scene_04.mp4",
+      "narration": "Because Jupiter's interior has swirling liquid metallic hydrogen creating extreme currents, the magnet violently locks along the field lines and heats up to six hundred Fahrenheit.",
+      "flow_prompt": "Microscopic CGI visualization of magnetic domain alignment inside a spinning metal lattice subjected to intense electromagnetic radiation, glowing orange and blue, dark slate background, volumetric rim lighting, no text, no watermark",
+      "stock_query": "metallic hydrogen Jupiter physics",
+      "source_citation": "Stevens Institute of Technology metallic hydrogen compression studies",
+      "transition": "dissolve",
+      "show_presenter": false
+    },
+    {
+      "index": 5,
+      "speaker": "host",
+      "clip_file": "clips/scene_05.mp4",
+      "narration": "It locks instantly. Hit subscribe to see us test asteroid impact forces in a vacuum chamber next!",
+      "flow_prompt": "Dynamic cinematic close-up of a neodymium magnet snapping rigidly into a steel housing mount with bright blue electrostatic sparks, dark slate background, volumetric neon blue rim lighting, sharp focus, no text, no watermark",
+      "stock_query": "magnet snapping into steel spark",
+      "source_citation": "Faraday's Law of electromagnetic induction",
+      "transition": "circleopen",
+      "show_presenter": false
+    }
+  ],
+  "presenter_layout": "fullscreen",
+  "resolved_presenter_layout": "fullscreen",
+  "presenter_pair": "none"
+}

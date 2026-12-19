@@ -1,0 +1,91 @@
+{
+  "id": "spacelab_p03_bell_mic_vacuum",
+  "niche": "dufkon_space_lab",
+  "language": "en",
+  "category_id": "28",
+  "contains_synthetic_media": true,
+  "pilot_stage": "official_production",
+  "target_publish_at": "2027-01-01T19:00:00+07:00",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "voices": {
+    "host": "en-US-AndrewMultilingualNeural",
+    "guest": "en-US-AvaMultilingualNeural"
+  },
+  "voice_rate": "+2%",
+  "character_setting_bible": "Dark navy Space Lab acoustics panel with amber bell, cyan microphone, flat red vs live green oscilloscope traces, and NASA Mars Perseverance image, no watermark",
+  "title": "The Bell Is Ringing. Why Is the Mic Silent?",
+  "description": "A brass bell vibrates inside a vacuum next to a working microphone, yet the mic reads 0 dB. See why air pressure waves fail across empty space while solid conduction still carries vibration. Subscribe to hear what NASA's Perseverance rover recorded on Mars. #Shorts #DufkonSpaceLab",
+  "tags": [
+    "sound in vacuum",
+    "bell jar experiment",
+    "physics sound waves",
+    "Mars rover microphone",
+    "Perseverance SuperCam",
+    "Dufkon Space Lab",
+    "science shorts"
+  ],
+  "story_mode": "type_b_evidence",
+  "prop_object": "bell and microphone",
+  "next_episode_hook": "Subscribe to hear what a rover recorded on Mars.",
+  "presenter_layout": "fullscreen",
+  "resolved_presenter_layout": "fullscreen",
+  "presenter_pair": "none",
+  "scenes": [
+    {
+      "index": 1,
+      "speaker": "host",
+      "clip_file": "clips/scene_01.mp4",
+      "narration": "The bell is vibrating. The microphone works. Why is there no sound?",
+      "flow_prompt": "Vibrating bell separated from working microphone with flat 0 dB trace, no text, no watermark",
+      "stock_query": "bell vacuum microphone flat waveform",
+      "source_citation": "NASA Acoustic Wave Propagation in Vacuum",
+      "is_simulation": true,
+      "on_screen_text": "Bell Vibrating  |  Mic: 0 dB",
+      "mute_bgm": true,
+      "transition": "auto",
+      "show_presenter": false
+    },
+    {
+      "index": 2,
+      "speaker": "guest",
+      "clip_file": "clips/scene_02.mp4",
+      "narration": "A bell normally sends pressure waves through the air. In a vacuum, there's no air to carry them across this gap.",
+      "flow_prompt": "Pressure wave propagation in 14.7 psi air vs blocked wave in 0 psi vacuum, no text, no watermark",
+      "stock_query": "pressure wave air vs vacuum",
+      "source_citation": "NASA Interstellar Medium Sound Propagation",
+      "is_simulation": true,
+      "on_screen_text": "Air: 14.7 psi  |  Vacuum: 0 psi",
+      "mute_bgm": true,
+      "transition": "smoothleft",
+      "show_presenter": false
+    },
+    {
+      "index": 3,
+      "speaker": "host",
+      "clip_file": "clips/scene_03.mp4",
+      "narration": "Touch the bell with a sensor, though, and you can still detect the vibration through solid material.",
+      "flow_prompt": "Mechanical vibration pulse traveling through solid metal bar to contact sensor oscilloscope, no text, no watermark",
+      "stock_query": "solid conduction vibration sensor",
+      "source_citation": "Elastic Mechanical Wave Conduction in Solids",
+      "is_simulation": true,
+      "on_screen_text": "Solid Conduction: Detected",
+      "mute_bgm": false,
+      "transition": "zoomin",
+      "show_presenter": false
+    },
+    {
+      "index": 4,
+      "speaker": "guest",
+      "clip_file": "clips/scene_04.mp4",
+      "narration": "Subscribe to hear what a rover recorded on Mars.",
+      "flow_prompt": "NASA Perseverance rover SuperCam microphone with animated audio waveform, no text, no watermark",
+      "stock_query": "Perseverance rover Mars microphone",
+      "source_citation": "NASA/JPL-Caltech Perseverance Sounds of Mars (PIA24493)",
+      "is_simulation": false,
+      "on_screen_text": "Next: Sounds of Mars",
+      "mute_bgm": false,
+      "transition": "dissolve",
+      "show_presenter": false
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "id": "spacelab_p02_hammer_vs_feather_moon",
+  "niche": "dufkon_space_lab",
+  "language": "en",
+  "category_id": "28",
+  "contains_synthetic_media": true,
+  "pilot_stage": "official_production",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "voices": {
+    "host": "en-US-AndrewMultilingualNeural",
+    "guest": "en-US-AvaMultilingualNeural"
+  },
+  "voice_rate": "+2%",
+  "character_setting_bible": "Dark navy Space Lab scientific HUD paired with authentic NASA Apollo 15 archival photography, crisp cyan and green alignment guides, no watermark",
+  "title": "A Hammer vs. a Feather on the Moon",
+  "description": "Drop a hammer and a feather at the same height on Earth and air slows the feather down. What happens on the Moon? Includes authentic NASA Apollo 15 imagery (S71-43788) and labeled simulation. Next, would a bell make a sound there? #Shorts #DufkonSpaceLab",
+  "tags": [
+    "hammer vs feather moon",
+    "Apollo 15",
+    "David Scott",
+    "free fall physics",
+    "Dufkon Space Lab",
+    "NASA experiment",
+    "science shorts"
+  ],
+  "story_mode": "type_a_predict",
+  "prop_object": "hammer and feather",
+  "next_episode_hook": "Next, would a bell make a sound here?",
+  "presenter_layout": "fullscreen",
+  "resolved_presenter_layout": "fullscreen",
+  "presenter_pair": "none",
+  "scenes": [
+    {
+      "index": 1,
+      "speaker": "host",
+      "clip_file": "clips/scene_01.mp4",
+      "narration": "The hammer wins on Earth. What happens on the Moon?",
+      "flow_prompt": "Hammer and feather held at identical height above Earth and Moon, no text, no watermark",
+      "stock_query": "hammer feather drop height",
+      "source_citation": "Galileo Free Fall Equivalence",
+      "is_simulation": true,
+      "on_screen_text": "Earth vs. Moon Drop",
+      "mute_bgm": false,
+      "transition": "auto",
+      "show_presenter": false
+    },
+    {
+      "index": 2,
+      "speaker": "guest",
+      "clip_file": "clips/scene_02.mp4",
+      "narration": "On Earth, air slows the feather down much more. On the Moon, there's almost no air.",
+      "flow_prompt": "Comparison of Earth air drag arrows vs lunar near-vacuum fall paths, no text, no watermark",
+      "stock_query": "air resistance vacuum comparison",
+      "source_citation": "NASA Apollo 15 Hammer-Feather Drop",
+      "is_simulation": true,
+      "on_screen_text": "Earth: 14.7 psi Air  |  Moon: ~0 psi",
+      "mute_bgm": false,
+      "transition": "smoothleft",
+      "show_presenter": false
+    },
+    {
+      "index": 3,
+      "speaker": "host",
+      "clip_file": "clips/scene_03.mp4",
+      "narration": "Apollo 15 astronaut David Scott tried it. He let go of both at once. They landed together.",
+      "flow_prompt": "Archival NASA Apollo 15 photo S71-43788 with horizontal touchdown alignment line, no text, no watermark",
+      "stock_query": "Apollo 15 hammer feather NASA",
+      "source_citation": "NASA Apollo 15 Mission Archive (S71-43788)",
+      "is_simulation": false,
+      "on_screen_text": "NASA Apollo 15 (1971)",
+      "mute_bgm": false,
+      "transition": "dissolve",
+      "show_presenter": false
+    },
+    {
+      "index": 4,
+      "speaker": "guest",
+      "clip_file": "clips/scene_04.mp4",
+      "narration": "Gravity is still there. Air resistance is practically gone. Next, would a bell make a sound here?",
+      "flow_prompt": "Brass bell and microphone separated on lunar horizon, no text, no watermark",
+      "stock_query": "bell microphone moon vacuum",
+      "source_citation": "NASA Moon Facts (g = 1.62 m/s^2)",
+      "is_simulation": true,
+      "on_screen_text": "Lunar Gravity: 1.62 m/s^2 (~1/6 g)",
+      "mute_bgm": false,
+      "transition": "dissolve",
+      "show_presenter": false
+    }
+  ]
+}

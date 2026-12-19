@@ -1,0 +1,88 @@
+{
+  "id": "spacelab_99_would_a_thermometer_melt_on_",
+  "niche": "dufkon_space_lab",
+  "language": "en",
+  "category_id": "28",
+  "contains_synthetic_media": true,
+  "voice": "en-US-AndrewMultilingualNeural",
+  "voices": {
+    "host": "en-US-AndrewMultilingualNeural",
+    "guest": "en-US-AvaMultilingualNeural"
+  },
+  "voice_rate": "+6%",
+  "character_setting_bible": "Cinematic high-contrast laboratory lighting, dark metallic surfaces, amber rim lights, photorealistic 8k, ultra-detailed space instrumentation, no text, no watermark",
+  "title": "Would a Thermometer Melt on Venus's Surface?",
+  "description": "We tested what happens to a glass mercury thermometer on the surface of Venus, where atmospheric pressure crushes steel and temperatures soar. Stay tuned for our next test on liquid nitrogen in a vacuum! (AI-assisted scientific simulation where noted) #Shorts #DufkonSpaceLab #Venus #Science",
+  "tags": [
+    "Venus surface",
+    "thermometer on Venus",
+    "Space Lab",
+    "space science",
+    "NASA Venus probe",
+    "extreme temperatures",
+    "physics experiment"
+  ],
+  "story_mode": "type_a_predict",
+  "prop_object": "glass mercury thermometer",
+  "next_episode_hook": "Testing what happens to boiling water inside a complete vacuum chamber",
+  "scenes": [
+    {
+      "index": 1,
+      "speaker": "host",
+      "clip_file": "clips/scene_01.mp4",
+      "narration": "If you drop a standard glass thermometer onto the surface of Venus, does it shatter or melt instantly?",
+      "flow_prompt": "A standard glass mercury thermometer floating in free space with a glowing orange planetary atmosphere in the background, cinematic 8k, macro lens, hyper-detailed, no text, no watermark",
+      "stock_query": "thermometer in space",
+      "source_citation": "Venus surface thermodynamic profile, NASA Planetary Fact Sheet",
+      "transition": "auto",
+      "show_presenter": false
+    },
+    {
+      "index": 2,
+      "speaker": "guest",
+      "clip_file": "clips/scene_02.mp4",
+      "narration": "On Earth, mercury boils at six hundred seventy degrees Fahrenheit. But Venus hits nine hundred degrees.",
+      "flow_prompt": "Comparative split screen graphic showing boiling point thermometer readings next to a volcanic planetary landscape, dramatic lighting, sharp focus, no text, no watermark",
+      "stock_query": "mercury boiling point",
+      "source_citation": "Venera lander atmospheric temperature telemetry",
+      "transition": "dissolve",
+      "show_presenter": false
+    },
+    {
+      "index": 3,
+      "speaker": "host",
+      "clip_file": "clips/scene_03.mp4",
+      "narration": "Look at this descent simulation gauge reading ninety-three atmospheres of crushing pressure before thermal failure.",
+      "flow_prompt": "Extreme close-up of a high-pressure digital gauge glowing amber against a dark metallic bulkhead, industrial sci-fi aesthetic, no text, no watermark",
+      "stock_query": "pressure gauge industrial",
+      "source_citation": "Pioneer Venus Multiprobe atmospheric descent data",
+      "transition": "zoomin",
+      "show_presenter": false
+    },
+    {
+      "index": 4,
+      "speaker": "guest",
+      "clip_file": "clips/scene_04.mp4",
+      "narration": "It doesn't just melt. The lead solder liquefies at six hundred twenty-one degrees Fahrenheit, causing total structural collapse.",
+      "flow_prompt": "Macro cross-section of metallic solder components liquefying under extreme thermal stress, glowing orange heat distortion, no text, no watermark",
+      "stock_query": "metal melting under heat",
+      "source_citation": "Materials science analysis of Soviet Venera probe hardware failure",
+      "transition": "smoothleft",
+      "show_presenter": false
+    },
+    {
+      "index": 5,
+      "speaker": "host",
+      "clip_file": "clips/scene_05.mp4",
+      "narration": "The glass survives briefly, but the internal components liquefy. Next time, we test liquid nitrogen in a vacuum chamber.",
+      "flow_prompt": "A pristine glass thermometer cracking under intense thermal gradient against a pitch-black background, cinematic rim lighting, no text, no watermark",
+      "stock_query": "glass breaking thermal shock",
+      "source_citation": "Thermal expansion coefficients of borosilicate glass",
+      "transition": "circleopen",
+      "show_presenter": false
+    }
+  ],
+  "presenter_layout": "fullscreen",
+  "resolved_presenter_layout": "fullscreen",
+  "presenter_pair": "none"
+}

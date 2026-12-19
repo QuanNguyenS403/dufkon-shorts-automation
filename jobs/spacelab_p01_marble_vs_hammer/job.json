@@ -1,0 +1,103 @@
+{
+  "id": "spacelab_p01_marble_vs_hammer",
+  "niche": "dufkon_space_lab",
+  "language": "en",
+  "category_id": "28",
+  "contains_synthetic_media": true,
+  "pilot_stage": "official_production",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "voices": {
+    "host": "en-US-AndrewMultilingualNeural",
+    "guest": "en-US-AvaMultilingualNeural"
+  },
+  "voice_rate": "+2%",
+  "character_setting_bible": "Dark navy Space Lab scientific HUD, crisp cyan and amber comparison gauges, clean high-contrast typography for mobile viewing, no watermark",
+  "title": "Can a Marble Beat a Hammer?",
+  "description": "A 1 kg hammer moves at 2 m/s while a 10 g marble moves at 30 m/s. Which carries more kinetic energy right before impact? Simulation labeled; classical kinetic energy KE = 1/2 mv^2 verified via OpenStax Physics. Next, can a feather tie a hammer on the Moon? #Shorts #DufkonSpaceLab",
+  "tags": [
+    "kinetic energy",
+    "marble vs hammer",
+    "physics experiment",
+    "Dufkon Space Lab",
+    "everyday objects extreme physics",
+    "science shorts"
+  ],
+  "story_mode": "type_a_predict",
+  "prop_object": "marble and hammer",
+  "next_episode_hook": "Next, can a feather tie a hammer on the Moon?",
+  "presenter_layout": "fullscreen",
+  "resolved_presenter_layout": "fullscreen",
+  "presenter_pair": "none",
+  "scenes": [
+    {
+      "index": 1,
+      "speaker": "host",
+      "clip_file": "clips/scene_01.mp4",
+      "narration": "Which has more kinetic energy, this marble or this hammer?",
+      "flow_prompt": "Side-by-side marble and hammer with two empty kinetic energy bars, no text, no watermark",
+      "stock_query": "kinetic energy marble hammer",
+      "source_citation": "OpenStax College Physics Ch. 9 Key Equations (KE = 1/2 m v^2)",
+      "is_simulation": false,
+      "on_screen_text": "10 g Marble vs. 1 kg Hammer",
+      "mute_bgm": false,
+      "transition": "auto",
+      "show_presenter": false
+    },
+    {
+      "index": 2,
+      "speaker": "guest",
+      "clip_file": "clips/scene_02.mp4",
+      "narration": "The hammer has a hundred times the mass. But the marble is moving fifteen times faster.",
+      "flow_prompt": "Simulation comparing 1 kg hammer at 2 m/s vs 10 g marble at 30 m/s, no text, no watermark",
+      "stock_query": "mass speed comparison simulation",
+      "source_citation": "OpenStax College Physics Ch. 9 Key Equations (KE = 1/2 m v^2)",
+      "is_simulation": true,
+      "on_screen_text": "1 kg @ 2 m/s  |  10 g @ 30 m/s",
+      "mute_bgm": false,
+      "transition": "smoothleft",
+      "show_presenter": false
+    },
+    {
+      "index": 3,
+      "speaker": "host",
+      "clip_file": "clips/scene_03.mp4",
+      "narration": "The hammer carries two joules. The marble carries four and a half. The tiny marble wins.",
+      "flow_prompt": "Energy bar comparison showing 2 J for hammer and 4.5 J for marble, no text, no watermark",
+      "stock_query": "energy bar graph joules",
+      "source_citation": "0.5 * 1 * 2^2 = 2 J vs. 0.5 * 0.010 * 30^2 = 4.5 J",
+      "is_simulation": true,
+      "on_screen_text": "Hammer: 2 J  |  Marble: 4.5 J",
+      "mute_bgm": false,
+      "transition": "dissolve",
+      "show_presenter": false
+    },
+    {
+      "index": 4,
+      "speaker": "guest",
+      "clip_file": "clips/scene_04.mp4",
+      "narration": "Double the mass and energy doubles. Double the speed and energy quadruples.",
+      "flow_prompt": "Kinetic energy formula highlighting velocity squared exponent, no text, no watermark",
+      "stock_query": "kinetic energy formula squared",
+      "source_citation": "OpenStax College Physics Ch. 9 Key Equations (KE = 1/2 m v^2)",
+      "is_simulation": true,
+      "on_screen_text": "2x Mass -> 2x KE  |  2x Speed -> 4x KE",
+      "mute_bgm": false,
+      "transition": "zoomin",
+      "show_presenter": false
+    },
+    {
+      "index": 5,
+      "speaker": "host",
+      "clip_file": "clips/scene_05.mp4",
+      "narration": "Next, can a feather tie a hammer on the Moon?",
+      "flow_prompt": "Hammer and feather suspended at equal height over lunar horizon, no text, no watermark",
+      "stock_query": "hammer feather moon surface",
+      "source_citation": "NASA Apollo 15 Hammer-Feather Drop",
+      "is_simulation": true,
+      "on_screen_text": "Next: Moon Drop Test",
+      "mute_bgm": false,
+      "transition": "dissolve",
+      "show_presenter": false
+    }
+  ]
+}

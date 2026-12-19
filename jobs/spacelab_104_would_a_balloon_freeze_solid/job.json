@@ -1,0 +1,90 @@
+{
+  "id": "spacelab_104_would_a_balloon_freeze_solid",
+  "niche": "dufkon_space_lab",
+  "language": "en",
+  "category_id": "28",
+  "contains_synthetic_media": true,
+  "voice": "en-US-AndrewMultilingualNeural",
+  "voices": {
+    "host": "en-US-AndrewMultilingualNeural",
+    "guest": "en-US-AvaMultilingualNeural"
+  },
+  "voice_rate": "+6%",
+  "character_setting_bible": "Cinematic laboratory aesthetic with deep space backgrounds, glowing neon blue diagnostic HUD overlays, dramatic rim lighting, highly detailed physical instruments, and hyper-realistic textures under cool-toned illumination.",
+  "title": "Would a Balloon Freeze Solid in Triton's Geysers?",
+  "description": "Drop a standard party balloon into the freezing nitrogen geysers of Neptune's moon Triton—does it shatter instantly or survive the plunge? Watch to see the extreme cryogenic test and what happens to the rubber at minus 391 degrees Fahrenheit! (AI-assisted scientific simulation where noted) #Shorts #DufkonSpaceLab #SpaceScience",
+  "tags": [
+    "Triton geysers",
+    "Space Lab",
+    "cryogenic test",
+    "Neptune moon",
+    "liquid nitrogen",
+    "science experiment",
+    "physics",
+    "astronomy",
+    "shorts"
+  ],
+  "story_mode": "type_a_predict",
+  "prop_object": "party balloon",
+  "next_episode_hook": "Testing if solid carbon dioxide armor can survive a laser blast on Mars!",
+  "scenes": [
+    {
+      "index": 1,
+      "speaker": "host",
+      "clip_file": "clips/scene_01.mp4",
+      "narration": "If you plunge a rubber balloon into Triton's nitrogen geysers, will it shatter like glass or just deflate?",
+      "flow_prompt": "A bright red party balloon hovering above a dramatic cryogenic nitrogen geyser erupting on an icy extraterrestrial moon landscape, sharp focus, high-contrast rim lighting, no text, no watermark",
+      "stock_query": "nitrogen geyser space",
+      "source_citation": "Voyager 2 Triton Encounter Atmospheric Data",
+      "transition": "auto",
+      "show_presenter": false
+    },
+    {
+      "index": 2,
+      "speaker": "guest",
+      "clip_file": "clips/scene_02.mp4",
+      "narration": "On Earth, liquid nitrogen at minus 320 degrees Fahrenheit makes rubber brittle instantly. But Triton's plumes are even colder.",
+      "flow_prompt": "Laboratory glass beaker boiling furiously with swirling liquid nitrogen mist over a dark metallic testing table, macro lens, dramatic blue lighting, no text, no watermark",
+      "stock_query": "liquid nitrogen boiling",
+      "source_citation": "NASA Planetary Data System Triton Thermal Profiles",
+      "transition": "dissolve",
+      "show_presenter": false
+    },
+    {
+      "index": 3,
+      "speaker": "host",
+      "clip_file": "clips/scene_03.mp4",
+      "narration": "Look at this thermal gauge right after the nitrogen blast. The surface drops below minus 390 degrees before impact even finishes.",
+      "flow_prompt": "A glowing digital cryogenic temperature gauge plunging rapidly into the negative hundreds with flashing red and blue LED indicators, extreme closeup, no text, no watermark",
+      "stock_query": "digital temperature gauge",
+      "source_citation": "Cryogenic Materials Testing Handbook",
+      "transition": "zoomin",
+      "show_presenter": false
+    },
+    {
+      "index": 4,
+      "speaker": "guest",
+      "clip_file": "clips/scene_04.mp4",
+      "narration": "The polymer chains lock completely at 38 Kelvin. The balloon doesn't just freeze, it vitrifies into a solid that shatters from sound waves alone.",
+      "flow_prompt": "Microscopic cross-section animation showing polymer molecular chains locking tightly together under extreme freezing temperatures, scientific CGI, no text, no watermark",
+      "stock_query": "molecular structure animation",
+      "source_citation": "Journal of Low Temperature Physics",
+      "transition": "smoothleft",
+      "show_presenter": false
+    },
+    {
+      "index": 5,
+      "speaker": "host",
+      "clip_file": "clips/scene_05.mp4",
+      "narration": "Absolute zero changes everything. Subscribe to test if solid carbon dioxide armor survives a Martian laser next!",
+      "flow_prompt": "A futuristic space laboratory workbench with glowing containment fields and scientific apparatus ready for testing, cinematic composition, no text, no watermark",
+      "stock_query": "futuristic laboratory science",
+      "source_citation": "Dufkon Space Lab Experimental Protocol",
+      "transition": "circleopen",
+      "show_presenter": false
+    }
+  ],
+  "presenter_layout": "fullscreen",
+  "resolved_presenter_layout": "fullscreen",
+  "presenter_pair": "none"
+}

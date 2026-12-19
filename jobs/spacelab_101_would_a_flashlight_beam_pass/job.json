@@ -1,0 +1,89 @@
+{
+  "id": "spacelab_101_would_a_flashlight_beam_pass",
+  "niche": "dufkon_space_lab",
+  "language": "en",
+  "category_id": "28",
+  "contains_synthetic_media": true,
+  "voice": "en-US-AndrewMultilingualNeural",
+  "voices": {
+    "host": "en-US-AndrewMultilingualNeural",
+    "guest": "en-US-AvaMultilingualNeural"
+  },
+  "voice_rate": "+6%",
+  "character_setting_bible": "cinematic dark sci-fi laboratory, deep blue and orange rim lighting, hyper-detailed photorealistic 8k CGI, dramatic shadows, highly technical instruments, no text, no watermark",
+  "title": "Would a Flashlight Beam Pass Through Europa's Ice?",
+  "description": "We test if a high-powered flashlight can pierce the frozen crust of Jupiter's moon Europa. Will the beam punch straight through or scatter completely? Stay tuned to find out what happens next in our Lab! (AI-assisted scientific simulation where noted) #Shorts #DufkonSpaceLab #Europa",
+  "tags": [
+    "Europa ice",
+    "Jupiter moon",
+    "flashlight beam",
+    "space science",
+    "ice penetration",
+    "NASA Europa Clipper",
+    "planetary ice",
+    "space lab"
+  ],
+  "story_mode": "type_a_predict",
+  "prop_object": "high-powered LED flashlight",
+  "next_episode_hook": "Testing if a laser cutter can slice through Martian basalt rock at minus 100 degrees Fahrenheit!",
+  "scenes": [
+    {
+      "index": 1,
+      "speaker": "host",
+      "clip_file": "clips/scene_01.mp4",
+      "narration": "If we shine a one-million lumen flashlight onto Europa's ice sheet, does the beam punch straight through, or vanish into the frozen crust?",
+      "flow_prompt": "A blindingly bright LED flashlight beam hitting a massive multi-kilometer thick block of blue extraterrestrial glacial ice in dark space, cinematic rim lighting, no text, no watermark",
+      "stock_query": "flashlight beam ice",
+      "source_citation": "NASA Europa Clipper surface density models",
+      "transition": "auto",
+      "show_presenter": false
+    },
+    {
+      "index": 2,
+      "speaker": "guest",
+      "clip_file": "clips/scene_02.mp4",
+      "narration": "On Earth, clear glacier ice lets light travel down thirty meters. But Europa's crust faces intense radiation and salt-rich impurities.",
+      "flow_prompt": "Microscopic cross-section of saline ice crystals trapping radiation defects under a high-magnification electron microscope view, cinematic lighting, no text, no watermark",
+      "stock_query": "glacier ice cross section",
+      "source_citation": "JPL Europa surface composition analysis",
+      "transition": "dissolve",
+      "show_presenter": false
+    },
+    {
+      "index": 3,
+      "speaker": "host",
+      "clip_file": "clips/scene_03.mp4",
+      "narration": "Look at the spectrometer gauge. The subsurface sensor registers zero direct transmission through the fifteen-kilometer shell.",
+      "flow_prompt": "Digital sci-fi spectrometer gauge flashing zero readings on a dark metallic control panel with glowing orange telemetry lines, no text, no watermark",
+      "stock_query": "digital spectrometer gauge",
+      "source_citation": "Galileo spacecraft radiometry data",
+      "transition": "zoomin",
+      "show_presenter": false
+    },
+    {
+      "index": 4,
+      "speaker": "guest",
+      "clip_file": "clips/scene_04.mp4",
+      "narration": "Rayleigh scattering absorbs ninety-nine percent of photons within the top two meters, converting light energy into thermal heat at minus two hundred degrees Celsius.",
+      "flow_prompt": "Detailed 3D CGI simulation of light photons scattering inside frozen water molecules and dissipating into heat, cinematic 8k, no text, no watermark",
+      "stock_query": "light scattering physics",
+      "source_citation": "Physics of Ice, Cambridge University Press",
+      "transition": "smoothleft",
+      "show_presenter": false
+    },
+    {
+      "index": 5,
+      "speaker": "host",
+      "clip_file": "clips/scene_05.mp4",
+      "narration": "Flashlights won't pierce Europa. Next, we test if a cutting laser can slice Martian basalt. Subscribe to join the Lab!",
+      "flow_prompt": "A powerful red industrial laser cutting through a dark volcanic rock sample with glowing sparks flying in zero gravity, no text, no watermark",
+      "stock_query": "laser cutting rock",
+      "source_citation": "NASA Mars Sample Return protocol",
+      "transition": "circleopen",
+      "show_presenter": false
+    }
+  ],
+  "presenter_layout": "fullscreen",
+  "resolved_presenter_layout": "fullscreen",
+  "presenter_pair": "none"
+}

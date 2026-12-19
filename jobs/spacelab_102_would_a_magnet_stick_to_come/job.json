@@ -1,0 +1,88 @@
+{
+  "id": "spacelab_102_would_a_magnet_stick_to_come",
+  "niche": "dufkon_space_lab",
+  "language": "en",
+  "category_id": "28",
+  "contains_synthetic_media": true,
+  "voice": "en-US-AndrewMultilingualNeural",
+  "voices": {
+    "host": "en-US-AndrewMultilingualNeural",
+    "guest": "en-US-AvaMultilingualNeural"
+  },
+  "voice_rate": "+6%",
+  "character_setting_bible": "Cinematic laboratory aesthetic with dark moody blue and amber rim lighting, polished stainless steel instrument benches, ultra-high-definition macro shots, scientific accuracy, hyper-realistic textures",
+  "title": "Would a Magnet Stick to Comet 67P?",
+  "description": "If you tossed a powerful neodymium magnet onto Comet 67P, would it snap to the surface or float away? Watch to discover the magnetic surprise hidden deep inside pristine primordial space rocks! (AI-assisted scientific simulation where noted) #Shorts #DufkonSpaceLab #SpaceScience",
+  "tags": [
+    "comet 67p",
+    "rosetta mission",
+    "space magnets",
+    "asteroid magnetism",
+    "astrophysics",
+    "space lab",
+    "science experiments"
+  ],
+  "story_mode": "type_a_predict",
+  "prop_object": "neodymium magnet",
+  "next_episode_hook": "Testing if a magnet can pick up iron meteorites from Mars",
+  "scenes": [
+    {
+      "index": 1,
+      "speaker": "host",
+      "clip_file": "clips/scene_01.mp4",
+      "narration": "If you tossed a powerful neodymium magnet onto Comet 67P, would it stick instantly or bounce off completely?",
+      "flow_prompt": "Ultra-close macro shot of a shiny silver neodymium magnet hovering above dark rugged comet terrain, dramatic rim lighting, 8k resolution, photorealistic, no text, no watermark",
+      "stock_query": "neodymium magnet laboratory",
+      "source_citation": "Rosetta Orbiter Magnetometer and Plasma Analysis Suite",
+      "transition": "auto",
+      "show_presenter": false
+    },
+    {
+      "index": 2,
+      "speaker": "guest",
+      "clip_file": "clips/scene_02.mp4",
+      "narration": "On Earth, iron-rich rocks snap right to it. But the European Space Agency discovered something baffling at Comet 67P.",
+      "flow_prompt": "Cinematic visual of ESA Rosetta spacecraft flying past a massive irregular comet tumbling in deep space, starry background, hyper-realistic, no text, no watermark",
+      "stock_query": "rosetta spacecraft comet 67p",
+      "source_citation": "ESA Rosetta Mission Data Reports",
+      "transition": "dissolve",
+      "show_presenter": false
+    },
+    {
+      "index": 3,
+      "speaker": "host",
+      "clip_file": "clips/scene_03.mp4",
+      "narration": "Look at the Philae lander touch down—zero magnetic reading registered across the entire nucleus during touchdown!",
+      "flow_prompt": "Detailed 3D simulation of Philae lander touching down on dusty dark comet surface, thrusters and landing gear visible, dramatic lighting, no text, no watermark",
+      "stock_query": "philae lander comet touchdown",
+      "source_citation": "Consert Experiment on Rosetta",
+      "transition": "zoomin",
+      "show_presenter": false
+    },
+    {
+      "index": 4,
+      "speaker": "guest",
+      "clip_file": "clips/scene_04.mp4",
+      "narration": "That is because Comet 67P has less than zero point two percent magnetic field strength compared to Earth. It is basically non-magnetic space dust.",
+      "flow_prompt": "Scientific cross-section diagram of comet nucleus showing porous dust and ice interior with glowing magnetic field sensor lines measuring near zero, no text, no watermark",
+      "stock_query": "comet interior structure diagram",
+      "source_citation": "Balsiger et al., Science Magazine",
+      "transition": "smoothleft",
+      "show_presenter": false
+    },
+    {
+      "index": 5,
+      "speaker": "host",
+      "clip_file": "clips/scene_05.mp4",
+      "narration": "Your magnet would just float away! Subscribe now to see if we can lift a Martian meteorite with magnets next time!",
+      "flow_prompt": "Vibrant glowing neodymium magnet floating in dark zero gravity space with sparkling starfield background, hyper-detailed, cinematic lens flare, no text, no watermark",
+      "stock_query": "floating magnet space",
+      "source_citation": "Dufkon Space Lab Experimental Protocol",
+      "transition": "dissolve",
+      "show_presenter": false
+    }
+  ],
+  "presenter_layout": "fullscreen",
+  "resolved_presenter_layout": "fullscreen",
+  "presenter_pair": "none"
+}

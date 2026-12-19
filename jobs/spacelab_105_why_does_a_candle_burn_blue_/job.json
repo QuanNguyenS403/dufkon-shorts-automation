@@ -1,0 +1,88 @@
+{
+  "id": "spacelab_105_why_does_a_candle_burn_blue_",
+  "niche": "dufkon_space_lab",
+  "language": "en",
+  "category_id": "28",
+  "contains_synthetic_media": true,
+  "voice": "en-US-AndrewMultilingualNeural",
+  "voices": {
+    "host": "en-US-AndrewMultilingualNeural",
+    "guest": "en-US-AvaMultilingualNeural"
+  },
+  "voice_rate": "+6%",
+  "character_setting_bible": "Cinematic laboratory with metallic surfaces, deep blue and amber lighting, high-contrast rim light, photorealistic CGI, shallow depth of field",
+  "title": "Why Does a Candle Burn Blue in Zero Gravity?",
+  "description": "On Earth, candles burn yellow due to soot, but microgravity changes everything. Find out what happens when fire is stripped of buoyancy! (AI-assisted scientific simulation where noted) #Shorts #DufkonSpaceLab",
+  "tags": [
+    "zero gravity candle",
+    "blue flame space",
+    "microgravity fire",
+    "nasa combustion science",
+    "physics of fire",
+    "space lab experiments",
+    "dufkon space lab"
+  ],
+  "story_mode": "type_a_predict",
+  "prop_object": "candle",
+  "next_episode_hook": "Testing ferrofluid behavior in microgravity",
+  "scenes": [
+    {
+      "index": 1,
+      "speaker": "host",
+      "clip_file": "clips/scene_01.mp4",
+      "narration": "Will a candle flame in zero gravity stretch into a giant sphere or vanish entirely?",
+      "flow_prompt": "A single glowing candle flame burning in zero gravity inside a transparent orbital chamber, casting a bright blue sphere of light, high-contrast rim lighting, no text, no watermark",
+      "stock_query": "zero gravity flame nasa",
+      "source_citation": "NASA Combustion Integrated Rack experiments",
+      "transition": "auto",
+      "show_presenter": false
+    },
+    {
+      "index": 2,
+      "speaker": "guest",
+      "clip_file": "clips/scene_02.mp4",
+      "narration": "On Earth, hot air rises, pulling in fresh oxygen and creating that classic elongated yellow teardrop shape.",
+      "flow_prompt": "Cross section diagram of an Earth candle flame showing convective air currents and soot particles glowing at 2200 degrees Fahrenheit, vibrant color palette, no text, no watermark",
+      "stock_query": "candle flame physics",
+      "source_citation": "Fluid dynamics of buoyant diffusion flames",
+      "transition": "smoothleft",
+      "show_presenter": false
+    },
+    {
+      "index": 3,
+      "speaker": "host",
+      "clip_file": "clips/scene_03.mp4",
+      "narration": "Look at this footage from the International Space Station. The flame completely changes shape and color!",
+      "flow_prompt": "Cinematic close-up of a perfectly spherical, ghostly blue flame burning silently on a wick in microgravity, deep blue background, no text, no watermark",
+      "stock_query": "iss space station interior",
+      "source_citation": "International Space Station FLAME experiment logs",
+      "transition": "zoomin",
+      "show_presenter": false
+    },
+    {
+      "index": 4,
+      "speaker": "guest",
+      "clip_file": "clips/scene_04.mp4",
+      "narration": "Without gravity-driven buoyancy, diffusion slows down. Soot burns completely, emitting a cool blue chemiluminescence at roughly 1000 degrees Celsius.",
+      "flow_prompt": "Scientific data visualization of molecular diffusion and radical oxidation in a microgravity flame, glowing carbon radicals, dark background, no text, no watermark",
+      "stock_query": "molecular chemistry simulation",
+      "source_citation": "Combustion Science and Technology Journal",
+      "transition": "dissolve",
+      "show_presenter": false
+    },
+    {
+      "index": 5,
+      "speaker": "host",
+      "clip_file": "clips/scene_05.mp4",
+      "narration": "Pure blue fire without convection. Subscribe to see what happens when we ignite magnetic liquids next!",
+      "flow_prompt": "A bright blue microgravity flame slowly pulsing inside a glass combustion chamber aboard a spacecraft, dramatic cinematic lighting, no text, no watermark",
+      "stock_query": "spacecraft laboratory experiment",
+      "source_citation": "NASA Glenn Research Center combustion physics",
+      "transition": "circleopen",
+      "show_presenter": false
+    }
+  ],
+  "presenter_layout": "fullscreen",
+  "resolved_presenter_layout": "fullscreen",
+  "presenter_pair": "none"
+}

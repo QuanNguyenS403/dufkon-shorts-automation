@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T21:53:05.137525+07:00",
+  "updated_at": "2026-12-20T03:00:46.306681+07:00",
   "channel_id": "UCVEH1Fr34ceSw4FY27i656A",
   "channel_title": "Dufkon",
   "daily_slots": [
@@ -8,11 +8,11 @@
   ],
   "timezone_offset": "+07:00",
   "total_jobs": 116,
-  "total_rendered_mp4": 116,
+  "total_rendered_mp4": 115,
   "total_uploaded_to_youtube": 115,
-  "public_live_count": 52,
-  "future_scheduled_slots": 60,
-  "future_scheduled_buffer_days": 30.0,
+  "public_live_count": 54,
+  "future_scheduled_slots": 58,
+  "future_scheduled_buffer_days": 29.0,
   "unscheduled_orphan_jobs": [
     "spacelab_p03_bell_mic_vacuum"
   ],
@@ -761,7 +761,7 @@
       "privacy_status": "public",
       "publish_at_local": "2026-12-15T19:00:00+07:00",
       "uploaded_at": "2026-11-30T11:18:48.022827+07:00",
-      "views": 72,
+      "views": 73,
       "likes": 0,
       "comments": 0
     },
@@ -778,7 +778,7 @@
       "privacy_status": "public",
       "publish_at_local": "2026-12-16T02:00:00+07:00",
       "uploaded_at": "2026-11-30T20:10:29.330521+07:00",
-      "views": 1063,
+      "views": 1066,
       "likes": 18,
       "comments": 0
     },
@@ -846,7 +846,7 @@
       "privacy_status": "public",
       "publish_at_local": "2026-12-18T02:00:00+07:00",
       "uploaded_at": "2026-12-03T19:50:04.525918+07:00",
-      "views": 46,
+      "views": 48,
       "likes": 0,
       "comments": 0
     },
@@ -863,7 +863,7 @@
       "privacy_status": "public",
       "publish_at_local": "2026-12-18T19:00:00+07:00",
       "uploaded_at": "2026-12-04T06:49:04.308343+07:00",
-      "views": 124,
+      "views": 110,
       "likes": 0,
       "comments": 0
     },
@@ -880,8 +880,8 @@
       "privacy_status": "public",
       "publish_at_local": "2026-12-19T02:00:00+07:00",
       "uploaded_at": "2026-12-04T22:11:48.069385+07:00",
-      "views": 169,
-      "likes": 2,
+      "views": 202,
+      "likes": 3,
       "comments": 0
     },
     {
@@ -902,23 +902,6 @@
       "comments": 0
     },
     {
-      "job_id": "spacelab_b4_mars_blue_sunset",
-      "title": "Why Does a Sunset Look Blue on Mars?",
-      "mp4_rendered": true,
-      "mp4_path": null,
-      "mp4_size_mb": 31.22,
-      "mp4_duration_s": 33.28,
-      "video_id": "rsT68ol7qPY",
-      "youtube_url": "https://www.youtube.com/shorts/rsT68ol7qPY",
-      "state": "SCHEDULED_ON_YOUTUBE",
-      "privacy_status": "private",
-      "publish_at_local": "2026-12-20T02:00:00+07:00",
-      "uploaded_at": "2026-12-15T19:58:06.475856+07:00",
-      "views": 0,
-      "likes": 0,
-      "comments": 0
-    },
-    {
       "job_id": "yt_remote_fTXCxZd3Y8U",
       "title": "The Only Surviving Portrait of Julius Caesar Sculpted While He Was Alive",
       "mp4_rendered": true,
@@ -927,10 +910,27 @@
       "mp4_duration_s": 33.0,
       "video_id": "fTXCxZd3Y8U",
       "youtube_url": "https://www.youtube.com/shorts/fTXCxZd3Y8U",
-      "state": "SCHEDULED_ON_YOUTUBE",
-      "privacy_status": "private",
+      "state": "PUBLIC_LIVE",
+      "privacy_status": "public",
+      "publish_at_local": null,
+      "uploaded_at": "2026-12-19T19:00:11Z",
+      "views": 48,
+      "likes": 1,
+      "comments": 0
+    },
+    {
+      "job_id": "spacelab_b4_mars_blue_sunset",
+      "title": "Why Does a Sunset Look Blue on Mars?",
+      "mp4_rendered": true,
+      "mp4_path": null,
+      "mp4_size_mb": 31.22,
+      "mp4_duration_s": 33.28,
+      "video_id": "rsT68ol7qPY",
+      "youtube_url": "https://www.youtube.com/shorts/rsT68ol7qPY",
+      "state": "PUBLIC_LIVE",
+      "privacy_status": "public",
       "publish_at_local": "2026-12-20T02:00:00+07:00",
-      "uploaded_at": "2026-12-04T23:41:52Z",
+      "uploaded_at": "2026-12-15T19:58:06.475856+07:00",
       "views": 0,
       "likes": 0,
       "comments": 0
@@ -1924,8 +1924,8 @@
     {
       "job_id": "spacelab_p03_bell_mic_vacuum",
       "title": "The Bell Is Ringing. Why Is the Mic Silent?",
-      "mp4_rendered": true,
-      "mp4_path": "/home/runner/work/dufkon-shorts-automation/dufkon-shorts-automation/output/spacelab_p03_bell_mic_vacuum_shorts.mp4",
+      "mp4_rendered": false,
+      "mp4_path": null,
       "mp4_size_mb": 5.09,
       "mp4_duration_s": 21.23,
       "video_id": null,

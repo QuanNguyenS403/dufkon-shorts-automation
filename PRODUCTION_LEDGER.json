@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T01:41:07.164942+07:00",
+  "updated_at": "2026-12-21T02:01:03.179013+07:00",
   "channel_id": "UCVEH1Fr34ceSw4FY27i656A",
   "channel_title": "Dufkon",
   "daily_slots": [
@@ -11,8 +11,8 @@
   "total_rendered_mp4": 120,
   "total_uploaded_to_youtube": 120,
   "public_live_count": 55,
-  "future_scheduled_slots": 62,
-  "future_scheduled_buffer_days": 31.0,
+  "future_scheduled_slots": 61,
+  "future_scheduled_buffer_days": 30.5,
   "unscheduled_orphan_jobs": [],
   "videos": [
     {
@@ -929,7 +929,7 @@
       "privacy_status": "public",
       "publish_at_local": "2026-12-20T02:00:00+07:00",
       "uploaded_at": "2026-12-15T19:58:06.475856+07:00",
-      "views": 167,
+      "views": 200,
       "likes": 2,
       "comments": 0
     },
@@ -947,23 +947,6 @@
       "publish_at_local": "2026-12-20T19:00:00+07:00",
       "uploaded_at": "2026-12-05T07:24:34.808246+07:00",
       "views": 216,
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "job_id": "hist_06_ramesses_ii_forensic",
-      "title": "What Ramesses II Actually Looked Like at 90",
-      "mp4_rendered": true,
-      "mp4_path": "D:\\Youtube\\output\\hist_06_ramesses_ii_forensic_shorts.mp4",
-      "mp4_size_mb": 40.96,
-      "mp4_duration_s": 36.08,
-      "video_id": "dhl70TV4qkg",
-      "youtube_url": "https://www.youtube.com/shorts/dhl70TV4qkg",
-      "state": "SCHEDULED_ON_YOUTUBE",
-      "privacy_status": "private",
-      "publish_at_local": "2026-12-21T02:00:00+07:00",
-      "uploaded_at": "2026-12-05T23:07:16.822825+07:00",
-      "views": 0,
       "likes": 0,
       "comments": 0
     },
@@ -2051,6 +2034,23 @@
       "privacy_status": "private",
       "publish_at_local": null,
       "uploaded_at": "2026-12-06T08:32:58Z",
+      "views": 0,
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "job_id": "hist_06_ramesses_ii_forensic",
+      "title": "What Ramesses II Actually Looked Like at 90",
+      "mp4_rendered": true,
+      "mp4_path": "D:\\Youtube\\output\\hist_06_ramesses_ii_forensic_shorts.mp4",
+      "mp4_size_mb": 40.96,
+      "mp4_duration_s": 36.08,
+      "video_id": "dhl70TV4qkg",
+      "youtube_url": "https://www.youtube.com/shorts/dhl70TV4qkg",
+      "state": "PRIVATE",
+      "privacy_status": "private",
+      "publish_at_local": "2026-12-21T02:00:00+07:00",
+      "uploaded_at": "2026-12-05T23:07:16.822825+07:00",
       "views": 0,
       "likes": 0,
       "comments": 0

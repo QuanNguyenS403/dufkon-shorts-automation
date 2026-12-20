@@ -1,6 +1,6 @@
 # BẢNG ĐỐI CHIẾU SẢN XUẤT & LỊCH ĐĂNG YOUTUBE SHORTS (Dufkon)
 
-- **Cập nhật lần cuối:** `2026-12-20T19:22:11.012423+07:00`
+- **Cập nhật lần cuối:** `2026-12-21T01:41:07.164942+07:00`
 - **Kênh YouTube:** `Dufkon` (`UCVEH1Fr34ceSw4FY27i656A`)
 - **Khung giờ đăng cố định:** `02:00, 19:00` hàng ngày (`2 video/ngày`, Múi giờ `+07:00`)
 - **Tổng số Job đã tạo:** `120` | **Đã Render MP4:** `120` | **Đã Upload & Lên lịch:** `120`
@@ -59,11 +59,11 @@
 | 48 | `sci_28_pure_oxygen_atmosphere` | [`T01Wx0I2tDg`](https://www.youtube.com/shorts/T01Wx0I2tDg) | **PUBLIC_LIVE** | `2026-12-17T19:00:00+07:00` | 32.97s / 49.02 MB | 77 views / 0 likes | What If Earth's Air Turned To 100% Pure Oxygen? |
 | 49 | `hist_04_greek_gods_anthropology` | [`NvOZckvTlN4`](https://www.youtube.com/shorts/NvOZckvTlN4) | **PUBLIC_LIVE** | `2026-12-18T02:00:00+07:00` | 31.44s / 46.16 MB | 49 views / 0 likes | What Ancient Greek Gods REALLY Looked Like |
 | 50 | `sci_29_europa_subsurface_ocean` | [`kObp7NBRBNE`](https://www.youtube.com/shorts/kObp7NBRBNE) | **PUBLIC_LIVE** | `2026-12-18T19:00:00+07:00` | 34.73s / 39.33 MB | 111 views / 0 likes | Diving 100km Into Europa's Hidden Ocean! |
-| 51 | `hist_05_julius_caesar_tusculum` | [`0lOj-74Ug2I`](https://www.youtube.com/shorts/0lOj-74Ug2I) | **PUBLIC_LIVE** | `2026-12-19T02:00:00+07:00` | 34.96s / 38.17 MB | 260 views / 3 likes | Julius Caesar's Real Face Revealed by 44 BC Bust |
-| 52 | `spacelab_a4_moon_compass` | [`n0nUwhpKo5I`](https://www.youtube.com/shorts/n0nUwhpKo5I) | **PUBLIC_LIVE** | `2026-12-19T19:00:00+07:00` | 35.27s / 37.99 MB | 202 views / 0 likes | Would a Compass Work on the Moon? |
-| 53 | `yt_remote_fTXCxZd3Y8U` | [`fTXCxZd3Y8U`](https://www.youtube.com/shorts/fTXCxZd3Y8U) | **PUBLIC_LIVE** | `2026-12-19T19:00:11 (Đăng ngay)` | 33.0s / 0.0 MB | 818 views / 8 likes | The Only Surviving Portrait of Julius Caesar Sculpted While He Was Alive |
-| 54 | `spacelab_b4_mars_blue_sunset` | [`rsT68ol7qPY`](https://www.youtube.com/shorts/rsT68ol7qPY) | **PUBLIC_LIVE** | `2026-12-20T02:00:00+07:00` | 33.28s / 31.22 MB | 136 views / 2 likes | Why Does a Sunset Look Blue on Mars? |
-| 55 | `sci_30_white_dwarf_surface` | [`VmiJGPfgwoQ`](https://www.youtube.com/shorts/VmiJGPfgwoQ) | **PUBLIC_LIVE** | `2026-12-20T19:00:00+07:00` | 27.95s / 38.51 MB | 145 views / 0 likes | What Happens When Gravity Crushes Atoms Into Degeneracy? |
+| 51 | `hist_05_julius_caesar_tusculum` | [`0lOj-74Ug2I`](https://www.youtube.com/shorts/0lOj-74Ug2I) | **PUBLIC_LIVE** | `2026-12-19T02:00:00+07:00` | 34.96s / 38.17 MB | 276 views / 3 likes | Julius Caesar's Real Face Revealed by 44 BC Bust |
+| 52 | `spacelab_a4_moon_compass` | [`n0nUwhpKo5I`](https://www.youtube.com/shorts/n0nUwhpKo5I) | **PUBLIC_LIVE** | `2026-12-19T19:00:00+07:00` | 35.27s / 37.99 MB | 168 views / 0 likes | Would a Compass Work on the Moon? |
+| 53 | `yt_remote_fTXCxZd3Y8U` | [`fTXCxZd3Y8U`](https://www.youtube.com/shorts/fTXCxZd3Y8U) | **PUBLIC_LIVE** | `2026-12-19T19:00:11 (Đăng ngay)` | 33.0s / 0.0 MB | 911 views / 8 likes | The Only Surviving Portrait of Julius Caesar Sculpted While He Was Alive |
+| 54 | `spacelab_b4_mars_blue_sunset` | [`rsT68ol7qPY`](https://www.youtube.com/shorts/rsT68ol7qPY) | **PUBLIC_LIVE** | `2026-12-20T02:00:00+07:00` | 33.28s / 31.22 MB | 167 views / 2 likes | Why Does a Sunset Look Blue on Mars? |
+| 55 | `sci_30_white_dwarf_surface` | [`VmiJGPfgwoQ`](https://www.youtube.com/shorts/VmiJGPfgwoQ) | **PUBLIC_LIVE** | `2026-12-20T19:00:00+07:00` | 27.95s / 38.51 MB | 216 views / 0 likes | What Happens When Gravity Crushes Atoms Into Degeneracy? |
 | 56 | `hist_06_ramesses_ii_forensic` | [`dhl70TV4qkg`](https://www.youtube.com/shorts/dhl70TV4qkg) | **SCHEDULED_ON_YOUTUBE** | `2026-12-21T02:00:00+07:00` | 36.08s / 40.96 MB | 0 views / 0 likes | What Ramesses II Actually Looked Like at 90 |
 | 57 | `spacelab_a6_mars_weight` | [`OUyvLBau64M`](https://www.youtube.com/shorts/OUyvLBau64M) | **SCHEDULED_ON_YOUTUBE** | `2026-12-21T19:00:00+07:00` | 31.03s / 26.65 MB | 0 views / 0 likes | Would Your Weight Change on Mars? |
 | 58 | `hist_07_nefertiti_berlin_bust` | [`RHKgMsS6Rd0`](https://www.youtube.com/shorts/RHKgMsS6Rd0) | **SCHEDULED_ON_YOUTUBE** | `2026-12-22T02:00:00+07:00` | 38.07s / 37.24 MB | 0 views / 0 likes | The Real Face of Nefertiti Revealed By CT Scan |

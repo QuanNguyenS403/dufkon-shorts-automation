@@ -1,0 +1,60 @@
+{
+  "job_id": "spacelab_111_would_a_magnet_point_north_o",
+  "assets": [
+    {
+      "scene_index": 1,
+      "source_provider": "wikimedia",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Compass_and_scale_file_for_Jupiter_and_Ganymede_%28opo0842b%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "matched_query": "compass ice jupiter",
+      "license_name": "Wikimedia Commons (Check Attribution)",
+      "commercial_allowed": true,
+      "checksum_sha256": "bbde0c2f125a17f4dd665c60408022a0dd8c313b4dd121e44d08471b2bb2b5db",
+      "local_path": "clips/scene_01.jpg",
+      "fetched_at": "2026-12-20T06:01:06.564662+00:00"
+    },
+    {
+      "scene_index": 2,
+      "source_provider": "nasa",
+      "source_url": "http://images-assets.nasa.gov/image/PIA26436/PIA26436~orig.jpg",
+      "matched_query": "ganymede magnetic field diagram",
+      "license_name": "NASA Public Domain (No Copyright)",
+      "commercial_allowed": true,
+      "checksum_sha256": "dc60556d47d3c1b9dc6fcf3fd25eb7d8873434b91e269b905a2dd933c54c4d2c",
+      "local_path": "clips/scene_02.jpg",
+      "fetched_at": "2026-12-20T06:01:07.406335+00:00"
+    },
+    {
+      "scene_index": 3,
+      "source_provider": "nasa",
+      "source_url": "http://images-assets.nasa.gov/image/PIA25493/PIA25493~orig.jpg",
+      "matched_query": "spacecraft instrument gauge",
+      "license_name": "NASA Public Domain (No Copyright)",
+      "commercial_allowed": true,
+      "checksum_sha256": "8f4456802d7e901b0603d07291198bba77d0238436ca7503adc090b7c45846c1",
+      "local_path": "clips/scene_03.jpg",
+      "fetched_at": "2026-12-20T06:01:08.312393+00:00"
+    },
+    {
+      "scene_index": 4,
+      "source_provider": "nasa",
+      "source_url": "http://images-assets.nasa.gov/image/PIA24308/PIA24308~orig.jpg",
+      "matched_query": "ganymede aurora",
+      "license_name": "NASA Public Domain (No Copyright)",
+      "commercial_allowed": true,
+      "checksum_sha256": "026f35c357bcb8bdd10dc63620e1e57f2d0adff27e32230e662b086ee4c2f296",
+      "local_path": "clips/scene_04.jpg",
+      "fetched_at": "2026-12-20T06:01:09.882041+00:00"
+    },
+    {
+      "scene_index": 5,
+      "source_provider": "wikimedia",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/2016_Busola.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "matched_query": "compass needle",
+      "license_name": "Wikimedia Commons (Check Attribution)",
+      "commercial_allowed": true,
+      "checksum_sha256": "ed2f9cfd3619c9a0606ece093ae7bf24840d9c45a9115bf2f55d8b0b5010b9a5",
+      "local_path": "clips/scene_05.jpg",
+      "fetched_at": "2026-12-20T06:01:11.551629+00:00"
+    }
+  ]
+}

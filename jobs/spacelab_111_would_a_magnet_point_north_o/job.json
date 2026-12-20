@@ -1,0 +1,89 @@
+{
+  "id": "spacelab_111_would_a_magnet_point_north_o",
+  "niche": "dufkon_space_lab",
+  "language": "en",
+  "category_id": "28",
+  "contains_synthetic_media": true,
+  "voice": "en-US-AndrewMultilingualNeural",
+  "voices": {
+    "host": "en-US-AndrewMultilingualNeural",
+    "guest": "en-US-AvaMultilingualNeural"
+  },
+  "voice_rate": "+6%",
+  "character_setting_bible": "Cinematic laboratory aesthetic, high-contrast rim lighting, deep blue and copper color palette, hyper-realistic 8k resolution, crisp detail on instruments and space environments.",
+  "title": "Would a Magnet Point North on Jupiter's Moon Ganymede?",
+  "description": "Would a standard compass point north on Jupiter's giant moon Ganymede, or will the Jovian magnetic field overpower it completely? Find out in our latest Space Lab simulation! Tune in next time as we test water boiling in the vacuum of a Martian crater. #Shorts #DufkonSpaceLab #Science (AI-assisted scientific simulation where noted)",
+  "tags": [
+    "Ganymede",
+    "Jupiter",
+    "magnetic field",
+    "Space Lab",
+    "compass",
+    "astronomy",
+    "space science",
+    "physics"
+  ],
+  "story_mode": "type_a_predict",
+  "prop_object": "",
+  "next_episode_hook": "",
+  "scenes": [
+    {
+      "index": 1,
+      "speaker": "host",
+      "clip_file": "clips/scene_01.mp4",
+      "narration": "If you hold a magnetic compass on Jupiter's moon Ganymede, does the needle point north, or spin wildly out of control?",
+      "flow_prompt": "Close-up of a vintage brass magnetic compass resting on an icy, cratered surface with the giant planet Jupiter looming in the dramatic dark sky, highly detailed, photorealistic, no text, no watermark",
+      "stock_query": "compass ice jupiter",
+      "source_citation": "NASA Galileo Mission Magnetic Field Data",
+      "transition": "auto",
+      "show_presenter": false
+    },
+    {
+      "index": 2,
+      "speaker": "guest",
+      "clip_file": "clips/scene_02.mp4",
+      "narration": "On Earth, our molten iron core creates a predictable pole. But Ganymede is the only moon in the solar system with its own intrinsic magnetic field.",
+      "flow_prompt": "Cutaway 3D diagram of Ganymede showing a molten iron-nickel core generating a glowing magnetic field cocoon interacting with Jupiter, scientific visualization, no text, no watermark",
+      "stock_query": "ganymede magnetic field diagram",
+      "source_citation": "Kivelson et al., Science 1997",
+      "transition": "dissolve",
+      "show_presenter": false
+    },
+    {
+      "index": 3,
+      "speaker": "host",
+      "clip_file": "clips/scene_03.mp4",
+      "narration": "Look at this gauge reading from the Galileo spacecraft. The needle locks instantly, but definitely not toward Earth's magnetic north.",
+      "flow_prompt": "Futuristic digital gauge reading magnetic flux density in nano-teslas with a glowing needle stabilizing sharply against a starry backdrop, cinematic lighting, no text, no watermark",
+      "stock_query": "spacecraft instrument gauge",
+      "source_citation": "Galypso Magnetometer Instrument telemetry",
+      "transition": "zoomin",
+      "show_presenter": false
+    },
+    {
+      "index": 4,
+      "speaker": "guest",
+      "clip_file": "clips/scene_04.mp4",
+      "narration": "That is because Ganymede's surface magnetic field reaches up to seven hundred fifty nano-teslas, heavily warped by Jupiter's massive magnetosphere generating extreme plasma currents.",
+      "flow_prompt": "Cinematic simulation of swirling purple and blue auroral ovals glowing intensely at Ganymede's icy poles under solar wind bombardment, hyper-detailed, no text, no watermark",
+      "stock_query": "ganymede aurora simulation",
+      "source_citation": "Juno and Galileo Combined Magnetic Models",
+      "transition": "smoothleft",
+      "show_presenter": false
+    },
+    {
+      "index": 5,
+      "speaker": "host",
+      "clip_file": "clips/scene_05.mp4",
+      "narration": "So your compass points to Ganymede's own magnetic north, locked inside the deadliest radiation belt in space! Subscribe for more Space Lab tests.",
+      "flow_prompt": "A pristine magnetic compass needle vibrating violently while pointing toward a glowing icy horizon on a Jovian moon, dramatic low-angle shot, no text, no watermark",
+      "stock_query": "compass needle vibrating",
+      "source_citation": "NASA Planetary Data System",
+      "transition": "dissolve",
+      "show_presenter": false
+    }
+  ],
+  "presenter_layout": "fullscreen",
+  "resolved_presenter_layout": "fullscreen",
+  "presenter_pair": "none"
+}

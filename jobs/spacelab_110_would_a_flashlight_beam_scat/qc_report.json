@@ -1,0 +1,9 @@
+{
+  "job_id": "spacelab_110_would_a_flashlight_beam_scat",
+  "decision": "PASS",
+  "score": 100,
+  "reasons": [],
+  "script_hash": "cf3d8a71e835d57a2ec5c7fabbda83dfc1668b60496b314628bca198fa5907a6",
+  "render_hash": "d1d54815b54652cc464d2e36fa3d098c3e3054353e155715382ade6b24dabe35",
+  "fallback_detected": false
+}

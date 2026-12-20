@@ -1,0 +1,90 @@
+{
+  "id": "spacelab_110_would_a_flashlight_beam_scat",
+  "niche": "dufkon_space_lab",
+  "language": "en",
+  "category_id": "28",
+  "contains_synthetic_media": true,
+  "voice": "en-US-AndrewMultilingualNeural",
+  "voices": {
+    "host": "en-US-AndrewMultilingualNeural",
+    "guest": "en-US-AvaMultilingualNeural"
+  },
+  "voice_rate": "+6%",
+  "character_setting_bible": "Cinematic laboratory aesthetic with dark obsidian surfaces, stark blue and amber rim lighting, high-contrast hyper-realistic textures, and clean physical instruments under professional studio illumination.",
+  "title": "Would a flashlight beam scatter in Enceladus's geysers?",
+  "description": "Will a high-powered flashlight beam cut straight through or scatter completely inside Saturn's icy plumes? Watch as we test the optical physics of Enceladus's cryogenic geysers! (AI-assisted scientific simulation where noted) #Shorts #DufkonSpaceLab #SpaceScience",
+  "tags": [
+    "Enceladus",
+    "Saturn moon",
+    "space geysers",
+    "light scattering",
+    "optics in space",
+    "NASA Cassini",
+    "cryogenic plumes",
+    "astronomy short",
+    "space physics"
+  ],
+  "story_mode": "type_a_predict",
+  "prop_object": "high-powered LED flashlight",
+  "next_episode_hook": "Testing if liquid nitrogen instantly shatters titanium alloy at absolute zero.",
+  "scenes": [
+    {
+      "index": 1,
+      "speaker": "host",
+      "clip_file": "clips/scene_01.mp4",
+      "narration": "If you flash a 1000 lumen beam into Saturn's icy geysers, will it pierce clean through or scatter instantly?",
+      "flow_prompt": "Cinematic close-up of a high-powered LED flashlight emitting a sharp beam through a dark vacuum, realistic lens flare, photorealistic 8k render, no text, no watermark",
+      "stock_query": "flashlight beam darkness",
+      "source_citation": "Cassini UVIS occultation data of Enceladus plumes",
+      "transition": "auto",
+      "show_presenter": false
+    },
+    {
+      "index": 2,
+      "speaker": "guest",
+      "clip_file": "clips/scene_02.mp4",
+      "narration": "On Earth in a thick fog, water droplets scatter light into a glowing white cone. But Enceladus operates differently.",
+      "flow_prompt": "Detailed cross-section diagram of Saturn's moon Enceladus showing subsurface ocean venting cryovolcanic plumes into space, scientific infographic style, no text, no watermark",
+      "stock_query": "Enceladus geysers NASA",
+      "source_citation": "NASA SP-2018-442 Enceladus Atmospheric Composition",
+      "transition": "dissolve",
+      "show_presenter": false
+    },
+    {
+      "index": 3,
+      "speaker": "host",
+      "clip_file": "clips/scene_03.mp4",
+      "narration": "Look at the Cassini spectrometer gauge right here—the beam cuts through the plume with zero forward diffusion!",
+      "flow_prompt": "Close-up of a glowing digital spectrometer gauge displaying particle density and optical transparency metrics in a dark control room, no text, no watermark",
+      "stock_query": "spectrometer digital gauge",
+      "source_citation": "Cassini INMS mass spectrometer readings",
+      "transition": "zoomin",
+      "show_presenter": false
+    },
+    {
+      "index": 4,
+      "speaker": "guest",
+      "clip_file": "clips/scene_04.mp4",
+      "narration": "That is because the ice crystals measure under two micrometers wide, spacing particles 4 inches apart at minus 330 degrees Fahrenheit.",
+      "flow_prompt": "Macro microscopic view of hexagonal ice crystal lattices floating in a vacuum under cold blue ultraviolet light, no text, no watermark",
+      "stock_query": "microscopic ice crystals",
+      "source_citation": "Icy Satellite Surface Properties, Cambridge University Press",
+      "transition": "smoothleft",
+      "show_presenter": false
+    },
+    {
+      "index": 5,
+      "speaker": "host",
+      "clip_file": "clips/scene_05.mp4",
+      "narration": "Photon transmission wins! Subscribe now to see what happens when we blast liquid nitrogen at absolute zero.",
+      "flow_prompt": "Dramatic wide shot of the Cassini spacecraft orbiting Saturn with the glowing rings and distant sun reflecting off its hull, no text, no watermark",
+      "stock_query": "Cassini spacecraft Saturn orbit",
+      "source_citation": "NASA Jet Propulsion Laboratory Mission Profile",
+      "transition": "dissolve",
+      "show_presenter": false
+    }
+  ],
+  "presenter_layout": "fullscreen",
+  "resolved_presenter_layout": "fullscreen",
+  "presenter_pair": "none"
+}

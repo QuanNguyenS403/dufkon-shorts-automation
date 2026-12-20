@@ -1,0 +1,49 @@
+{
+  "job_id": "spacelab_112_would_a_magnet_flip_directio",
+  "assets": [
+    {
+      "scene_index": 1,
+      "source_provider": "wikimedia",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Constituent_image_for_Jupiter-Ganymede_compass_and_scale_image_%28opo0842c%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "matched_query": "compass on ice",
+      "license_name": "Wikimedia Commons (Check Attribution)",
+      "commercial_allowed": true,
+      "checksum_sha256": "94b746e84a5bc895bf0b86a183c3d7c3b3623497dd2f8348adc5e55c30a17e51",
+      "local_path": "clips/scene_01.jpg",
+      "fetched_at": "2026-12-20T06:06:48.629173+00:00"
+    },
+    {
+      "scene_index": 2,
+      "source_provider": "nasa",
+      "source_url": "http://images-assets.nasa.gov/video/JPL-20230809-CLIPPRf-0001-Spacecraft Makers Episode 02/JPL-20230809-CLIPPRf-0001-Spacecraft Makers Episode 02~small.mp4",
+      "matched_query": "jupiter magnetic field animation",
+      "license_name": "NASA Public Domain (No Copyright)",
+      "commercial_allowed": true,
+      "checksum_sha256": "3c16242d6bd209d745b3063b67259881a965de0f516c6a70ff0c6b8ed886c411",
+      "local_path": "clips/scene_02.mp4",
+      "fetched_at": "2026-12-20T06:06:50.731990+00:00"
+    },
+    {
+      "scene_index": 3,
+      "source_provider": "nasa",
+      "source_url": "http://images-assets.nasa.gov/image/PIA00847/PIA00847~orig.jpg",
+      "matched_query": "galileo spacecraft europa",
+      "license_name": "NASA Public Domain (No Copyright)",
+      "commercial_allowed": true,
+      "checksum_sha256": "d25c1f83d77a68670338684d15d4d6a7716d774d350ef8698e11ebbf6e448f22",
+      "local_path": "clips/scene_03.jpg",
+      "fetched_at": "2026-12-20T06:06:51.422136+00:00"
+    },
+    {
+      "scene_index": 4,
+      "source_provider": "wikimedia",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/8/88/EuropaInterior1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "matched_query": "europa internal ocean diagram",
+      "license_name": "Wikimedia Commons (Check Attribution)",
+      "commercial_allowed": true,
+      "checksum_sha256": "6b31a63aad5a9d08da30c58a0fa20d2ba03ac4600c6beaaae454e08ffd98e8f9",
+      "local_path": "clips/scene_04.jpg",
+      "fetched_at": "2026-12-20T06:06:52.460232+00:00"
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "id": "spacelab_112_would_a_magnet_flip_directio",
+  "niche": "dufkon_space_lab",
+  "language": "en",
+  "category_id": "28",
+  "contains_synthetic_media": true,
+  "voice": "en-US-AndrewMultilingualNeural",
+  "voices": {
+    "host": "en-US-AndrewMultilingualNeural",
+    "guest": "en-US-AvaMultilingualNeural"
+  },
+  "voice_rate": "+6%",
+  "character_setting_bible": "cinematic laboratory setting, cold metallic tones, deep space blue and electric teal rim lighting, high contrast, photorealistic, 8k resolution",
+  "title": "Would a Magnet Flip Directions on Europa?",
+  "description": "If you placed a compass on Jupiter's icy moon Europa, would the needle point north or reverse entirely? Watch to discover how subsurface oceans interact with planetary magnetism, and tune in next time as we test orbital decay rates. (AI-assisted scientific simulation where noted) #Shorts #DufkonSpaceLab #Europa #SpaceScience",
+  "tags": [
+    "Europa",
+    "Jupiter moon",
+    "magnetic field",
+    "space science",
+    "astronomy",
+    "Dufkon Space Lab",
+    "planetary science",
+    "subsurface ocean"
+  ],
+  "story_mode": "type_a_predict",
+  "prop_object": "",
+  "next_episode_hook": "",
+  "scenes": [
+    {
+      "index": 1,
+      "speaker": "host",
+      "clip_file": "clips/scene_01.mp4",
+      "narration": "If you walked on Europa, would your compass point to its magnetic north or instantly flip backward?",
+      "flow_prompt": "Close-up of a precision magnetic compass resting on cracked blue ice, needle jittering wildly under Jupiter's giant glow in the sky, cinematic rim lighting, photorealistic, no text, no watermark",
+      "stock_query": "compass on ice",
+      "source_citation": "Jovian magnetosphere interaction physics",
+      "transition": "auto",
+      "show_presenter": false
+    },
+    {
+      "index": 2,
+      "speaker": "guest",
+      "clip_file": "clips/scene_02.mp4",
+      "narration": "On Earth, the core generates a steady dipole field. But Europa orbits inside Jupiter's massive plasma torus.",
+      "flow_prompt": "Cross-section animation of Jupiter exerting intense magnetic radiation lines onto Europa's icy crust, glowing charged particles, high contrast, no text, no watermark",
+      "stock_query": "jupiter magnetic field animation",
+      "source_citation": "NASA Galileo magnetometer data",
+      "transition": "dissolve",
+      "show_presenter": false
+    },
+    {
+      "index": 3,
+      "speaker": "host",
+      "clip_file": "clips/scene_03.mp4",
+      "narration": "Data from the Galileo spacecraft proves the magnetic gauge reverses direction every ten hours as Jupiter rotates.",
+      "flow_prompt": "NASA Galileo spacecraft flying past Europa with a digital magnetic flux gauge reading reversing negative values, photorealistic CGI, no text, no watermark",
+      "stock_query": "galileo spacecraft europa",
+      "source_citation": "Kivelson et al., Science 2000",
+      "transition": "zoomin",
+      "show_presenter": false
+    },
+    {
+      "index": 4,
+      "speaker": "guest",
+      "clip_file": "clips/scene_04.mp4",
+      "narration": "Jupiter's fluctuating field induces electrical currents of over one million amperes in Europa's salty subsurface ocean, creating an opposing secondary field.",
+      "flow_prompt": "Cutaway view of Europa showing a glowing global saltwater ocean underneath a one-hundred kilometer ice shell, electric currents swirling, no text, no watermark",
+      "stock_query": "europa internal ocean diagram",
+      "source_citation": "Induced magnetic dipole theory",
+      "transition": "smoothleft",
+      "show_presenter": false
+    },
+    {
+      "index": 5,
+      "speaker": "host",
+      "clip_file": "clips/scene_05.mp4",
+      "narration": "So the compass flips because Europa's ocean talks back to Jupiter. Next time, we test orbital decay around Saturn.",
+      "flow_prompt": "A magnetic compass needle rapidly spinning one hundred eighty degrees as an aurora glows on an icy moon, cinematic climax, no text, no watermark",
+      "stock_query": "spinning compass needle",
+      "source_citation": "Planetary induction physics",
+      "transition": "dissolve",
+      "show_presenter": false
+    }
+  ],
+  "presenter_layout": "fullscreen",
+  "resolved_presenter_layout": "fullscreen",
+  "presenter_pair": "none"
+}

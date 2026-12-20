@@ -1,0 +1,9 @@
+{
+  "job_id": "spacelab_111_would_a_magnet_point_north_o",
+  "decision": "PASS",
+  "score": 100,
+  "reasons": [],
+  "script_hash": "8cdbbc515f7f5f126d43b6c0917a8771075ce5ef0d311065797918dd91aa8cc2",
+  "render_hash": "f42812fda4003d3832bc78f1072f9dcda5aba9b1b2e8e70372140e4334ac9eb7",
+  "fallback_detected": false
+}

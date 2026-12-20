@@ -1,9 +1,9 @@
 name: Dufkon 24/7 YouTube Shorts Producer
 
 on:
-  schedule:
-    # Runs 3 times daily (08:00, 16:00, 00:00 +07:00) even when local PC is offline
-    - cron: "0 1,9,17 * * *"
+  # Paused during the 90-day Dufkon Space Lab controlled test (Plan 2026-12-19, Sec. 5)
+  # to avoid stacking unreviewed videos beyond the 62-video queue.
+  # Re-enable cron after 7-day cohort gate passes and schedule backlog is cleared.
   workflow_dispatch:
     inputs:
       target_buffer_days:
@@ -63,9 +63,8 @@ jobs:
         run: |
           python -u scripts/continuous_producer.py \
             --niche dufkon_space_lab \
-            --target-until-date "2027-01-31" \
             --target-buffer-days "${{ inputs.target_buffer_days || '14' }}" \
-            --batch-limit "${{ inputs.batch_limit || '5' }}"
+            --batch-limit "${{ inputs.batch_limit || '3' }}"
 
       - name: Cleanup runner temporary media
         if: always()

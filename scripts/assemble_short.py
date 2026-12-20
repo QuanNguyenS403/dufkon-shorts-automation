@@ -202,6 +202,43 @@ def _build_safe_zone_vf(
     )
 
 
+def _escape_drawtext(text: str) -> str:
+    """Escape special characters for FFmpeg drawtext filter."""
+    return (
+        str(text or "")
+        .replace("\\", "\\\\")
+        .replace(":", "\\:")
+        .replace("'", "\\'")
+        .replace("%", "\\%")
+    )
+
+
+def _append_scene_overlays(
+    vf: str,
+    is_simulation: bool = False,
+    on_screen_text: str = "",
+) -> str:
+    """Append safe-zone 'Simulation' badge and factual on-screen unit/proof label."""
+    overlays: list[str] = []
+    font_opt = resolve_bold_font_filter()
+    if is_simulation:
+        overlays.append(
+            f"drawbox=x=54:y=124:w=196:h=46:color=0x0F172A@0.82:t=fill,"
+            f"drawbox=x=54:y=124:w=6:h=46:color=0xF59E0B@0.95:t=fill,"
+            f"drawtext={font_opt}:text='SIMULATION':x=72:y=136:fontsize=24:fontcolor=0xF8FAFC"
+        )
+    clean_label = str(on_screen_text or "").strip()
+    if clean_label:
+        safe_txt = _escape_drawtext(clean_label)
+        overlays.append(
+            f"drawtext={font_opt}:text='{safe_txt}':x=(w-text_w)/2:y=176:"
+            f"fontsize=32:fontcolor=0x00E5FF:box=1:boxcolor=0x0F172A@0.82:boxborderw=12"
+        )
+    if not overlays:
+        return vf
+    return f"{vf},{','.join(overlays)},setsar=1,setdar=9/16,format=yuv420p"
+
+
 def normalize_scene_clip(
     src_media: Path,
     dst_clip: Path,
@@ -210,6 +247,8 @@ def normalize_scene_clip(
     target_w: int = TARGET_WIDTH,
     target_h: int = TARGET_HEIGHT,
     sharpen_cas: float = 0.45,
+    is_simulation: bool = False,
+    on_screen_text: str = "",
 ) -> None:
     """Convert video or image to sharp 30fps MP4 with exact dimensions, duration, and Shorts safe framing."""
     dst_clip.parent.mkdir(parents=True, exist_ok=True)
@@ -218,6 +257,8 @@ def normalize_scene_clip(
     if is_image:
         src_w, src_h = _probe_media_dimensions(src_media)
         vf = _build_safe_zone_vf(src_w, src_h, target_w, target_h, sharpen_cas)
+        if target_w == TARGET_WIDTH and target_h == TARGET_HEIGHT:
+            vf = _append_scene_overlays(vf, is_simulation=is_simulation, on_screen_text=on_screen_text)
         cmd = [
             "ffmpeg",
             "-y",
@@ -264,6 +305,8 @@ def normalize_scene_clip(
     cmd.extend(["-i", str(src_media), "-t", f"{target_duration:.3f}"])
 
     vf = _build_safe_zone_vf(info.width, info.height, target_w, target_h, sharpen_cas)
+    if target_w == TARGET_WIDTH and target_h == TARGET_HEIGHT:
+        vf = _append_scene_overlays(vf, is_simulation=is_simulation, on_screen_text=on_screen_text)
     cmd.extend(
         [
             "-vf",
@@ -595,6 +638,8 @@ def assemble_short(
                 target_w=TARGET_WIDTH,
                 target_h=TARGET_HEIGHT,
                 sharpen_cas=sharpen_cas,
+                is_simulation=bool(job_scene.get("is_simulation", False)),
+                on_screen_text=str(job_scene.get("on_screen_text", "")),
             )
         norm_clips.append(norm_clip)
 
@@ -628,6 +673,12 @@ def assemble_short(
         synthesize_ambient_bed(total_dur, bed_wav)
 
     transition_times = [float(s["start"]) for s in scenes[1:]]
+    mute_bgm_windows: list[tuple[float, float]] = []
+    for s in scenes:
+        s_idx = int(s["index"])
+        job_s = next((js for js in job.get("scenes", []) if int(js.get("index", -1)) == s_idx), {})
+        if bool(job_s.get("mute_bgm", False)):
+            mute_bgm_windows.append((float(s["start"]), float(s["end"])))
     mixed_wav = build_dir / "mixed_audio.wav"
     master_short_audio(
         voiceover_wav=voiceover_wav,
@@ -640,6 +691,7 @@ def assemble_short(
         sfx_volume=sfx_vol,
         enable_sfx=use_sfx,
         target_lufs=target_lufs,
+        mute_bgm_windows=mute_bgm_windows or None,
     )
 
     job_id = str(job.get("id", job_dir.name))

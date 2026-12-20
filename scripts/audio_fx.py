@@ -165,14 +165,21 @@ def master_short_audio(
     sfx_volume: float = 0.35,
     enable_sfx: bool = True,
     target_lufs: float = -14.0,
+    mute_bgm_windows: list[tuple[float, float]] | None = None,
 ) -> None:
-    """Mix voiceover + ducked BGM + optional transition SFX and master to YouTube LUFS."""
+    """Mix voiceover + ducked BGM (muted during authentic mission audio windows) + optional SFX."""
     out_wav.parent.mkdir(parents=True, exist_ok=True)
+
+    mute_expr = ""
+    if mute_bgm_windows:
+        conds = [f"between(t,{max(0.0, s):.3f},{max(0.0, e):.3f})" for s, e in mute_bgm_windows if e > s]
+        if conds:
+            mute_expr = f",volume=enable='{'+'.join(conds)}':volume=0"
 
     inputs = ["-i", str(voiceover_wav), "-i", str(bed_wav)]
     filter_steps = [
         "[0:a]asplit=2[v_main][v_sc]",
-        f"[1:a]volume={bgm_volume:.3f}[bgm_pre]",
+        f"[1:a]volume={bgm_volume:.3f}{mute_expr}[bgm_pre]",
         "[bgm_pre][v_sc]sidechaincompress=threshold=0.03:ratio=5:attack=15:release=220[bgm_ducked]",
     ]
 

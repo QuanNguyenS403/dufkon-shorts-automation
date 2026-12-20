@@ -77,7 +77,7 @@
       "clip_file": "clips/scene_05.mp4",
       "narration": "So the compass flips because Europa's ocean talks back to Jupiter. Next time, we test orbital decay around Saturn.",
       "flow_prompt": "A magnetic compass needle rapidly spinning one hundred eighty degrees as an aurora glows on an icy moon, cinematic climax, no text, no watermark",
-      "stock_query": "spinning compass needle",
+      "stock_query": "magnetic compass",
       "source_citation": "Planetary induction physics",
       "transition": "dissolve",
       "show_presenter": false

@@ -38,6 +38,18 @@ class SceneSpec(BaseModel):
         default="",
         description="Primary scientific source or physical law supporting this scene's claim",
     )
+    is_simulation: bool = Field(
+        default=False,
+        description="True when scene depicts a scientific simulation/illustration requiring an on-screen 'Simulation' label",
+    )
+    on_screen_text: str = Field(
+        default="",
+        description="Short factual unit/comparison label rendered in the safe zone (e.g. '2 J vs 4.5 J')",
+    )
+    mute_bgm: bool = Field(
+        default=False,
+        description="Mute background music during authentic spacecraft/mission audio scenes",
+    )
     transition: Literal[
         "auto", "smoothleft", "zoomin", "dissolve", "wipeup", "circleopen"
     ] = Field(default="auto", description="FFmpeg xfade transition entering this scene")

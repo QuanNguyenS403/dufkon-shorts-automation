@@ -165,13 +165,29 @@ def validate_science_and_visual_precision(job: dict[str, Any]) -> list[str]:
         issues.append("Scientific imprecision: Titan has liquid methane/ethane rain, not commercial 'gasoline'.")
 
     title_lower = title.lower()
-    if "at light speed" in title_lower or "speed of light" in title_lower:
-        mass_projectiles = ("needle", "sand", "grain", "bullet", "baseball", "rock", "marble")
-        if any(p in title_lower for p in mass_projectiles):
-            if not any(q in title_lower for q in ("%", "99", "near", "almost", "close to")):
-                issues.append(
-                    "Scientific imprecision: rest-mass projectile cannot travel at 100% light speed; qualify with '< 100% c' (e.g. '99%')."
-                )
+    for text_label, text_val in (("title", title_lower), ("narration", full_narr.lower())):
+        if "at light speed" in text_val or "speed of light" in text_val:
+            mass_projectiles = ("needle", "sand", "grain", "bullet", "baseball", "rock", "marble")
+            if any(p in text_val for p in mass_projectiles):
+                if not any(q in text_val for q in ("%", "99", "near", "almost", "close to", "fraction of", "below")):
+                    issues.append(
+                        f"Scientific imprecision in {text_label}: rest-mass projectile cannot travel at 100% light speed; qualify with '< 100% c' (e.g. '99%')."
+                    )
+
+    if str(job.get("niche", "")).lower() == "dufkon_space_lab" and scenes:
+        last_narr = str(scenes[-1].get("narration", "")).lower()
+        comment_bait = (
+            "tell us in the comments",
+            "tell us what you think",
+            "leave your thoughts",
+            "let us know in the comments",
+            "drop your theory in the comments",
+            "comment below",
+        )
+        for phrase in comment_bait:
+            if phrase in last_narr:
+                issues.append(f"Generic comment-bait ending banned in dufkon_space_lab: '{phrase}'.")
+                break
 
     for s in scenes:
         q = str(s.get("stock_query", "")).lower()
@@ -414,6 +430,31 @@ def evaluate_job_spec(
                 if info.duration > 60.5 or info.duration < 10.0:
                     tech_score = max(0, tech_score - 10)
                     reasons.append(f"Duration {info.duration:.2f}s outside 10-60s Shorts window.")
+                # Check trailing 2 seconds for unintended black-frame export glitches
+                if info.duration > 3.0:
+                    import subprocess
+
+                    tail_start = max(0.0, info.duration - 2.0)
+                    bd_res = subprocess.run(
+                        [
+                            "ffmpeg",
+                            "-ss",
+                            f"{tail_start:.2f}",
+                            "-i",
+                            str(video_path),
+                            "-vf",
+                            "blackdetect=d=0.8:pix_th=0.10",
+                            "-an",
+                            "-f",
+                            "null",
+                            "-",
+                        ],
+                        capture_output=True,
+                        text=True,
+                    )
+                    if "black_start:" in (bd_res.stderr or ""):
+                        tech_score = 0
+                        reasons.append("Unintended trailing black frame (>=0.8s) detected in final 2 seconds.")
                 render_hash = compute_file_sha256(video_path)
             except Exception as exc:
                 tech_score = 0

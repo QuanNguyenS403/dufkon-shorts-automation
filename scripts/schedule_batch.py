@@ -282,8 +282,11 @@ def sync_production_ledger() -> dict[str, Any]:
                 publish_at_local_str = str(publish_at_raw)
 
         if not video_id:
-            unscheduled_orphans.append(job_id)
-            state_label = "ORPHAN_UNSCHEDULED"
+            if job.get("hold_for_manual_review"):
+                state_label = "STAGED_PILOT"
+            else:
+                unscheduled_orphans.append(job_id)
+                state_label = "ORPHAN_UNSCHEDULED"
         elif privacy_status == "public":
             state_label = "PUBLIC_LIVE"
         elif is_future_scheduled:
@@ -453,6 +456,8 @@ def schedule_and_upload_immediately(
     min_hours = int(sched.get("min_hours_ahead", 2))
 
     if not publish_at:
+        publish_at = job.get("target_publish_at")
+    if not publish_at:
         taken_slots = collect_taken_slots(REPO_ROOT / "jobs", include_live_youtube=True)
         publish_at = generate_publish_slots(
             count=1,
@@ -570,6 +575,8 @@ def run_batch(
             except Exception:
                 pass
         job = json.loads(job_path.read_text(encoding="utf-8"))
+        if job.get("hold_for_manual_review"):
+            continue
         final_mp4 = REPO_ROOT / "output" / f"{job.get('id', job_dir.name)}_shorts.mp4"
         if final_mp4.exists() or is_job_media_ready(job_dir, job):
             candidates.append(job_path)

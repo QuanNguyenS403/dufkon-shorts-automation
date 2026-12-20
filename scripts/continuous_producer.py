@@ -511,6 +511,8 @@ def discover_next_topic(preferred_niche: str = "auto", skip_rendered: bool = Fal
                 continue
             try:
                 job_data = json.loads(job_path.read_text(encoding="utf-8"))
+                if job_data.get("hold_for_manual_review"):
+                    continue
                 topic_title = str(job_data.get("title") or job_dir.name)
                 job_niche = str(job_data.get("niche") or "dufkon_space_lab")
             except Exception:
@@ -811,6 +813,11 @@ def sweep_unscheduled_ready_outputs(
         job_dir = job_path.parent
         if has_valid_upload_receipt(job_dir):
             continue
+        try:
+            if json.loads(job_path.read_text(encoding="utf-8")).get("hold_for_manual_review"):
+                continue
+        except Exception:
+            pass
         final_mp4 = OUTPUT_DIR / f"{job_dir.name}_shorts.mp4"
         if final_mp4.exists():
             if not acquire_job_lease(job_dir.name, stage="produce", owner=owner, ttl_seconds=1800):

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T02:01:03.179013+07:00",
+  "updated_at": "2026-12-21T19:00:58.332398+07:00",
   "channel_id": "UCVEH1Fr34ceSw4FY27i656A",
   "channel_title": "Dufkon",
   "daily_slots": [
@@ -10,9 +10,9 @@
   "total_jobs": 120,
   "total_rendered_mp4": 120,
   "total_uploaded_to_youtube": 120,
-  "public_live_count": 55,
-  "future_scheduled_slots": 61,
-  "future_scheduled_buffer_days": 30.5,
+  "public_live_count": 56,
+  "future_scheduled_slots": 60,
+  "future_scheduled_buffer_days": 30.0,
   "unscheduled_orphan_jobs": [],
   "videos": [
     {
@@ -742,7 +742,7 @@
       "privacy_status": "public",
       "publish_at_local": "2026-12-15T02:00:00+07:00",
       "uploaded_at": "2026-11-29T11:20:40.322799+07:00",
-      "views": 146,
+      "views": 147,
       "likes": 0,
       "comments": 0
     },
@@ -759,7 +759,7 @@
       "privacy_status": "public",
       "publish_at_local": "2026-12-15T19:00:00+07:00",
       "uploaded_at": "2026-11-30T11:18:48.022827+07:00",
-      "views": 73,
+      "views": 74,
       "likes": 0,
       "comments": 0
     },
@@ -776,7 +776,7 @@
       "privacy_status": "public",
       "publish_at_local": "2026-12-16T02:00:00+07:00",
       "uploaded_at": "2026-11-30T20:10:29.330521+07:00",
-      "views": 1066,
+      "views": 1069,
       "likes": 18,
       "comments": 0
     },
@@ -810,7 +810,7 @@
       "privacy_status": "public",
       "publish_at_local": "2026-12-17T02:00:00+07:00",
       "uploaded_at": "2026-12-01T23:05:24.754420+07:00",
-      "views": 173,
+      "views": 174,
       "likes": 0,
       "comments": 0
     },
@@ -878,7 +878,7 @@
       "privacy_status": "public",
       "publish_at_local": "2026-12-19T02:00:00+07:00",
       "uploaded_at": "2026-12-04T22:11:48.069385+07:00",
-      "views": 276,
+      "views": 295,
       "likes": 3,
       "comments": 0
     },
@@ -895,7 +895,7 @@
       "privacy_status": "public",
       "publish_at_local": "2026-12-19T19:00:00+07:00",
       "uploaded_at": "2026-12-15T19:50:05.167211+07:00",
-      "views": 168,
+      "views": 169,
       "likes": 0,
       "comments": 0
     },
@@ -912,7 +912,7 @@
       "privacy_status": "public",
       "publish_at_local": null,
       "uploaded_at": "2026-12-19T19:00:11Z",
-      "views": 911,
+      "views": 1033,
       "likes": 8,
       "comments": 0
     },
@@ -929,7 +929,7 @@
       "privacy_status": "public",
       "publish_at_local": "2026-12-20T02:00:00+07:00",
       "uploaded_at": "2026-12-15T19:58:06.475856+07:00",
-      "views": 200,
+      "views": 287,
       "likes": 2,
       "comments": 0
     },
@@ -959,8 +959,8 @@
       "mp4_duration_s": 31.03,
       "video_id": "OUyvLBau64M",
       "youtube_url": "https://www.youtube.com/shorts/OUyvLBau64M",
-      "state": "SCHEDULED_ON_YOUTUBE",
-      "privacy_status": "private",
+      "state": "PUBLIC_LIVE",
+      "privacy_status": "public",
       "publish_at_local": "2026-12-21T19:00:00+07:00",
       "uploaded_at": "2026-12-16T19:01:53.945431+07:00",
       "views": 0,

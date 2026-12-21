@@ -1,10 +1,10 @@
 # BẢNG ĐỐI CHIẾU SẢN XUẤT & LỊCH ĐĂNG YOUTUBE SHORTS (Dufkon)
 
-- **Cập nhật lần cuối:** `2026-12-21T02:01:03.179013+07:00`
+- **Cập nhật lần cuối:** `2026-12-21T19:00:58.332398+07:00`
 - **Kênh YouTube:** `Dufkon` (`UCVEH1Fr34ceSw4FY27i656A`)
 - **Khung giờ đăng cố định:** `02:00, 19:00` hàng ngày (`2 video/ngày`, Múi giờ `+07:00`)
 - **Tổng số Job đã tạo:** `120` | **Đã Render MP4:** `120` | **Đã Upload & Lên lịch:** `120`
-- **Số video đã Công khai (Public):** `55` | **Quỹ dự trữ đã hẹn giờ:** `61 video (30.5 ngày)`
+- **Số video đã Công khai (Public):** `56` | **Quỹ dự trữ đã hẹn giờ:** `60 video (30.0 ngày)`
 - **Số video bỏ sót chưa lên lịch (Orphans):** `0` (Không có - 0% bỏ sót)
 
 | STT | Mã Job (`job_id`) | Video ID | Trạng thái YouTube | Lịch phát sóng (`+07:00`) | Thời lượng / Size | Views / Likes | Tiêu đề |
@@ -51,20 +51,20 @@
 | 40 | `batch_37_what_if_a_sewing_needle_hit_` | [`RPCMWpP3OyE`](https://www.youtube.com/shorts/RPCMWpP3OyE) | **PUBLIC_LIVE** | `2026-12-13T19:00:00+07:00` | 30.87s / 42.21 MB | 865 views / 9 likes | What If A Needle Hit Earth At Light Speed? |
 | 41 | `batch_37_what_if_a_needle_hit_earth_a` | [`yCivqAh4vW8`](https://www.youtube.com/shorts/yCivqAh4vW8) | **PUBLIC_LIVE** | `2026-12-14T02:00:00+07:00` | 33.96s / 37.51 MB | 1021 views / 7 likes | What If a Light-Speed Needle Hit Earth? |
 | 42 | `batch_39_what_if_the_mariana_trench_e` | [`9CSMUKjAigI`](https://www.youtube.com/shorts/9CSMUKjAigI) | **PUBLIC_LIVE** | `2026-12-14T19:00:00+07:00` | 28.51s / 27.3 MB | 1217 views / 6 likes | What If The Mariana Trench Drained Into Earth's Core? |
-| 43 | `hist_01_cleopatra_real_face` | [`ooum-w2AnM0`](https://www.youtube.com/shorts/ooum-w2AnM0) | **PUBLIC_LIVE** | `2026-12-15T02:00:00+07:00` | 29.33s / 34.38 MB | 146 views / 0 likes | What Cleopatra REALLY Looked Like: Coin Proof |
-| 44 | `sci_26_carrington_solar_superflare` | [`r7MfPFG2WKE`](https://www.youtube.com/shorts/r7MfPFG2WKE) | **PUBLIC_LIVE** | `2026-12-15T19:00:00+07:00` | 32.35s / 34.48 MB | 73 views / 0 likes | What If A Carrington Solar Superflare Hit Earth Today? |
-| 45 | `hist_02_tutankhamun_ct_scan` | [`dB3NZ_j1WzE`](https://www.youtube.com/shorts/dB3NZ_j1WzE) | **PUBLIC_LIVE** | `2026-12-16T02:00:00+07:00` | 24.9s / 37.3 MB | 1066 views / 18 likes | King Tut's Face: Golden Mask vs. 2005 CT-Scan |
+| 43 | `hist_01_cleopatra_real_face` | [`ooum-w2AnM0`](https://www.youtube.com/shorts/ooum-w2AnM0) | **PUBLIC_LIVE** | `2026-12-15T02:00:00+07:00` | 29.33s / 34.38 MB | 147 views / 0 likes | What Cleopatra REALLY Looked Like: Coin Proof |
+| 44 | `sci_26_carrington_solar_superflare` | [`r7MfPFG2WKE`](https://www.youtube.com/shorts/r7MfPFG2WKE) | **PUBLIC_LIVE** | `2026-12-15T19:00:00+07:00` | 32.35s / 34.48 MB | 74 views / 0 likes | What If A Carrington Solar Superflare Hit Earth Today? |
+| 45 | `hist_02_tutankhamun_ct_scan` | [`dB3NZ_j1WzE`](https://www.youtube.com/shorts/dB3NZ_j1WzE) | **PUBLIC_LIVE** | `2026-12-16T02:00:00+07:00` | 24.9s / 37.3 MB | 1069 views / 18 likes | King Tut's Face: Golden Mask vs. 2005 CT-Scan |
 | 46 | `sci_27_mars_replaces_moon` | [`R7CwCy92_Hw`](https://www.youtube.com/shorts/R7CwCy92_Hw) | **PUBLIC_LIVE** | `2026-12-16T19:00:00+07:00` | 27.81s / 26.3 MB | 574 views / 3 likes | What If Mars Replaced Our Moon Tonight? |
-| 47 | `hist_03_polychrome_greek_statues` | [`y4VRB10lSJs`](https://www.youtube.com/shorts/y4VRB10lSJs) | **PUBLIC_LIVE** | `2026-12-17T02:00:00+07:00` | 29.83s / 51.72 MB | 173 views / 0 likes | The Lie About White Marble Statues They Taught You |
+| 47 | `hist_03_polychrome_greek_statues` | [`y4VRB10lSJs`](https://www.youtube.com/shorts/y4VRB10lSJs) | **PUBLIC_LIVE** | `2026-12-17T02:00:00+07:00` | 29.83s / 51.72 MB | 174 views / 0 likes | The Lie About White Marble Statues They Taught You |
 | 48 | `sci_28_pure_oxygen_atmosphere` | [`T01Wx0I2tDg`](https://www.youtube.com/shorts/T01Wx0I2tDg) | **PUBLIC_LIVE** | `2026-12-17T19:00:00+07:00` | 32.97s / 49.02 MB | 77 views / 0 likes | What If Earth's Air Turned To 100% Pure Oxygen? |
 | 49 | `hist_04_greek_gods_anthropology` | [`NvOZckvTlN4`](https://www.youtube.com/shorts/NvOZckvTlN4) | **PUBLIC_LIVE** | `2026-12-18T02:00:00+07:00` | 31.44s / 46.16 MB | 49 views / 0 likes | What Ancient Greek Gods REALLY Looked Like |
 | 50 | `sci_29_europa_subsurface_ocean` | [`kObp7NBRBNE`](https://www.youtube.com/shorts/kObp7NBRBNE) | **PUBLIC_LIVE** | `2026-12-18T19:00:00+07:00` | 34.73s / 39.33 MB | 111 views / 0 likes | Diving 100km Into Europa's Hidden Ocean! |
-| 51 | `hist_05_julius_caesar_tusculum` | [`0lOj-74Ug2I`](https://www.youtube.com/shorts/0lOj-74Ug2I) | **PUBLIC_LIVE** | `2026-12-19T02:00:00+07:00` | 34.96s / 38.17 MB | 276 views / 3 likes | Julius Caesar's Real Face Revealed by 44 BC Bust |
-| 52 | `spacelab_a4_moon_compass` | [`n0nUwhpKo5I`](https://www.youtube.com/shorts/n0nUwhpKo5I) | **PUBLIC_LIVE** | `2026-12-19T19:00:00+07:00` | 35.27s / 37.99 MB | 168 views / 0 likes | Would a Compass Work on the Moon? |
-| 53 | `yt_remote_fTXCxZd3Y8U` | [`fTXCxZd3Y8U`](https://www.youtube.com/shorts/fTXCxZd3Y8U) | **PUBLIC_LIVE** | `2026-12-19T19:00:11 (Đăng ngay)` | 33.0s / 0.0 MB | 911 views / 8 likes | The Only Surviving Portrait of Julius Caesar Sculpted While He Was Alive |
-| 54 | `spacelab_b4_mars_blue_sunset` | [`rsT68ol7qPY`](https://www.youtube.com/shorts/rsT68ol7qPY) | **PUBLIC_LIVE** | `2026-12-20T02:00:00+07:00` | 33.28s / 31.22 MB | 200 views / 2 likes | Why Does a Sunset Look Blue on Mars? |
+| 51 | `hist_05_julius_caesar_tusculum` | [`0lOj-74Ug2I`](https://www.youtube.com/shorts/0lOj-74Ug2I) | **PUBLIC_LIVE** | `2026-12-19T02:00:00+07:00` | 34.96s / 38.17 MB | 295 views / 3 likes | Julius Caesar's Real Face Revealed by 44 BC Bust |
+| 52 | `spacelab_a4_moon_compass` | [`n0nUwhpKo5I`](https://www.youtube.com/shorts/n0nUwhpKo5I) | **PUBLIC_LIVE** | `2026-12-19T19:00:00+07:00` | 35.27s / 37.99 MB | 169 views / 0 likes | Would a Compass Work on the Moon? |
+| 53 | `yt_remote_fTXCxZd3Y8U` | [`fTXCxZd3Y8U`](https://www.youtube.com/shorts/fTXCxZd3Y8U) | **PUBLIC_LIVE** | `2026-12-19T19:00:11 (Đăng ngay)` | 33.0s / 0.0 MB | 1033 views / 8 likes | The Only Surviving Portrait of Julius Caesar Sculpted While He Was Alive |
+| 54 | `spacelab_b4_mars_blue_sunset` | [`rsT68ol7qPY`](https://www.youtube.com/shorts/rsT68ol7qPY) | **PUBLIC_LIVE** | `2026-12-20T02:00:00+07:00` | 33.28s / 31.22 MB | 287 views / 2 likes | Why Does a Sunset Look Blue on Mars? |
 | 55 | `sci_30_white_dwarf_surface` | [`VmiJGPfgwoQ`](https://www.youtube.com/shorts/VmiJGPfgwoQ) | **PUBLIC_LIVE** | `2026-12-20T19:00:00+07:00` | 27.95s / 38.51 MB | 216 views / 0 likes | What Happens When Gravity Crushes Atoms Into Degeneracy? |
-| 56 | `spacelab_a6_mars_weight` | [`OUyvLBau64M`](https://www.youtube.com/shorts/OUyvLBau64M) | **SCHEDULED_ON_YOUTUBE** | `2026-12-21T19:00:00+07:00` | 31.03s / 26.65 MB | 0 views / 0 likes | Would Your Weight Change on Mars? |
+| 56 | `spacelab_a6_mars_weight` | [`OUyvLBau64M`](https://www.youtube.com/shorts/OUyvLBau64M) | **PUBLIC_LIVE** | `2026-12-21T19:00:00+07:00` | 31.03s / 26.65 MB | 0 views / 0 likes | Would Your Weight Change on Mars? |
 | 57 | `hist_07_nefertiti_berlin_bust` | [`RHKgMsS6Rd0`](https://www.youtube.com/shorts/RHKgMsS6Rd0) | **SCHEDULED_ON_YOUTUBE** | `2026-12-22T02:00:00+07:00` | 38.07s / 37.24 MB | 0 views / 0 likes | The Real Face of Nefertiti Revealed By CT Scan |
 | 58 | `spacelab_81_would_a_candle_burn_inside_a` | [`0SPP8H90AiA`](https://www.youtube.com/shorts/0SPP8H90AiA) | **SCHEDULED_ON_YOUTUBE** | `2026-12-22T19:00:00+07:00` | 38.56s / 47.92 MB | 0 views / 0 likes | Would a Candle Burn Inside a Space Station? |
 | 59 | `hist_08_alexander_the_great_real` | [`VuD3rvWD4Ak`](https://www.youtube.com/shorts/VuD3rvWD4Ak) | **SCHEDULED_ON_YOUTUBE** | `2026-12-23T02:00:00+07:00` | 36.47s / 40.75 MB | 0 views / 0 likes | Alexander The Great's Real Face: Heterochromia & Battle Scars |

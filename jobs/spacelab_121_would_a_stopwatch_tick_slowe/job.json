@@ -1,0 +1,103 @@
+{
+  "id": "spacelab_121_would_a_stopwatch_tick_slowe",
+  "niche": "dufkon_space_lab",
+  "language": "en",
+  "category_id": "28",
+  "contains_synthetic_media": true,
+  "voice": "en-US-AndrewMultilingualNeural",
+  "voices": {
+    "host": "en-US-AndrewMultilingualNeural",
+    "guest": "en-US-AvaMultilingualNeural"
+  },
+  "voice_rate": "+6%",
+  "character_setting_bible": "Cinematic laboratory science aesthetic, dramatic side rim lighting, high-contrast cool blue and warm amber color palette, photorealistic 8k render, no text, no watermark",
+  "title": "Would a Stopwatch Tick Slower on Saturn's Titan?",
+  "description": "Does a mechanical stopwatch tick slower in the freezing methane atmosphere of Saturn's moon Titan, or does gravity win? Find out what happens to time dilation in the outer solar system! Don't forget to subscribe for the next Space Lab experiment. (AI-assisted scientific simulation where noted) #Shorts #DufkonSpaceLab #Physics #Space",
+  "tags": [
+    "Titan stopwatch",
+    "Saturn moon Titan",
+    "time dilation physics",
+    "Space Lab",
+    "relativity on Titan",
+    "methane lakes Titan",
+    "NASA Huygens probe"
+  ],
+  "story_mode": "type_a_predict",
+  "prop_object": "mechanical stopwatch",
+  "next_episode_hook": "Testing if a compass needle spins backwards inside Neptune's diamond rain storms.",
+  "scenes": [
+    {
+      "index": 1,
+      "speaker": "host",
+      "clip_file": "clips/scene_01.mp4",
+      "narration": "Would a mechanical stopwatch tick slower on Saturn's moon Titan, or does it run completely normal?",
+      "flow_prompt": "Ultra-detailed close-up of a vintage mechanical pocket watch resting on frosty alien soil, liquid methane droplets splashing gently, dramatic rim lighting, no text, no watermark",
+      "stock_query": "Titan Saturn moon landscape",
+      "source_citation": "General Relativity gravitational time dilation equations",
+      "is_simulation": false,
+      "on_screen_text": "Titan Surface: -290°F",
+      "mute_bgm": false,
+      "transition": "auto",
+      "show_presenter": false
+    },
+    {
+      "index": 2,
+      "speaker": "guest",
+      "clip_file": "clips/scene_02.mp4",
+      "narration": "Earth testing shows steady gear tension, but Titan brings one point four times Earth's atmospheric pressure at minus two hundred ninety degrees Fahrenheit.",
+      "flow_prompt": "Cross section diagram of mechanical watch gears shrinking in extreme sub-zero temperatures with frost crystals forming on brass springs, no text, no watermark",
+      "stock_query": "cryogenic freeze test gears",
+      "source_citation": "NASA Huygens probe atmospheric entry data",
+      "is_simulation": true,
+      "on_screen_text": "1.4 atm pressure",
+      "mute_bgm": false,
+      "transition": "smoothleft",
+      "show_presenter": false
+    },
+    {
+      "index": 3,
+      "speaker": "host",
+      "clip_file": "clips/scene_03.mp4",
+      "narration": "Look at this high-speed gauge reading the balance wheel frequency right after simulated atmospheric touchdown.",
+      "flow_prompt": "Macro shot of a mechanical watch balance wheel oscillating rapidly inside a pressurized hyperbaric chamber filled with cryogenic nitrogen vapor, no text, no watermark",
+      "stock_query": "watch balance wheel macro",
+      "source_citation": "Horological thermal expansion coefficients",
+      "is_simulation": false,
+      "on_screen_text": "Tick rate: -0.04%",
+      "mute_bgm": false,
+      "transition": "zoomin",
+      "show_presenter": false
+    },
+    {
+      "index": 4,
+      "speaker": "guest",
+      "clip_file": "clips/scene_04.mp4",
+      "narration": "Metal contraction stiffens the hairspring by zero point zero four percent, causing the watch to actually gain time despite the weaker gravity.",
+      "flow_prompt": "Cinematic 3D render of Saturn looming large in the starry sky above an orange hazy smog atmosphere and dark hydrocarbon seas, no text, no watermark",
+      "stock_query": "Saturn view from Titan",
+      "source_citation": "Cassini-Huygens mission parameters",
+      "is_simulation": true,
+      "on_screen_text": "Gravity: 0.14g",
+      "mute_bgm": false,
+      "transition": "dissolve",
+      "show_presenter": false
+    },
+    {
+      "index": 5,
+      "speaker": "host",
+      "clip_file": "clips/scene_05.mp4",
+      "narration": "Cold metal physics beats gravity every time. Subscribe now to see if a compass needle works on Neptune next!",
+      "flow_prompt": "Glowing futuristic Space Lab holographic countdown timer fading out against a deep space nebula background, no text, no watermark",
+      "stock_query": "futuristic countdown clock",
+      "source_citation": "Dufkon Space Lab experimental protocol",
+      "is_simulation": false,
+      "on_screen_text": "Next: Neptune Compass",
+      "mute_bgm": false,
+      "transition": "circleopen",
+      "show_presenter": false
+    }
+  ],
+  "presenter_layout": "fullscreen",
+  "resolved_presenter_layout": "fullscreen",
+  "presenter_pair": "none"
+}

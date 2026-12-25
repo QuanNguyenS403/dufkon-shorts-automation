@@ -1,0 +1,103 @@
+{
+  "id": "spacelab_117_would_an_alcohol_thermometer",
+  "niche": "dufkon_space_lab",
+  "language": "en",
+  "category_id": "28",
+  "contains_synthetic_media": true,
+  "voice": "en-US-AndrewMultilingualNeural",
+  "voices": {
+    "host": "en-US-AndrewMultilingualNeural",
+    "guest": "en-US-AvaMultilingualNeural"
+  },
+  "voice_rate": "+6%",
+  "character_setting_bible": "Cinematic laboratory aesthetic with dark obsidian surfaces, glowing blue laser grid lines, high-contrast rim lighting, and photorealistic physical instruments.",
+  "title": "Would an Alcohol Thermometer Freeze on Mars?",
+  "description": "If you left a standard red alcohol thermometer outside on the Martian surface, would it shatter or survive? Find out in our latest orbital test! (AI-assisted scientific simulation where noted) #Shorts #DufkonSpaceLab #Mars",
+  "tags": [
+    "Mars thermometer",
+    "alcohol thermometer",
+    "Martian temperature",
+    "space science",
+    "physics experiment",
+    "NASA Mars",
+    "Dufkon Space Lab"
+  ],
+  "story_mode": "type_a_predict",
+  "prop_object": "",
+  "next_episode_hook": "",
+  "scenes": [
+    {
+      "index": 1,
+      "speaker": "host",
+      "clip_file": "clips/scene_01.mp4",
+      "narration": "If you drop a standard red alcohol thermometer onto the Martian surface, does it freeze solid or keep working?",
+      "flow_prompt": "Close-up macro shot of a classic red glass alcohol thermometer resting on dusty red Martian regolith under a thin pale sky, ultra-detailed textures, cinematic studio rim lighting, no text, no watermark",
+      "stock_query": "Mars surface landscape",
+      "source_citation": "NASA Mars Exploration Program Atmospheric Data",
+      "is_simulation": false,
+      "on_screen_text": "Mars Surface Test",
+      "mute_bgm": false,
+      "transition": "auto",
+      "show_presenter": false
+    },
+    {
+      "index": 2,
+      "speaker": "guest",
+      "clip_file": "clips/scene_02.mp4",
+      "narration": "On Earth, red alcohol thermometers measure down to minus one hundred fifteen degrees Fahrenheit easily.",
+      "flow_prompt": "Laboratory glass thermometer immersed in a freezing cryogenic chamber vapor condensation swirling around the glass tube, photorealistic macro physics, no text, no watermark",
+      "stock_query": "cryogenic liquid nitrogen laboratory",
+      "source_citation": "Standard NIST Temperature Calibration Specifications",
+      "is_simulation": false,
+      "on_screen_text": "-115°F Limit",
+      "mute_bgm": false,
+      "transition": "dissolve",
+      "show_presenter": false
+    },
+    {
+      "index": 3,
+      "speaker": "host",
+      "clip_file": "clips/scene_03.mp4",
+      "narration": "Look at the Curiosity rover environmental gauge plunging past minus one hundred degrees right now!",
+      "flow_prompt": "Digital telemetry dashboard screen mounted on a robotic rover arm displaying plunging temperature graphs in real time, glowing amber and blue UI elements, cinematic lighting, no text, no watermark",
+      "stock_query": "NASA rover telemetry screen",
+      "source_citation": "Curiosity Rover REMS Instrument Data",
+      "is_simulation": true,
+      "on_screen_text": "-100°F Drop",
+      "mute_bgm": false,
+      "transition": "zoomin",
+      "show_presenter": false
+    },
+    {
+      "index": 4,
+      "speaker": "guest",
+      "clip_file": "clips/scene_04.mp4",
+      "narration": "Ethanol freezes at minus one hundred seventy-three Fahrenheit, so the liquid actually stays fluid during typical Martian nights.",
+      "flow_prompt": "Molecular cross-section diagram showing ethanol liquid molecules slowing down and forming a crystal lattice under extreme cold, highly detailed 3D scientific render, no text, no watermark",
+      "stock_query": "molecular structure ice crystal",
+      "source_citation": "CRC Handbook of Chemistry and Physics",
+      "is_simulation": true,
+      "on_screen_text": "-173°F Freezing Point",
+      "mute_bgm": false,
+      "transition": "dissolve",
+      "show_presenter": false
+    },
+    {
+      "index": 5,
+      "speaker": "host",
+      "clip_file": "clips/scene_05.mp4",
+      "narration": "It survives! Up next, we test if a steel wrench shatters when dropped in liquid nitrogen.",
+      "flow_prompt": "A stainless steel wrench glowing with frost resting on a dark reflective laboratory workbench, dramatic side lighting, photorealistic macro shot, no text, no watermark",
+      "stock_query": "frozen metal wrench laboratory",
+      "source_citation": "Material Science Ductile-Brittle Transition Theory",
+      "is_simulation": false,
+      "on_screen_text": "Result: Survives",
+      "mute_bgm": false,
+      "transition": "circleopen",
+      "show_presenter": false
+    }
+  ],
+  "presenter_layout": "fullscreen",
+  "resolved_presenter_layout": "fullscreen",
+  "presenter_pair": "none"
+}

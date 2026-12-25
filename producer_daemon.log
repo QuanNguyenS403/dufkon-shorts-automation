@@ -865,3 +865,78 @@
 [2026-12-25 14:00:08] ✨ Buffer is fully stocked (50 >= 28 slots / 14 days). Syncing ledger...
 [2026-12-25 14:46:04] 📊 [STATUS] Current Buffer: 50/28 scheduled Shorts (2 slots/day: 02:00, 19:00 | Latest: 2027-01-19T02:00:00+07:00).
 [2026-12-25 14:46:04] ✨ Buffer is fully stocked (50 >= 28 slots / 14 days). Syncing ledger...
+[2026-12-25 17:06:39] 📊 [STATUS] Current Buffer: 50/28 scheduled Shorts (2 slots/day: 02:00, 19:00 | Latest: 2027-01-19T02:00:00+07:00).
+[2026-12-25 17:06:39] ✨ Buffer is fully stocked (50 >= 28 slots / 14 days). Syncing ledger...
+[2026-12-25 19:35:52] 📊 [STATUS] Current Buffer: 49/28 scheduled Shorts (2 slots/day: 02:00, 19:00 | Latest: 2027-01-19T02:00:00+07:00).
+[2026-12-25 19:35:52] ✨ Buffer is fully stocked (49 >= 28 slots / 14 days). Syncing ledger...
+[2026-12-25 19:41:08] 📊 [STATUS] Current Buffer: 49/28 scheduled Shorts (2 slots/day: 02:00, 19:00 | Latest: 2027-01-19T02:00:00+07:00).
+[2026-12-25 19:41:08] ✨ Buffer is fully stocked (49 >= 28 slots / 14 days). Syncing ledger...
+[2026-12-25 20:00:10] 📊 [STATUS] Current Buffer: 49/28 scheduled Shorts (2 slots/day: 02:00, 19:00 | Latest: 2027-01-19T02:00:00+07:00).
+[2026-12-25 20:00:10] ✨ Buffer is fully stocked (49 >= 28 slots / 14 days). Syncing ledger...
+[2026-12-25 22:22:55] 📊 [STATUS] Current Buffer: 49/28 scheduled Shorts (2 slots/day: 02:00, 19:00 | Latest: 2027-01-19T02:00:00+07:00).
+[2026-12-25 22:22:55] ✨ Buffer is fully stocked (49 >= 28 slots / 14 days). Syncing ledger...
+[2026-12-25 23:11:54] 📊 [STATUS] Current Buffer: 49 scheduled Shorts | Target Date: 2027-01-31 | Unbooked slots through 2027-01-31: 25 (Latest: 2027-01-19T02:00:00+07:00).
+[2026-12-25 23:11:54] 🚀 Producing & immediately scheduling 25 Short(s) in this cycle (niche_mode=dufkon_space_lab, deficit=25)...
+[2026-12-25 23:15:05] ❌ Error producing spacelab_113_would_an_alcohol_thermometer: Failed to acquire visual media for scene 2 (clips/scene_02.mp4)
+[2026-12-25 23:15:55] ❌ Error producing spacelab_113_would_an_alcohol_thermometer: Failed to acquire visual media for scene 2 (clips/scene_02.mp4)
+[2026-12-25 23:23:17] 🔒 [Sweep Lease Busy] Skipping spacelab_113_would_an_alcohol_thermometer: active lease held by another worker.
+[2026-12-25 23:23:21] 📊 [STATUS] Current Buffer: 49 scheduled Shorts | Target Date: 2027-01-31 | Unbooked slots through 2027-01-31: 25 (Latest: 2027-01-19T02:00:00+07:00).
+[2026-12-25 23:23:21] 🚀 Producing & immediately scheduling 25 Short(s) in this cycle (niche_mode=dufkon_space_lab, deficit=25)...
+[2026-12-25 23:23:21] 🔒 [Lease Busy] Skipping spacelab_113_would_an_alcohol_thermometer: active lease held by another worker.
+[2026-12-25 23:23:21] 🔒 [Lease Busy] Skipping spacelab_113_would_an_alcohol_thermometer: active lease held by another worker.
+[2026-12-25 23:23:21] 🔒 [Lease Busy] Skipping spacelab_113_would_an_alcohol_thermometer: active lease held by another worker.
+[2026-12-25 23:23:21] 🔒 [Lease Busy] Skipping spacelab_113_would_an_alcohol_thermometer: active lease held by another worker.
+[2026-12-25 23:23:21] 🔒 [Lease Busy] Skipping spacelab_113_would_an_alcohol_thermometer: active lease held by another worker.
+[2026-12-25 23:23:22] 🔒 [Lease Busy] Skipping spacelab_113_would_an_alcohol_thermometer: active lease held by another worker.
+[2026-12-25 23:23:22] 🔒 [Lease Busy] Skipping spacelab_113_would_an_alcohol_thermometer: active lease held by another worker.
+[2026-12-25 23:23:22] 🔒 [Lease Busy] Skipping spacelab_113_would_an_alcohol_thermometer: active lease held by another worker.
+[2026-12-25 23:23:22] 🔒 [Lease Busy] Skipping spacelab_113_would_an_alcohol_thermometer: active lease held by another worker.
+[2026-12-25 23:23:22] 🔒 [Lease Busy] Skipping spacelab_113_would_an_alcohol_thermometer: active lease held by another worker.
+[2026-12-25 23:23:22] 🔒 [Lease Busy] Skipping spacelab_113_would_an_alcohol_thermometer: active lease held by another worker.
+[2026-12-25 23:23:22] 🔒 [Lease Busy] Skipping spacelab_113_would_an_alcohol_thermometer: active lease held by another worker.
+[2026-12-25 23:23:22] 🔒 [Lease Busy] Skipping spacelab_113_would_an_alcohol_thermometer: active lease held by another worker.
+[2026-12-25 23:23:22] 🔒 [Lease Busy] Skipping spacelab_113_would_an_alcohol_thermometer: active lease held by another worker.
+[2026-12-25 23:23:22] 🔒 [Lease Busy] Skipping spacelab_113_would_an_alcohol_thermometer: active lease held by another worker.
+[2026-12-25 23:23:22] 🔒 [Lease Busy] Skipping spacelab_113_would_an_alcohol_thermometer: active lease held by another worker.
+[2026-12-25 23:23:22] 🔒 [Lease Busy] Skipping spacelab_113_would_an_alcohol_thermometer: active lease held by another worker.
+[2026-12-25 23:23:22] 🔒 [Lease Busy] Skipping spacelab_113_would_an_alcohol_thermometer: active lease held by another worker.
+[2026-12-25 23:23:22] 🔒 [Lease Busy] Skipping spacelab_113_would_an_alcohol_thermometer: active lease held by another worker.
+[2026-12-25 23:23:22] 🔒 [Lease Busy] Skipping spacelab_113_would_an_alcohol_thermometer: active lease held by another worker.
+[2026-12-25 23:23:22] 🔒 [Lease Busy] Skipping spacelab_113_would_an_alcohol_thermometer: active lease held by another worker.
+[2026-12-25 23:23:22] 🔒 [Lease Busy] Skipping spacelab_113_would_an_alcohol_thermometer: active lease held by another worker.
+[2026-12-25 23:23:22] 🔒 [Lease Busy] Skipping spacelab_113_would_an_alcohol_thermometer: active lease held by another worker.
+[2026-12-25 23:23:22] 🔒 [Lease Busy] Skipping spacelab_113_would_an_alcohol_thermometer: active lease held by another worker.
+[2026-12-25 23:23:23] 🔒 [Lease Busy] Skipping spacelab_113_would_an_alcohol_thermometer: active lease held by another worker.
+[2026-12-25 23:26:20] 📊 [STATUS] Current Buffer: 50 scheduled Shorts | Target Date: 2027-01-31 | Unbooked slots through 2027-01-31: 24 (Latest: 2027-01-19T19:00:00+07:00).
+[2026-12-25 23:26:20] 🚀 Producing & immediately scheduling 24 Short(s) in this cycle (niche_mode=dufkon_space_lab, deficit=24)...
+[2026-12-25 23:35:30] 📊 [STATUS] Current Buffer: 50 scheduled Shorts | Target Date: 2027-01-31 | Unbooked slots through 2027-01-31: 24 (Latest: 2027-01-19T19:00:00+07:00).
+[2026-12-25 23:35:30] 🚀 Producing & immediately scheduling 24 Short(s) in this cycle (niche_mode=dufkon_space_lab, deficit=24)...
+[2026-12-25 23:44:52] ✅ Scheduled spacelab_114_would_a_flashlight_beam_bend (dufkon_space_lab) -> Video ID: caJsPg4Z8HA
+[2026-12-25 23:44:52] ⏳ Cooling down for 120s per YouTube API rate limit...
+[2026-12-25 23:53:57] ✅ Scheduled spacelab_115_would_a_mercury_thermometer_ (dufkon_space_lab) -> Video ID: m1CMDwHbJvg
+[2026-12-25 23:53:57] ⏳ Cooling down for 120s per YouTube API rate limit...
+[2026-12-26 00:02:51] ✅ Scheduled spacelab_116_would_a_thermometer_shatter_ (dufkon_space_lab) -> Video ID: sRLv8TMH_Bs
+[2026-12-26 00:02:51] ⏳ Cooling down for 120s per YouTube API rate limit...
+[2026-12-26 00:10:22] 📊 [STATUS] Current Buffer: 53/28 scheduled Shorts (2 slots/day: 02:00, 19:00 | Latest: 2027-01-21T02:00:00+07:00).
+[2026-12-26 00:10:22] ✨ Buffer is fully stocked (53 >= 28 slots / 14 days). Syncing ledger...
+[2026-12-26 00:13:26] ✅ Scheduled spacelab_117_would_an_alcohol_thermometer (dufkon_space_lab) -> Video ID: s1eJrJ3aUGQ
+[2026-12-26 00:13:26] ⏳ Cooling down for 120s per YouTube API rate limit...
+[2026-12-26 00:31:53] ✅ Scheduled spacelab_118_would_a_helium_balloon_sink_ (dufkon_space_lab) -> Video ID: FPZT6jnoVUQ
+[2026-12-26 00:31:53] ⏳ Cooling down for 120s per YouTube API rate limit...
+[2026-12-26 00:46:08] ✅ Scheduled spacelab_119_would_a_helium_balloon_float (dufkon_space_lab) -> Video ID: rDKZhyE7OnA
+[2026-12-26 00:46:08] ⏳ Cooling down for 120s per YouTube API rate limit...
+[2026-12-26 00:58:37] ✅ Scheduled spacelab_120_would_a_helium_balloon_float (dufkon_space_lab) -> Video ID: nsgJ4EbuED8
+[2026-12-26 00:58:37] ⏳ Cooling down for 120s per YouTube API rate limit...
+[2026-12-26 01:04:28] ❌ Error producing spacelab_121_would_a_stopwatch_tick_slowe: Command '['ffmpeg', '-y', '-loop', '1', '-framerate', '30', '-i', 'D:\\Youtube\\jobs\\spacelab_121_would_a_stopwatch_tick_slowe\\clips\\scene_03.jpg', '-t', '6.817', '-vf', "split=2[bg][fg];[bg]scale=1080:1920:force_original_aspect_ratio=increase:flags=lanczos,crop=1080:1920,gblur=sigma=28,eq=brightness=-0.18:saturation=0.80[bg_out];[fg]scale=900:1080:force_original_aspect_ratio=decrease:flags=lanczos+accurate_rnd+full_chroma_int,eq=contrast=1.05:saturation=1.08:brightness=0.01,cas=0.45,setsar=1[fg_out];[bg_out][fg_out]overlay=x=(W-w)/2:y=220+(1080-h)/2,fps=30,setsar=1,setdar=9/16,format=yuv420p,drawtext=fontfile='C\\:/Windows/Fonts/arialbd.ttf':text='Tick rate\\: -0.04\\%':x=(w-text_w)/2:y=176:fontsize=32:fontcolor=0x00E5FF:box=1:boxcolor=0x0F172A@0.82:boxborderw=12,setsar=1,setdar=9/16,format=yuv420p", '-an', '-r', '30', '-c:v', 'libx264', '-preset', 'medium', '-crf', '15', '-pix_fmt', 'yuv420p', '-threads', '2', 'D:\\Youtube\\jobs\\spacelab_121_would_a_stopwatch_tick_slowe\\build\\norm_scene_03.mp4']' returned non-zero exit status 4294967274.
+[2026-12-26 01:13:16] ✅ Scheduled spacelab_121_would_a_helium_balloon_float (dufkon_space_lab) -> Video ID: 6srMHjh84Zk
+[2026-12-26 01:13:16] ⏳ Cooling down for 120s per YouTube API rate limit...
+[2026-12-26 01:26:21] ✅ Scheduled spacelab_122_would_a_thermometer_shatter_ (dufkon_space_lab) -> Video ID: pVqwGOZIkvk
+[2026-12-26 01:26:21] ⏳ Cooling down for 120s per YouTube API rate limit...
+[2026-12-26 01:31:31] ❌ Error producing spacelab_123_would_a_flashlight_beam_scat: Command '['ffmpeg', '-y', '-i', 'D:\\Youtube\\jobs\\spacelab_123_would_a_flashlight_beam_scat\\clips\\scene_03.mp4', '-t', '10.188', '-vf', "split=2[bg][fg];[bg]scale=1080:1920:force_original_aspect_ratio=increase:flags=lanczos,crop=1080:1920,gblur=sigma=28,eq=brightness=-0.18:saturation=0.80[bg_out];[fg]scale=900:1080:force_original_aspect_ratio=decrease:flags=lanczos+accurate_rnd+full_chroma_int,eq=contrast=1.05:saturation=1.08:brightness=0.01,cas=0.45,setsar=1[fg_out];[bg_out][fg_out]overlay=x=(W-w)/2:y=220+(1080-h)/2,fps=30,setsar=1,setdar=9/16,format=yuv420p,drawbox=x=54:y=124:w=196:h=46:color=0x0F172A@0.82:t=fill,drawbox=x=54:y=124:w=6:h=46:color=0xF59E0B@0.95:t=fill,drawtext=fontfile='C\\:/Windows/Fonts/arialbd.ttf':text='SIMULATION':x=72:y=136:fontsize=24:fontcolor=0xF8FAFC,drawtext=fontfile='C\\:/Windows/Fonts/arialbd.ttf':text='87\\% Transmission':x=(w-text_w)/2:y=176:fontsize=32:fontcolor=0x00E5FF:box=1:boxcolor=0x0F172A@0.82:boxborderw=12,setsar=1,setdar=9/16,format=yuv420p", '-an', '-r', '30', '-c:v', 'libx264', '-preset', 'medium', '-crf', '15', '-pix_fmt', 'yuv420p', '-threads', '2', 'D:\\Youtube\\jobs\\spacelab_123_would_a_flashlight_beam_scat\\build\\norm_scene_03.mp4']' returned non-zero exit status 4294967274.
+[2026-12-26 01:41:05] ⏸️ [YouTube Daily Limit] Deferring spacelab_123_would_a_mercury_thermometer_ (rendered video kept pending) and stopping uploads for today: YouTube daily upload/quota limit reached (HTTP 400): <HttpError 400 when requesting None returned "The user has exceeded the number of videos they may upload.". Details: "[{'message': 'The user has exceeded the number of videos they may upload.', 'domain': 'youtube.video', 'reason': 'uploadLimitExceeded'}]">
+[2026-12-26 01:42:14] 📊 [STATUS] Current Buffer: 59 scheduled Shorts | Target Date: 2027-01-31 | Unbooked slots through 2027-01-31: 15 (Latest: 2027-01-24T02:00:00+07:00).
+[2026-12-26 01:42:14] 📦 [Render-Only] 1 unscheduled MP4(s) already ready on disk; remaining to pre-render: 14.
+[2026-12-26 01:42:14] 🚀 Pre-rendering (QC only, no upload) 14 Short(s) in this cycle (niche_mode=dufkon_space_lab, deficit=14)...
+[2026-12-26 01:48:30] ✅ Pre-rendered & QC-verified spacelab_121_would_a_stopwatch_tick_slowe (dufkon_space_lab)
+[2026-12-26 01:57:38] ✅ Pre-rendered & QC-verified spacelab_123_would_a_flashlight_beam_scat (dufkon_space_lab)
+[2026-12-26 02:03:24] ⏸️ [YouTube Daily Limit Cooldown] Skipping uploads until 2026-12-26T07:41:05.861871+07:00.

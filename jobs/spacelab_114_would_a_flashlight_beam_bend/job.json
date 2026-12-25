@@ -1,0 +1,103 @@
+{
+  "id": "spacelab_114_would_a_flashlight_beam_bend",
+  "niche": "dufkon_space_lab",
+  "language": "en",
+  "category_id": "28",
+  "contains_synthetic_media": true,
+  "voice": "en-US-AndrewMultilingualNeural",
+  "voices": {
+    "host": "en-US-AndrewMultilingualNeural",
+    "guest": "en-US-AvaMultilingualNeural"
+  },
+  "voice_rate": "+6%",
+  "character_setting_bible": "Cinematic laboratory in deep space orbit, cold blue and warm amber rim lighting, ultra-detailed physical instruments, high contrast, photorealistic",
+  "title": "Would a Flashlight Beam Bend on Mercury?",
+  "description": "Does Mercury's extreme gravity and solar radiation bend a flashlight beam, or does light travel completely straight? Watch to find out and join us next time as we test orbital kinetic impact speeds! (AI-assisted scientific simulation where noted) #Shorts #DufkonSpaceLab #SpaceScience",
+  "tags": [
+    "Mercury planet",
+    "flashlight beam",
+    "light bending",
+    "gravitational lensing",
+    "space science",
+    "astrophysics",
+    "NASA physics"
+  ],
+  "story_mode": "type_a_predict",
+  "prop_object": "flashlight",
+  "next_episode_hook": "Testing orbital kinetic impact speeds at 15,000 mph!",
+  "scenes": [
+    {
+      "index": 1,
+      "speaker": "host",
+      "clip_file": "clips/scene_01.mp4",
+      "narration": "If you turn on a flashlight on Mercury, does the beam bend from gravity, or shoot straight?",
+      "flow_prompt": "Cinematic closeup of a heavy-duty tactical flashlight emitting a bright laser beam across a stark cratered landscape, extreme sunlight, no text, no watermark",
+      "stock_query": "Mercury planet surface NASA",
+      "source_citation": "General Relativity / Einstein Field Equations",
+      "is_simulation": false,
+      "on_screen_text": "Straight or Bent?",
+      "mute_bgm": false,
+      "transition": "auto",
+      "show_presenter": false
+    },
+    {
+      "index": 2,
+      "speaker": "guest",
+      "clip_file": "clips/scene_02.mp4",
+      "narration": "On Earth, gravity deflection is virtually zero. But Mercury has extreme solar proximity and mass curvature.",
+      "flow_prompt": "Scientific data visualization of light rays curving slightly near a dense planetary mass, highly detailed 3D vector graphics, no text, no watermark",
+      "stock_query": "gravitational lensing simulation",
+      "source_citation": "MESSENGER spacecraft gravitational measurements",
+      "is_simulation": true,
+      "on_screen_text": "Mass Curvature",
+      "mute_bgm": false,
+      "transition": "dissolve",
+      "show_presenter": false
+    },
+    {
+      "index": 3,
+      "speaker": "host",
+      "clip_file": "clips/scene_03.mp4",
+      "narration": "Look at this trajectory sensor gauge recording zero deflection angle across a hundred meters!",
+      "flow_prompt": "Futuristic digital gauge measuring photon trajectory with zero deviation, glowing blue LEDs, high-contrast rim lighting, no text, no watermark",
+      "stock_query": "scientific laser gauge",
+      "source_citation": "NASA orbital telemetry standards",
+      "is_simulation": false,
+      "on_screen_text": "0.0001 Arcseconds",
+      "mute_bgm": false,
+      "transition": "zoomin",
+      "show_presenter": false
+    },
+    {
+      "index": 4,
+      "speaker": "guest",
+      "clip_file": "clips/scene_04.mp4",
+      "narration": "Because light travels at roughly 670 million miles per hour, Mercury's 0.38g gravity bends the beam by just 0.00001 arcseconds.",
+      "flow_prompt": "Detailed cross section diagram of planet Mercury showing extreme photon path deflection scale, scientific HUD overlay, no text, no watermark",
+      "stock_query": "planet mercury interior diagram",
+      "source_citation": "General Relativity deflection formula delta = 4GM / c^2 r",
+      "is_simulation": true,
+      "on_screen_text": "670 Million MPH",
+      "mute_bgm": false,
+      "transition": "smoothleft",
+      "show_presenter": false
+    },
+    {
+      "index": 5,
+      "speaker": "host",
+      "clip_file": "clips/scene_05.mp4",
+      "narration": "It bends, but imperceptibly! Subscribe for more Space Lab tests.",
+      "flow_prompt": "Wide cinematic shot of the Sun shining intensely on the rocky horizon of Mercury, solar flares in background, no text, no watermark",
+      "stock_query": "sun over mercury horizon",
+      "source_citation": "NASA planetary physics archive",
+      "is_simulation": false,
+      "on_screen_text": "Imperceptible Bend",
+      "mute_bgm": false,
+      "transition": "dissolve",
+      "show_presenter": false
+    }
+  ],
+  "presenter_layout": "fullscreen",
+  "resolved_presenter_layout": "fullscreen",
+  "presenter_pair": "none"
+}

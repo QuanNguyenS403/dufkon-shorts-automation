@@ -1,0 +1,103 @@
+{
+  "id": "spacelab_116_would_a_thermometer_shatter_",
+  "niche": "dufkon_space_lab",
+  "language": "en",
+  "category_id": "28",
+  "contains_synthetic_media": true,
+  "voice": "en-US-AndrewMultilingualNeural",
+  "voices": {
+    "host": "en-US-AndrewMultilingualNeural",
+    "guest": "en-US-AvaMultilingualNeural"
+  },
+  "voice_rate": "+6%",
+  "character_setting_bible": "Cinematic laboratory science lab aesthetic, high-contrast cool rim lighting, deep blues and electric cyans, hyper-realistic 8k render, no text, no watermark",
+  "title": "Would a Thermometer Shatter on Uranus?",
+  "description": "If you drop a standard glass thermometer into the freezing atmosphere of Uranus, does it instantly shatter from extreme cold or melt under immense pressure? Drop your prediction in the comments and watch till the end for the surprising NASA data. (AI-assisted scientific simulation where noted) #Shorts #DufkonSpaceLab #Uranus #SpaceScience",
+  "tags": [
+    "Uranus atmosphere",
+    "Space Lab",
+    "thermometer test",
+    "planet temperatures",
+    "NASA science",
+    "extreme planets",
+    "physics experiment"
+  ],
+  "story_mode": "type_a_predict",
+  "prop_object": "",
+  "next_episode_hook": "",
+  "scenes": [
+    {
+      "index": 1,
+      "speaker": "host",
+      "clip_file": "clips/scene_01.mp4",
+      "narration": "Would a standard mercury thermometer shatter instantly in the atmosphere of Uranus, or survive the plunge?",
+      "flow_prompt": "A glass laboratory thermometer floating in deep space against the pale cyan disc of Uranus, cinematic rim lighting, photorealistic, 8k, no text, no watermark",
+      "stock_query": "Uranus planet space view",
+      "source_citation": "NASA Planetary Fact Sheet - Uranus",
+      "is_simulation": false,
+      "on_screen_text": "Shatter or Survive?",
+      "mute_bgm": false,
+      "transition": "auto",
+      "show_presenter": false
+    },
+    {
+      "index": 2,
+      "speaker": "guest",
+      "clip_file": "clips/scene_02.mp4",
+      "narration": "On Earth, freezing water hits thirty two degrees Fahrenheit. But Uranus drops to a brutal minus three hundred seventy one degrees.",
+      "flow_prompt": "Digital temperature gauge dropping rapidly into cryogenic negative values, frost crystals forming on metal sensors, macro shot, no text, no watermark",
+      "stock_query": "freezing temperature gauge frost",
+      "source_citation": "Voyager 2 atmospheric thermal profile",
+      "is_simulation": false,
+      "on_screen_text": "-371°F (-224°C)",
+      "mute_bgm": false,
+      "transition": "dissolve",
+      "show_presenter": false
+    },
+    {
+      "index": 3,
+      "speaker": "host",
+      "clip_file": "clips/scene_03.mp4",
+      "narration": "Before the glass even freezes solid, atmospheric pressure crushes the probe past three hundred pounds per square inch.",
+      "flow_prompt": "A metal testing chamber under intense hydraulic pressure with glowing stress fractures, realistic CGI, no text, no watermark",
+      "stock_query": "high pressure metal stress test",
+      "source_citation": "Hydrostatic pressure models of ice giant planets",
+      "is_simulation": true,
+      "on_screen_text": "300+ PSI pressure",
+      "mute_bgm": false,
+      "transition": "zoomin",
+      "show_presenter": false
+    },
+    {
+      "index": 4,
+      "speaker": "guest",
+      "clip_file": "clips/scene_04.mp4",
+      "narration": "Mercury freezes at minus thirty eight degrees Fahrenheit, so the liquid solidifies instantly, bursting the glass casing from the inside out.",
+      "flow_prompt": "Extreme close up of mercury freezing and expanding inside a shattered glass capillary tube, ultra slow motion, no text, no watermark",
+      "stock_query": "mercury thermometer breaking freeze",
+      "source_citation": "Thermodynamic phase change properties of mercury",
+      "is_simulation": true,
+      "on_screen_text": "Mercury Freezes at -38°F",
+      "mute_bgm": false,
+      "transition": "smoothleft",
+      "show_presenter": false
+    },
+    {
+      "index": 5,
+      "speaker": "host",
+      "clip_file": "clips/scene_05.mp4",
+      "narration": "It shatters into microscopic dust. Subscribe to test what happens when we drop titanium into Jupiter next.",
+      "flow_prompt": "Titanium alloy rod glowing white hot and disintegrating in a swirling orange gas giant storm, hyper-detailed CGI, no text, no watermark",
+      "stock_query": "Jupiter storm atmosphere CGI",
+      "source_citation": "Galileo probe atmospheric entry data",
+      "is_simulation": true,
+      "on_screen_text": "Titanium vs Jupiter",
+      "mute_bgm": false,
+      "transition": "wipeup",
+      "show_presenter": false
+    }
+  ],
+  "presenter_layout": "fullscreen",
+  "resolved_presenter_layout": "fullscreen",
+  "presenter_pair": "none"
+}

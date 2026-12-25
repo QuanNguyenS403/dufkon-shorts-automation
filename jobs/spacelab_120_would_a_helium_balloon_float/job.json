@@ -1,0 +1,103 @@
+{
+  "id": "spacelab_120_would_a_helium_balloon_float",
+  "niche": "dufkon_space_lab",
+  "language": "en",
+  "category_id": "28",
+  "contains_synthetic_media": true,
+  "voice": "en-US-AndrewMultilingualNeural",
+  "voices": {
+    "host": "en-US-AndrewMultilingualNeural",
+    "guest": "en-US-AvaMultilingualNeural"
+  },
+  "voice_rate": "+6%",
+  "character_setting_bible": "Cinematic laboratory in deep space, high contrast rim lighting, dark navy and neon orange color palette, hyper-detailed photorealistic rendering",
+  "title": "Would a Helium Balloon Float on Mars?",
+  "description": "Will a standard party balloon filled with helium float in the thin atmosphere of Mars, or will it drop like a stone? Find out the surprising physics behind Martian buoyancy in our latest experiment! (AI-assisted scientific simulation where noted) #Shorts #DufkonSpaceLab #MarsPhysics",
+  "tags": [
+    "Helium balloon on Mars",
+    "Mars atmosphere density",
+    "Mars science experiments",
+    "Space Lab",
+    "Mars buoyancy",
+    "astronomy shorts",
+    "NASA Mars physics"
+  ],
+  "story_mode": "type_a_predict",
+  "prop_object": "Helium balloon",
+  "next_episode_hook": "Testing if a drone propeller can generate lift in Mars atmosphere.",
+  "scenes": [
+    {
+      "index": 1,
+      "speaker": "host",
+      "clip_file": "clips/scene_01.mp4",
+      "narration": "If you release a helium balloon on Mars, does it float upward or fall straight to the ground?",
+      "flow_prompt": "A bright red helium balloon floating against a stark red Martian desert landscape, dramatic sunset lighting, no text, no watermark",
+      "stock_query": "Mars landscape rover",
+      "source_citation": "Archimedes' principle of buoyancy",
+      "is_simulation": false,
+      "on_screen_text": "Mars vs Earth",
+      "mute_bgm": false,
+      "transition": "auto",
+      "show_presenter": false
+    },
+    {
+      "index": 2,
+      "speaker": "guest",
+      "clip_file": "clips/scene_02.mp4",
+      "narration": "On Earth, helium provides strong lift because air density is about one point two kilograms per cubic meter.",
+      "flow_prompt": "Macro cross section diagram showing air molecules tightly packed near Earth surface, scientific visualization, no text, no watermark",
+      "stock_query": "Earth atmosphere diagram",
+      "source_citation": "US Standard Atmosphere 1976",
+      "is_simulation": true,
+      "on_screen_text": "Earth: 1.2 kg/m³",
+      "mute_bgm": false,
+      "transition": "dissolve",
+      "show_presenter": false
+    },
+    {
+      "index": 3,
+      "speaker": "host",
+      "clip_file": "clips/scene_03.mp4",
+      "narration": "Watch what happens in this simulated Martian drop test where the balloon hits the soil instantly.",
+      "flow_prompt": "A helium balloon dropping quickly and hitting the rocky Martian ground, high speed camera view, no text, no watermark",
+      "stock_query": "Mars surface drop test",
+      "source_citation": "NASA Mars Atmosphere measurements",
+      "is_simulation": true,
+      "on_screen_text": "Balloon drops",
+      "mute_bgm": false,
+      "transition": "zoomin",
+      "show_presenter": false
+    },
+    {
+      "index": 4,
+      "speaker": "guest",
+      "clip_file": "clips/scene_04.mp4",
+      "narration": "Mars air density is just zero point zero two kilograms per cubic meter, roughly one percent of Earth, making helium heavier than the surrounding carbon dioxide gas.",
+      "flow_prompt": "Digital pressure gauge on a robotic arm displaying atmospheric pressure of six hundred Pascals on Mars, no text, no watermark",
+      "stock_query": "Mars atmospheric pressure gauge",
+      "source_citation": "NASA Curiosity Rover RAD data",
+      "is_simulation": false,
+      "on_screen_text": "Mars: 0.02 kg/m³",
+      "mute_bgm": false,
+      "transition": "smoothleft",
+      "show_presenter": false
+    },
+    {
+      "index": 5,
+      "speaker": "host",
+      "clip_file": "clips/scene_05.mp4",
+      "narration": "The balloon sinks! Next, we test if a drone propeller can even generate lift in that thin air. Subscribe!",
+      "flow_prompt": "A robotic drone spinning titanium rotors on the dusty red surface of Mars, dramatic lighting, no text, no watermark",
+      "stock_query": "Mars helicopter drone",
+      "source_citation": "NASA Ingenuity flight dynamics",
+      "is_simulation": false,
+      "on_screen_text": "Next: Drone Lift",
+      "mute_bgm": false,
+      "transition": "dissolve",
+      "show_presenter": false
+    }
+  ],
+  "presenter_layout": "fullscreen",
+  "resolved_presenter_layout": "fullscreen",
+  "presenter_pair": "none"
+}

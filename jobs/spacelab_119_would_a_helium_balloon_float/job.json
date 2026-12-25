@@ -1,0 +1,103 @@
+{
+  "id": "spacelab_119_would_a_helium_balloon_float",
+  "niche": "dufkon_space_lab",
+  "language": "en",
+  "category_id": "28",
+  "contains_synthetic_media": true,
+  "voice": "en-US-AndrewMultilingualNeural",
+  "voices": {
+    "host": "en-US-AndrewMultilingualNeural",
+    "guest": "en-US-AvaMultilingualNeural"
+  },
+  "voice_rate": "+6%",
+  "character_setting_bible": "Cinematic sci-fi laboratory setting with deep slate blue and amber rim lighting, ultra-detailed photorealistic textures, and sharp focus on physical instrumentation.",
+  "title": "Would a Helium Balloon Float in Venus's Atmosphere?",
+  "description": "Drop a standard party helium balloon onto Venus and watch what happens to the lift! Stay tuned for our next episode where we test aerogel shielding in a simulated Venus furnace. (AI-assisted scientific simulation where noted) #Shorts #DufkonSpaceLab #Venus",
+  "tags": [
+    "Venus atmosphere",
+    "helium balloon",
+    "space science",
+    "planetary physics",
+    "NASA mission",
+    "dufkon space lab",
+    "science shorts"
+  ],
+  "story_mode": "type_a_predict",
+  "prop_object": "helium balloon",
+  "next_episode_hook": "Testing aerogel shielding in a simulated Venus furnace",
+  "scenes": [
+    {
+      "index": 1,
+      "speaker": "host",
+      "clip_file": "clips/scene_01.mp4",
+      "narration": "Would a standard helium party balloon float in the crushing atmosphere of Venus, or plummet like a lead weight?",
+      "flow_prompt": "Cinematic wide shot of a bright red party balloon floating against the swirling yellow-orange sulfuric acid clouds of Venus, hyper-realistic, no text, no watermark",
+      "stock_query": "Venus clouds planet NASA",
+      "source_citation": "NASA Venus atmospheric profile models",
+      "is_simulation": false,
+      "on_screen_text": "Venus Surface: 92 bar",
+      "mute_bgm": false,
+      "transition": "auto",
+      "show_presenter": false
+    },
+    {
+      "index": 2,
+      "speaker": "guest",
+      "clip_file": "clips/scene_02.mp4",
+      "narration": "On Earth, helium gives you about one gram of lift per liter. But Venus has an atmosphere nearly one hundred times denser than ours.",
+      "flow_prompt": "Detailed cross-section diagram comparing Earth and Venus atmospheric pressure gauge readings, hyper-realistic 3D render, no text, no watermark",
+      "stock_query": "atmosphere pressure gauge science",
+      "source_citation": "Pioneer Venus Orbiter atmospheric data",
+      "is_simulation": true,
+      "on_screen_text": "Density: 65 kg/m3",
+      "mute_bgm": false,
+      "transition": "dissolve",
+      "show_presenter": false
+    },
+    {
+      "index": 3,
+      "speaker": "host",
+      "clip_file": "clips/scene_03.mp4",
+      "narration": "Look at the telemetry gauge! The balloon doesn't just float—it rockets upward before stabilizing in the upper cloud layer.",
+      "flow_prompt": "Close-up of a digital altitude telemetry gauge rapidly ticking upward past fifty kilometers, sharp focus, cinematic lighting, no text, no watermark",
+      "stock_query": "digital gauge telemetry readout",
+      "source_citation": "VEGA balloon mission profile",
+      "is_simulation": false,
+      "on_screen_text": "Altitude: 52 km",
+      "mute_bgm": false,
+      "transition": "zoomin",
+      "show_presenter": false
+    },
+    {
+      "index": 4,
+      "speaker": "guest",
+      "clip_file": "clips/scene_04.mp4",
+      "narration": "Because supercritical carbon dioxide creates immense buoyancy, even breathable air acts as a lifting gas on Venus, generating over four times more lift.",
+      "flow_prompt": "Macro visualization of carbon dioxide molecules packing densely under extreme pressure, glowing amber and blue, no text, no watermark",
+      "stock_query": "carbon dioxide molecular structure",
+      "source_citation": "Ideal gas law calculations at 92 bar and 737 K",
+      "is_simulation": true,
+      "on_screen_text": "Lift Factor: 4.2x",
+      "mute_bgm": false,
+      "transition": "dissolve",
+      "show_presenter": false
+    },
+    {
+      "index": 5,
+      "speaker": "host",
+      "clip_file": "clips/scene_05.mp4",
+      "narration": "Venus is basically an ocean of air. Subscribe to test how aerogel shields survive surface temperatures next!",
+      "flow_prompt": "Futuristic aerospace research lab with glowing containment chamber and robotic arm testing thermal tiles, cinematic lighting, no text, no watermark",
+      "stock_query": "aerospace lab research facility",
+      "source_citation": "NASA DAVINCI mission concepts",
+      "is_simulation": false,
+      "on_screen_text": "Next: Aerogel Test",
+      "mute_bgm": false,
+      "transition": "smoothleft",
+      "show_presenter": false
+    }
+  ],
+  "presenter_layout": "fullscreen",
+  "resolved_presenter_layout": "fullscreen",
+  "presenter_pair": "none"
+}

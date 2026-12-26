@@ -1,0 +1,103 @@
+{
+  "id": "spacelab_131_would_a_stopwatch_tick_faste",
+  "niche": "dufkon_space_lab",
+  "language": "en",
+  "category_id": "28",
+  "contains_synthetic_media": true,
+  "voice": "en-US-AndrewMultilingualNeural",
+  "voices": {
+    "host": "en-US-AndrewMultilingualNeural",
+    "guest": "en-US-AvaMultilingualNeural"
+  },
+  "voice_rate": "+6%",
+  "character_setting_bible": "Cinematic sci-fi laboratory lighting, deep space navy blue and amber rim lighting, high-contrast hyper-realistic CGI, clean technical aesthetic, no text, no watermark",
+  "title": "Would a Stopwatch Tick Faster on Jupiter?",
+  "description": "Does extreme gravity speed up or slow down time on a gas giant? Watch until the end for the next Space Lab experiment on orbital mechanics. #Shorts #DufkonSpaceLab #Science (AI-assisted scientific simulation where noted)",
+  "tags": [
+    "Jupiter time dilation",
+    "stopwatch on Jupiter",
+    "spacetime gravity",
+    "general relativity physics",
+    "Dufkon Space Lab",
+    "science experiment",
+    "astrophysics shorts"
+  ],
+  "story_mode": "type_a_predict",
+  "prop_object": "mechanical stopwatch",
+  "next_episode_hook": "measuring time dilation near a black hole event horizon",
+  "scenes": [
+    {
+      "index": 1,
+      "speaker": "host",
+      "clip_file": "clips/scene_01.mp4",
+      "narration": "If you clicked start on a mechanical stopwatch in the clouds of Jupiter, would time run faster, slower, or stay exact?",
+      "flow_prompt": "Hyper-realistic close-up of a silver mechanical stopwatch floating against the swirling storm clouds of Jupiter, dramatic sun rim lighting, cinematic 8k, no text, no watermark",
+      "stock_query": "Jupiter storm clouds close up",
+      "source_citation": "General Relativity - Gravitational Time Dilation",
+      "is_simulation": false,
+      "on_screen_text": "Jupiter vs Earth",
+      "mute_bgm": false,
+      "transition": "auto",
+      "show_presenter": false
+    },
+    {
+      "index": 2,
+      "speaker": "guest",
+      "clip_file": "clips/scene_02.mp4",
+      "narration": "On Earth, our atomic clocks tick at a standard baseline. But Jupiter's colossal mass warps spacetime much more intensely.",
+      "flow_prompt": "Cinematic visual demonstration of gravitational field lines warping spacetime grid around a massive gaseous planet, glowing blue energy waves, no text, no watermark",
+      "stock_query": "spacetime curvature gravity visualization",
+      "source_citation": "NASA Planetary Gravity Data",
+      "is_simulation": true,
+      "on_screen_text": "2.5x Earth Gravity",
+      "mute_bgm": false,
+      "transition": "dissolve",
+      "show_presenter": false
+    },
+    {
+      "index": 3,
+      "speaker": "host",
+      "clip_file": "clips/scene_03.mp4",
+      "narration": "Look at this high-precision orbital gauge reading taken from the Juno spacecraft during its close atmospheric perjove pass.",
+      "flow_prompt": "Futuristic digital gauge displaying high-precision telemetry data and orbital velocity vectors against a dark deep space background, amber HUD lights, no text, no watermark",
+      "stock_query": "spacecraft telemetry HUD interface",
+      "source_citation": "NASA Juno Mission Telemetry",
+      "is_simulation": false,
+      "on_screen_text": "Juno Probe Data",
+      "mute_bgm": false,
+      "transition": "zoomin",
+      "show_presenter": false
+    },
+    {
+      "index": 4,
+      "speaker": "guest",
+      "clip_file": "clips/scene_04.mp4",
+      "narration": "Because gravity causes time to dilate, the stopwatch actually ticks slower relative to Earth by about zero point zero two microseconds per day.",
+      "flow_prompt": "Detailed cross-section diagram of relativistic clock discrepancy vectors in a planetary gravitational well, glowing particle motion, no text, no watermark",
+      "stock_query": "relativity time dilation physics animation",
+      "source_citation": "Einstein Field Equations",
+      "is_simulation": true,
+      "on_screen_text": "-0.02 µs / day",
+      "mute_bgm": false,
+      "transition": "smoothleft",
+      "show_presenter": false
+    },
+    {
+      "index": 5,
+      "speaker": "host",
+      "clip_file": "clips/scene_05.mp4",
+      "narration": "Gravity wins against time. Subscribe for our next Space Lab test measuring time distortion right at a black hole horizon.",
+      "flow_prompt": "Dramatic glowing accretion disk of a black hole bending starlight in deep space, hyper-detailed cosmic simulation, no text, no watermark",
+      "stock_query": "black hole accretion disk space simulation",
+      "source_citation": "Astrophysical Journal Relativistic Mechanics",
+      "is_simulation": true,
+      "on_screen_text": "Next: Black Holes",
+      "mute_bgm": false,
+      "transition": "circleopen",
+      "show_presenter": false
+    }
+  ],
+  "presenter_layout": "fullscreen",
+  "resolved_presenter_layout": "fullscreen",
+  "presenter_pair": "none"
+}

@@ -1,0 +1,103 @@
+{
+  "id": "spacelab_141_feather_jupiter",
+  "niche": "dufkon_space_lab",
+  "language": "en",
+  "category_id": "28",
+  "contains_synthetic_media": true,
+  "voice": "en-US-AndrewMultilingualNeural",
+  "voices": {
+    "host": "en-US-AndrewMultilingualNeural",
+    "guest": "en-US-AvaMultilingualNeural"
+  },
+  "voice_rate": "+6%",
+  "character_setting_bible": "Cinematic laboratory with dark slate walls, neon cyan backlighting, sharp focus, high-contrast rim lighting, photorealistic 8k, no text, no watermark",
+  "title": "Would a Feather Fall Faster on Jupiter?",
+  "description": "Drop a feather on Jupiter and watch gravity pull it with 2.5g force. Will it smash into the core like a rock or flutter in thick hydrogen storms? Watch next to see how Saturn's liquid helium rain behaves! (AI-assisted scientific simulation where noted) #Shorts #DufkonSpaceLab #SpaceScience #Physics",
+  "tags": [
+    "Jupiter gravity",
+    "feather fall experiment",
+    "space physics",
+    "Dufkon Space Lab",
+    "planetary science",
+    "terminal velocity",
+    "NASA Jupiter"
+  ],
+  "story_mode": "type_a_predict",
+  "prop_object": "feather",
+  "next_episode_hook": "How heavy is liquid helium rain on Saturn?",
+  "scenes": [
+    {
+      "index": 1,
+      "speaker": "host",
+      "clip_file": "clips/scene_01.mp4",
+      "narration": "If you drop a feather on Jupiter, does it plummet instantly or flutter down?",
+      "flow_prompt": "A pristine white feather suspended against a dramatic view of Jupiter rotating in space, dramatic rim lighting, highly detailed clouds, no text, no watermark",
+      "stock_query": "Jupiter planet space NASA",
+      "source_citation": "NASA Juno mission atmospheric profile",
+      "is_simulation": false,
+      "on_screen_text": "2.5g Gravity",
+      "mute_bgm": false,
+      "transition": "auto",
+      "show_presenter": false
+    },
+    {
+      "index": 2,
+      "speaker": "guest",
+      "clip_file": "clips/scene_02.mp4",
+      "narration": "Earth gravity is weak, but Jupiter's cloud tops pull objects at twenty four point eight meters per second squared.",
+      "flow_prompt": "Scientific cross-section diagram of Jupiter atmospheric layers showing increasing pressure and gravity vectors, photorealistic 3D render, no text, no watermark",
+      "stock_query": "gas giant internal structure diagram",
+      "source_citation": "Standard Jovian Atmospheric Model",
+      "is_simulation": true,
+      "on_screen_text": "24.8 m/s²",
+      "mute_bgm": false,
+      "transition": "dissolve",
+      "show_presenter": false
+    },
+    {
+      "index": 3,
+      "speaker": "host",
+      "clip_file": "clips/scene_03.mp4",
+      "narration": "Watch this test simulation. It does not drop like a heavy iron ball at all.",
+      "flow_prompt": "Cinematic simulation of a single white feather drifting slowly inside a turbulent hydrogen gas vortex, high speed camera view, no text, no watermark",
+      "stock_query": "turbulence fluid dynamics simulation",
+      "source_citation": "Aerodynamic Drag Equations",
+      "is_simulation": true,
+      "on_screen_text": "Simulation Test",
+      "mute_bgm": false,
+      "transition": "zoomin",
+      "show_presenter": false
+    },
+    {
+      "index": 4,
+      "speaker": "guest",
+      "clip_file": "clips/scene_04.mp4",
+      "narration": "That is because dense hydrogen and helium gas creates massive aerodynamic drag, forcing terminal velocity fast.",
+      "flow_prompt": "Macro view of high pressure hydrogen gas molecules colliding with a delicate feather vane, scientific visualization, vivid color, no text, no watermark",
+      "stock_query": "gas molecules physics animation",
+      "source_citation": "Fluid Mechanics Navier Stokes",
+      "is_simulation": true,
+      "on_screen_text": "High Drag Gas",
+      "mute_bgm": false,
+      "transition": "smoothleft",
+      "show_presenter": false
+    },
+    {
+      "index": 5,
+      "speaker": "host",
+      "clip_file": "clips/scene_05.mp4",
+      "narration": "Gravity pulls hard, but gas thickness wins. Next up: what happens to liquid helium rain on Saturn?",
+      "flow_prompt": "Dramatic glowing pressure gauge needle spiking into red zone with Saturn looming in the background, cinematic 8k, no text, no watermark",
+      "stock_query": "scientific pressure gauge futuristic",
+      "source_citation": "Saturn Interior Physics Data",
+      "is_simulation": false,
+      "on_screen_text": "Verdict: Flutter",
+      "mute_bgm": false,
+      "transition": "dissolve",
+      "show_presenter": false
+    }
+  ],
+  "presenter_layout": "fullscreen",
+  "resolved_presenter_layout": "fullscreen",
+  "presenter_pair": "none"
+}

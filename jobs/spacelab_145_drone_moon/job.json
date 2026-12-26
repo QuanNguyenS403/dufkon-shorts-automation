@@ -1,0 +1,102 @@
+{
+  "id": "spacelab_145_drone_moon",
+  "niche": "dufkon_space_lab",
+  "language": "en",
+  "category_id": "28",
+  "contains_synthetic_media": true,
+  "voice": "en-US-AndrewMultilingualNeural",
+  "voices": {
+    "host": "en-US-AndrewMultilingualNeural",
+    "guest": "en-US-AvaMultilingualNeural"
+  },
+  "voice_rate": "+6%",
+  "character_setting_bible": "Ultra-sharp cinematic 4K scientific visualization with high-contrast rim lighting, deep space navy blue and vivid orange energy accents, professional aerospace aesthetic, no text, no watermark",
+  "title": "Could a drone fly on the Moon?",
+  "description": "Can standard quadcopter rotors generate lift in a lunar vacuum, or will it plummet instantly? Watch till the end to see the physics breakdown, and tune in next time as we test an ion engine inside a simulated Martian dust storm! (AI-assisted scientific simulation where noted) #Shorts #DufkonSpaceLab #SpaceScience",
+  "tags": [
+    "Moon drone flight",
+    "lunar atmosphere",
+    "aerodynamics in vacuum",
+    "Space Lab science",
+    "NASA lunar exploration",
+    "drone physics"
+  ],
+  "story_mode": "type_a_predict",
+  "prop_object": "drone",
+  "next_episode_hook": "Testing an ion engine inside a simulated Martian dust storm",
+  "scenes": [
+    {
+      "index": 1,
+      "speaker": "host",
+      "clip_file": "clips/scene_01.mp4",
+      "narration": "If you spin high-speed drone rotors on the lunar surface, does it fly or crash?",
+      "flow_prompt": "Cinematic close-up of a carbon-fiber quadcopter drone resting on the dusty gray lunar regolith with Earth visible in the black sky, hyper-detailed surface texture, studio cinematic lighting, no text, no watermark",
+      "stock_query": "lunar surface drone",
+      "source_citation": "NASA Lunar Reconnaissance Orbiter surface pressure data",
+      "is_simulation": false,
+      "on_screen_text": "Lunar Vacuum Test",
+      "mute_bgm": false,
+      "transition": "auto",
+      "show_presenter": false
+    },
+    {
+      "index": 2,
+      "speaker": "guest",
+      "clip_file": "clips/scene_02.mp4",
+      "narration": "Earth testing shows 50 pounds of thrust, but the Moon features an extreme hard vacuum.",
+      "flow_prompt": "Scientific cross-section diagram showing zero air molecule displacement around spinning rotor blades in a 10 to minus 14 bar vacuum chamber, glowing blue pressure gradient vectors, no text, no watermark",
+      "stock_query": "vacuum chamber physics",
+      "source_citation": "Standard Atmosphere and Lunar Exosphere Models",
+      "is_simulation": true,
+      "on_screen_text": "< 10^-14 bar pressure",
+      "mute_bgm": false,
+      "transition": "dissolve",
+      "show_presenter": false
+    },
+    {
+      "index": 3,
+      "speaker": "host",
+      "clip_file": "clips/scene_03.mp4",
+      "narration": "Watch the throttle spike to maximum, yet the landing gear refuses to budge an inch.",
+      "flow_prompt": "Ultra slow-motion cinematic shot of drone propellers spinning at 15000 RPM while the chassis remains completely dead on the grey lunar dust, dramatic rim lighting, no text, no watermark",
+      "stock_query": "drone prop test",
+      "source_citation": "Fluid Dynamics of Low-Density Gases",
+      "is_simulation": true,
+      "on_screen_text": "0 Lbs Lift Generated",
+      "mute_bgm": false,
+      "transition": "zoomin",
+      "show_presenter": false
+    },
+    {
+      "index": 4,
+      "speaker": "guest",
+      "clip_file": "clips/scene_04.mp4",
+      "narration": "Without atmospheric molecules to push against, aerodynamic lift drops exactly to zero.",
+      "flow_prompt": "Macro visualization of rotor blades slicing through absolute empty space with zero air density particles present, high contrast physics simulation render, no text, no watermark",
+      "stock_query": "aerodynamics vacuum physics",
+      "source_citation": "Newton's Third Law in Rarefied Media",
+      "is_simulation": true,
+      "on_screen_text": "Zero Air Density",
+      "mute_bgm": false,
+      "transition": "wipeup",
+      "show_presenter": false
+    },
+    {
+      "index": 5,
+      "speaker": "host",
+      "clip_file": "clips/scene_05.mp4",
+      "narration": "Propellers fail completely here; only rocket thrusters can conquer the lunar vacuum. Subscribe now!",
+      "flow_prompt": "Dramatic rocket thruster firing downward on a lunar lander kicking up fine regolith dust in zero atmosphere, cinematic wide angle, no text, no watermark",
+      "stock_query": "lunar lander thruster",
+      "source_citation": "Apollo Descent Propulsion System Architecture",
+      "is_simulation": false,
+      "on_screen_text": "Thrusters Required",
+      "mute_bgm": false,
+      "transition": "circleopen",
+      "show_presenter": false
+    }
+  ],
+  "presenter_layout": "fullscreen",
+  "resolved_presenter_layout": "fullscreen",
+  "presenter_pair": "none"
+}

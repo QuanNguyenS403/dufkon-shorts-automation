@@ -1,0 +1,103 @@
+{
+  "id": "spacelab_144_microphone_venus",
+  "niche": "dufkon_space_lab",
+  "language": "en",
+  "category_id": "28",
+  "contains_synthetic_media": true,
+  "voice": "en-US-AndrewMultilingualNeural",
+  "voices": {
+    "host": "en-US-AndrewMultilingualNeural",
+    "guest": "en-US-AvaMultilingualNeural"
+  },
+  "voice_rate": "+6%",
+  "character_setting_bible": "Cinematic planetary laboratory, high-contrast rim lighting, photorealistic 8k CGI, deep copper and crimson color palette, sharp focus, no text, no watermark",
+  "title": "Would a Microphone Hear Wind on Venus?",
+  "description": "If you dropped a microphone on Venus, would you hear howling gales or dead silence? Find out how crushing 92-bar pressure amplifies alien sound waves. (AI-assisted scientific simulation where noted) #Shorts #DufkonSpaceLab #Venus",
+  "tags": [
+    "Venus sound",
+    "microphone on Venus",
+    "space acoustics",
+    "planetary science",
+    "NASA mission",
+    "Venus atmosphere",
+    "space lab"
+  ],
+  "story_mode": "type_a_predict",
+  "prop_object": "microphone",
+  "next_episode_hook": "Can a titanium microphone survive liquid methane rain on Saturn's moon Titan?",
+  "scenes": [
+    {
+      "index": 1,
+      "speaker": "host",
+      "clip_file": "clips/scene_01.mp4",
+      "narration": "If you drop a microphone onto the surface of Venus, do you hear roaring winds or absolute silence?",
+      "flow_prompt": "Cinematic wide shot of a rugged titanium microphone resting on the rocky, orange-lit volcanic surface of Venus under a dense cloud deck, highly detailed surface texture, no text, no watermark",
+      "stock_query": "Venus surface probe",
+      "source_citation": "Venera 13 Acoustic Measurements",
+      "is_simulation": false,
+      "on_screen_text": "Surface Wind Test",
+      "mute_bgm": false,
+      "transition": "auto",
+      "show_presenter": false
+    },
+    {
+      "index": 2,
+      "speaker": "guest",
+      "clip_file": "clips/scene_02.mp4",
+      "narration": "On Earth, a gentle two miles per hour breeze barely rustles leaves. But Venus is entirely different.",
+      "flow_prompt": "Macro comparison showing Earth green foliage blowing in a gentle breeze versus heavy carbon dioxide gas currents swirling violently, no text, no watermark",
+      "stock_query": "wind blowing trees",
+      "source_citation": "NASA Planetary Atmosphere Data",
+      "is_simulation": false,
+      "on_screen_text": "Earth Air vs Venus CO2",
+      "mute_bgm": false,
+      "transition": "dissolve",
+      "show_presenter": false
+    },
+    {
+      "index": 3,
+      "speaker": "host",
+      "clip_file": "clips/scene_03.mp4",
+      "narration": "Watch this pressure gauge spike to ninety-two bar before the audio waveform even activates.",
+      "flow_prompt": "Futuristic digital pressure gauge rapidly climbing to ninety-two bar in a glowing amber HUD display, sharp focus, no text, no watermark",
+      "stock_query": "digital pressure gauge",
+      "source_citation": "Venera Descent Telemetry",
+      "is_simulation": true,
+      "on_screen_text": "92 Bar Pressure Spike",
+      "mute_bgm": false,
+      "transition": "zoomin",
+      "show_presenter": false
+    },
+    {
+      "index": 4,
+      "speaker": "guest",
+      "clip_file": "clips/scene_04.mp4",
+      "narration": "Its dense carbon dioxide atmosphere couples acoustic waves so strongly that even a whisper sounds like a freight train.",
+      "flow_prompt": "Acoustic sound wave propagation through ultra-dense supercritical carbon dioxide gas particles colliding intensely under extreme heat, no text, no watermark",
+      "stock_query": "sound waves physics",
+      "source_citation": "Journal of Acoustical Society of America",
+      "is_simulation": true,
+      "on_screen_text": "Dense CO2 Acoustic Coupling",
+      "mute_bgm": false,
+      "transition": "dissolve",
+      "show_presenter": false
+    },
+    {
+      "index": 5,
+      "speaker": "host",
+      "clip_file": "clips/scene_05.mp4",
+      "narration": "So surface winds sound surprisingly loud. Subscribe to test if audio survives Titan next.",
+      "flow_prompt": "A ruggedized space microphone transmitting audio signals through glowing data streams toward an orbiting spacecraft, no text, no watermark",
+      "stock_query": "space probe transmitting data",
+      "source_citation": "Space Lab Acoustics Protocol",
+      "is_simulation": false,
+      "on_screen_text": "Loud Alien Winds",
+      "mute_bgm": false,
+      "transition": "circleopen",
+      "show_presenter": false
+    }
+  ],
+  "presenter_layout": "fullscreen",
+  "resolved_presenter_layout": "fullscreen",
+  "presenter_pair": "none"
+}

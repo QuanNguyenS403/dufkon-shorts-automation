@@ -940,3 +940,50 @@
 [2026-12-26 01:48:30] ✅ Pre-rendered & QC-verified spacelab_121_would_a_stopwatch_tick_slowe (dufkon_space_lab)
 [2026-12-26 01:57:38] ✅ Pre-rendered & QC-verified spacelab_123_would_a_flashlight_beam_scat (dufkon_space_lab)
 [2026-12-26 02:03:24] ⏸️ [YouTube Daily Limit Cooldown] Skipping uploads until 2026-12-26T07:41:05.861871+07:00.
+[2026-12-26 02:06:44] ❌ Error producing spacelab_126_would_a_rubber_balloon_pop_i: Post-render QC failed spacelab_126_would_a_rubber_balloon_pop_i (REWORK, score=85): ['Unintended trailing black frame (>=0.8s) detected in final 2 seconds.']
+[2026-12-26 02:14:49] ✅ Pre-rendered & QC-verified spacelab_127_would_a_stopwatch_tick_slowe (dufkon_space_lab)
+[2026-12-26 02:24:36] ✅ Pre-rendered & QC-verified spacelab_128_would_a_balloon_burst_on_ven (dufkon_space_lab)
+[2026-12-26 04:24:38] ✅ Pre-rendered & QC-verified spacelab_129_would_a_thermometer_shatter_ (dufkon_space_lab)
+[2026-12-26 04:31:54] ✅ Pre-rendered & QC-verified spacelab_130_would_a_magnet_pick_up_iron_ (dufkon_space_lab)
+[2026-12-26 04:34:28] ⏸️ [YouTube Daily Limit Cooldown] Skipping uploads until 2026-12-26T07:41:05.861871+07:00.
+[2026-12-26 07:19:40] ✅ Pre-rendered & QC-verified spacelab_131_would_a_stopwatch_tick_faste (dufkon_space_lab)
+[2026-12-26 13:06:11] ⏸️ [YouTube Daily Limit] Sweep paused until next window (pending MP4 kept): YouTube daily upload/quota limit reached (HTTP 400): <HttpError 400 when requesting None returned "The user has exceeded the number of videos they may upload.". Details: "[{'message': 'The user has exceeded the number of videos they may upload.', 'domain': 'youtube.video', 'reason': 'uploadLimitExceeded'}]">
+[2026-12-26 13:06:21] ⏸️ [YouTube Daily Limit Cooldown] Skipping uploads until 2026-12-26T19:06:11.408180+07:00.
+[2026-12-26 13:09:48] ✅ Pre-rendered & QC-verified spacelab_132_what_would_a_thermometer_rea (dufkon_space_lab)
+[2026-12-26 13:19:16] ✅ Pre-rendered & QC-verified spacelab_132_would_a_balloon_pop_on_the_v (dufkon_space_lab)
+[2026-12-26 13:31:31] ✅ Pre-rendered & QC-verified spacelab_133_how_long_would_a_battery_las (dufkon_space_lab)
+[2026-12-26 13:40:09] ✅ Pre-rendered & QC-verified spacelab_134_would_a_candle_melt_in_the_s (dufkon_space_lab)
+[2026-12-26 13:46:05] ✅ Pre-rendered & QC-verified spacelab_135_would_a_magnet_pick_up_iron_ (dufkon_space_lab)
+[2026-12-26 13:53:06] ✅ Pre-rendered & QC-verified spacelab_136_would_a_flashlight_beam_cut_ (dufkon_space_lab)
+[2026-12-26 13:53:49] 📊 [STATUS] Current Buffer: 58 scheduled Shorts | Target Date: 2027-01-31 | Unbooked slots through 2027-01-31: 15 (Latest: 2027-01-24T02:00:00+07:00).
+[2026-12-26 13:53:49] 📦 [Render-Only] 14 unscheduled MP4(s) already ready on disk; remaining to pre-render: 1.
+[2026-12-26 13:53:49] 🚀 Pre-rendering (QC only, no upload) 1 Short(s) in this cycle (niche_mode=dufkon_space_lab, deficit=1)...
+[2026-12-26 14:00:07] ⏸️ [YouTube Daily Limit Cooldown] Skipping uploads until 2026-12-26T19:06:11.408180+07:00.
+[2026-12-26 14:00:34] ✅ Pre-rendered & QC-verified spacelab_137_could_a_paper_airplane_glide (dufkon_space_lab)
+[2026-12-26 22:51:03] ⏸️ [YouTube Daily Limit] Sweep paused until next window (pending MP4 kept): YouTube daily upload/quota limit reached (HTTP 400): <HttpError 400 when requesting None returned "The user has exceeded the number of videos they may upload.". Details: "[{'message': 'The user has exceeded the number of videos they may upload.', 'domain': 'youtube.video', 'reason': 'uploadLimitExceeded'}]">
+[2026-12-26 22:57:03] ⏸️ [YouTube Daily Limit Cooldown] Skipping uploads until 2026-12-27T04:51:03.421303+07:00.
+[2026-12-26 23:25:00] 📊 [STATUS] Current Buffer: 57 scheduled Shorts | Target Date: 2027-01-31 | Unbooked slots through 2027-01-31: 15 (Latest: 2027-01-24T02:00:00+07:00).
+[2026-12-26 23:25:00] 📦 [Render-Only] 6 unscheduled MP4(s) already ready on disk; remaining to pre-render: 9.
+[2026-12-26 23:25:00] 🚀 Pre-rendering (QC only, no upload) 9 Short(s) in this cycle (niche_mode=dufkon_space_lab, deficit=9)...
+[2026-12-26 23:29:02] ✅ Pre-rendered & QC-verified spacelab_132_would_a_balloon_pop_on_the_v (dufkon_space_lab)
+[2026-12-26 23:33:36] ✅ Pre-rendered & QC-verified spacelab_137_could_a_paper_airplane_glide (dufkon_space_lab)
+[2026-12-26 23:34:04] 📊 [STATUS] Current Buffer: 57 scheduled Shorts | Target Date: 2027-01-31 | Unbooked slots through 2027-01-31: 15 (Latest: 2027-01-24T02:00:00+07:00).
+[2026-12-26 23:34:04] 📦 [Render-Only] 8 unscheduled MP4(s) already ready on disk; remaining to pre-render: 7.
+[2026-12-26 23:34:04] 🚀 Pre-rendering (QC only, no upload) 7 Short(s) in this cycle (niche_mode=dufkon_space_lab, deficit=7)...
+[2026-12-26 23:34:24] ❌ Error producing spacelab_138_could_a_paper_airplane_glide: Pre-render QC blocked spacelab_138_could_a_paper_airplane_glide (REWORK, score=75): ["Semantic duplicate topic blocked (matches 'spacelab_137_could_a_paper_airplane_glide (Could a Paper Airplane Glide on Mars?) [same object+world: airplane+mars]')."]
+[2026-12-26 23:39:56] ✅ Pre-rendered & QC-verified spacelab_139_would_a_stopwatch_tick_slowe (dufkon_space_lab)
+[2026-12-26 23:45:22] 📊 [STATUS] Current Buffer: 57 scheduled Shorts | Target Date: 2027-01-31 | Unbooked slots through 2027-01-31: 15 (Latest: 2027-01-24T02:00:00+07:00).
+[2026-12-26 23:45:22] 📦 [Render-Only] 9 unscheduled MP4(s) already ready on disk; remaining to pre-render: 6.
+[2026-12-26 23:45:22] 🚀 Pre-rendering (QC only, no upload) 6 Short(s) in this cycle (niche_mode=dufkon_space_lab, deficit=6)...
+[2026-12-26 23:53:19] ✅ Pre-rendered & QC-verified spacelab_140_drone_titan (dufkon_space_lab)
+[2026-12-27 00:00:13] ✅ Pre-rendered & QC-verified spacelab_141_feather_jupiter (dufkon_space_lab)
+[2026-12-27 00:00:37] ⏸️ [YouTube Daily Limit Cooldown] Skipping uploads until 2026-12-27T04:51:03.421303+07:00.
+[2026-12-27 00:04:47] ✅ Pre-rendered & QC-verified spacelab_142_paper_airplane_venus (dufkon_space_lab)
+[2026-12-27 00:12:28] ✅ Pre-rendered & QC-verified spacelab_143_battery_mars (dufkon_space_lab)
+[2026-12-27 01:43:10] 📊 [STATUS] Current Buffer: 57 scheduled Shorts | Target Date: 2027-01-31 | Unbooked slots through 2027-01-31: 15 (Latest: 2027-01-24T02:00:00+07:00).
+[2026-12-27 01:43:10] 📦 [Render-Only] 13 unscheduled MP4(s) already ready on disk; remaining to pre-render: 2.
+[2026-12-27 01:43:10] 🚀 Pre-rendering (QC only, no upload) 2 Short(s) in this cycle (niche_mode=dufkon_space_lab, deficit=2)...
+[2026-12-27 01:49:17] ✅ Pre-rendered & QC-verified spacelab_144_microphone_venus (dufkon_space_lab)
+[2026-12-27 01:56:32] ✅ Pre-rendered & QC-verified spacelab_145_drone_moon (dufkon_space_lab)
+[2026-12-27 02:03:37] ⏸️ [YouTube Daily Limit Cooldown] Skipping uploads until 2026-12-27T04:51:03.421303+07:00.
+[2026-12-27 02:03:37] ⏸️ [YouTube Daily Limit Cooldown] Skipping uploads until 2026-12-27T04:51:03.421303+07:00.

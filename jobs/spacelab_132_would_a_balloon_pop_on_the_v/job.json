@@ -1,0 +1,103 @@
+{
+  "id": "spacelab_132_would_a_balloon_pop_on_the_v",
+  "niche": "dufkon_space_lab",
+  "language": "en",
+  "category_id": "28",
+  "contains_synthetic_media": true,
+  "voice": "en-US-AndrewMultilingualNeural",
+  "voices": {
+    "host": "en-US-AndrewMultilingualNeural",
+    "guest": "en-US-AvaMultilingualNeural"
+  },
+  "voice_rate": "+6%",
+  "character_setting_bible": "Cinematic laboratory science aesthetic, dramatic blue and amber rim lighting, ultra-detailed physical instruments and planetary environments, sharp focus, 8k resolution, no text, no watermark",
+  "title": "Would a Balloon Pop in the Moon's Vacuum?",
+  "description": "Watch what happens when an ordinary party balloon encounters the absolute zero-pressure vacuum of the lunar surface. Stay tuned for our next experiment on atmospheric collapse. (AI-assisted scientific simulation where noted) #Shorts #DufkonSpaceLab #SpaceScience",
+  "tags": [
+    "Moon vacuum",
+    "balloon pop experiment",
+    "space lab",
+    "physics demonstration",
+    "lunar pressure",
+    "science shorts",
+    "atmospheric pressure"
+  ],
+  "story_mode": "type_a_predict",
+  "prop_object": "party balloon",
+  "next_episode_hook": "Testing liquid nitrogen expansion inside a Martian lava tube",
+  "scenes": [
+    {
+      "index": 1,
+      "speaker": "host",
+      "clip_file": "clips/scene_01.mp4",
+      "narration": "If you release a standard helium balloon onto the airless lunar surface, will it instantly explode, or stay intact?",
+      "flow_prompt": "Cinematic macro shot of a bright red party balloon resting on the dusty gray regolith of the Moon with Earth in the dark sky, photorealistic, no text, no watermark",
+      "stock_query": "moon surface lunar landscape",
+      "source_citation": "Boyle's Law of pressure-volume proportionality",
+      "is_simulation": false,
+      "on_screen_text": "Lunar Vacuum Test",
+      "mute_bgm": false,
+      "transition": "auto",
+      "show_presenter": false
+    },
+    {
+      "index": 2,
+      "speaker": "guest",
+      "clip_file": "clips/scene_02.mp4",
+      "narration": "On Earth, atmospheric pressure holds the rubber skin tightly compressed against the internal gas.",
+      "flow_prompt": "Cross section diagram of a rubber balloon showing internal gas molecules pushing outward against atmospheric pressure vectors, high contrast rim lighting, no text, no watermark",
+      "stock_query": "physics pressure diagram",
+      "source_citation": "Earth atmospheric baseline 14.7 psi",
+      "is_simulation": true,
+      "on_screen_text": "Earth: 14.7 psi",
+      "mute_bgm": false,
+      "transition": "smoothleft",
+      "show_presenter": false
+    },
+    {
+      "index": 3,
+      "speaker": "host",
+      "clip_file": "clips/scene_03.mp4",
+      "narration": "Look at this digital pressure gauge reading zero psi as the chamber evacuates completely.",
+      "flow_prompt": "Close up of a digital vacuum chamber pressure gauge rapidly dropping to zero psi, glowing blue LED numbers, cinematic lighting, no text, no watermark",
+      "stock_query": "digital pressure gauge",
+      "source_citation": "Vacuum chamber telemetry data",
+      "is_simulation": false,
+      "on_screen_text": "0.00 PSI Vacuum",
+      "mute_bgm": false,
+      "transition": "zoomin",
+      "show_presenter": false
+    },
+    {
+      "index": 4,
+      "speaker": "guest",
+      "clip_file": "clips/scene_04.mp4",
+      "narration": "Without external atmospheric counter pressure, the internal gas expands until the latex stretches past its ultimate tensile strength of three thousand psi.",
+      "flow_prompt": "Extreme high speed macro photography of a rubber balloon stretching to maximum elasticity before structural failure, hyper-detailed texture, no text, no watermark",
+      "stock_query": "balloon popping high speed",
+      "source_citation": "Latex ultimate tensile strength metrics",
+      "is_simulation": true,
+      "on_screen_text": "Tensile Limit Exceeded",
+      "mute_bgm": false,
+      "transition": "dissolve",
+      "show_presenter": false
+    },
+    {
+      "index": 5,
+      "speaker": "host",
+      "clip_file": "clips/scene_05.mp4",
+      "narration": "It definitely pops! Subscribe to see what happens when we detonate explosives in a simulated Martian atmosphere.",
+      "flow_prompt": "Dramatic explosion in a low pressure planetary simulation chamber sending glowing debris outward, cinematic slow motion, no text, no watermark",
+      "stock_query": "vacuum chamber explosion",
+      "source_citation": "Explosive decompression mechanics",
+      "is_simulation": false,
+      "on_screen_text": "Catastrophic Rupture",
+      "mute_bgm": false,
+      "transition": "wipeup",
+      "show_presenter": false
+    }
+  ],
+  "presenter_layout": "fullscreen",
+  "resolved_presenter_layout": "fullscreen",
+  "presenter_pair": "none"
+}

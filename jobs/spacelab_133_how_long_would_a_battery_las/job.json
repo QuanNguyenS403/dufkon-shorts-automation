@@ -1,0 +1,103 @@
+{
+  "id": "spacelab_133_how_long_would_a_battery_las",
+  "niche": "dufkon_space_lab",
+  "language": "en",
+  "category_id": "28",
+  "contains_synthetic_media": true,
+  "voice": "en-US-AndrewMultilingualNeural",
+  "voices": {
+    "host": "en-US-AndrewMultilingualNeural",
+    "guest": "en-US-AvaMultilingualNeural"
+  },
+  "voice_rate": "+6%",
+  "character_setting_bible": "Cinematic laboratory and deep space environments, dark obsidian backdrop with cold cyan and amber rim lighting, hyper-realistic photorealistic CGI, sharp focus, 8k resolution",
+  "title": "How Long Would a Battery Last on Pluto?",
+  "description": "Will a standard lithium battery survive the extreme minus 387 degree Fahrenheit surface of Pluto, or will it die instantly? Find out how cryogenic temperatures alter chemical reactions and stay tuned for our next experiment on melting steel on Venus. (AI-assisted scientific simulation where noted) #Shorts #DufkonSpaceLab #SpaceScience",
+  "tags": [
+    "Pluto battery test",
+    "space temperature limits",
+    "lithium battery cold weather",
+    "NASA New Horizons",
+    "cryogenic science",
+    "space lab",
+    "physics experiments"
+  ],
+  "story_mode": "type_a_predict",
+  "prop_object": "lithium ion battery",
+  "next_episode_hook": "Testing a lithium battery inside the 900 degree sulfuric acid clouds of Venus",
+  "scenes": [
+    {
+      "index": 1,
+      "speaker": "host",
+      "clip_file": "clips/scene_01.mp4",
+      "narration": "If you drop a standard lithium ion battery onto the frozen surface of Pluto, does it last one hour, or zero seconds?",
+      "flow_prompt": "A glowing lithium battery hovering above the icy nitrogen plains of Pluto, distant Sun shining like a bright star, cinematic lighting, no text, no watermark",
+      "stock_query": "Pluto surface landscape NASA",
+      "source_citation": "New Horizons surface temperature data",
+      "is_simulation": false,
+      "on_screen_text": "Pluto: -387°F",
+      "mute_bgm": false,
+      "transition": "auto",
+      "show_presenter": false
+    },
+    {
+      "index": 2,
+      "speaker": "guest",
+      "clip_file": "clips/scene_02.mp4",
+      "narration": "On Earth at room temperature, it delivers peak voltage. But Pluto plunges to minus 387 degrees Fahrenheit.",
+      "flow_prompt": "Close up of an internal battery cell cross section showing frozen electrolyte crystals blocking ion flow, macro photography, no text, no watermark",
+      "stock_query": "frozen battery cell macro",
+      "source_citation": "Electrolyte freezing point physics",
+      "is_simulation": true,
+      "on_screen_text": "Electrolyte Freezes",
+      "mute_bgm": false,
+      "transition": "dissolve",
+      "show_presenter": false
+    },
+    {
+      "index": 3,
+      "speaker": "host",
+      "clip_file": "clips/scene_03.mp4",
+      "narration": "Watch the digital voltage meter drop straight to zero the moment thermal equilibrium hits the casing.",
+      "flow_prompt": "Digital multimeter screen plunging rapidly to zero volts in a frost covered test chamber, high contrast rim lighting, no text, no watermark",
+      "stock_query": "digital multimeter zero volts",
+      "source_citation": "Thermal shock voltage drop tests",
+      "is_simulation": false,
+      "on_screen_text": "Voltage Drops to 0V",
+      "mute_bgm": false,
+      "transition": "zoomin",
+      "show_presenter": false
+    },
+    {
+      "index": 4,
+      "speaker": "guest",
+      "clip_file": "clips/scene_04.mp4",
+      "narration": "The liquid organic solvent freezes solid, halting ion transport completely and shutting down all electrical output.",
+      "flow_prompt": "Scientific animation of lithium ions stopping movement as liquid turns to solid crystal lattice, glowing particle simulation, no text, no watermark",
+      "stock_query": "ion transport frozen simulation",
+      "source_citation": "Arrhenius equation low temperature kinetics",
+      "is_simulation": true,
+      "on_screen_text": "Ion Transport Halted",
+      "mute_bgm": false,
+      "transition": "smoothleft",
+      "show_presenter": false
+    },
+    {
+      "index": 5,
+      "speaker": "host",
+      "clip_file": "clips/scene_05.mp4",
+      "narration": "Without a radioisotope heater, your device dies instantly. Next, can a battery survive the acidic crushing pressure of Venus?",
+      "flow_prompt": "New Horizons spacecraft flying past Pluto with glowing thrusters against a starry starfield, cinematic cinematic scale, no text, no watermark",
+      "stock_query": "New Horizons Pluto flyby NASA",
+      "source_citation": "RTG thermal management systems",
+      "is_simulation": false,
+      "on_screen_text": "Next: Venus Pressure",
+      "mute_bgm": false,
+      "transition": "dissolve",
+      "show_presenter": false
+    }
+  ],
+  "presenter_layout": "fullscreen",
+  "resolved_presenter_layout": "fullscreen",
+  "presenter_pair": "none"
+}

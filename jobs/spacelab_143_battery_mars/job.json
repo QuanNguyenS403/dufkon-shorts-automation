@@ -1,0 +1,103 @@
+{
+  "id": "spacelab_143_battery_mars",
+  "niche": "dufkon_space_lab",
+  "language": "en",
+  "category_id": "28",
+  "contains_synthetic_media": true,
+  "voice": "en-US-AndrewMultilingualNeural",
+  "voices": {
+    "host": "en-US-AndrewMultilingualNeural",
+    "guest": "en-US-AvaMultilingualNeural"
+  },
+  "voice_rate": "+6%",
+  "character_setting_bible": "Cinematic laboratory with sleek metallic surfaces, deep blue and amber rim lighting, high contrast, photorealistic scientific instruments.",
+  "title": "Would a lithium-ion battery drain faster on Mars?",
+  "description": "Will a standard battery survive the bone-chilling temperatures of the Martian surface? Find out how extreme cold alters electrochemical performance. Subscribe for more space tests! (AI-assisted scientific simulation where noted) #Shorts #DufkonSpaceLab",
+  "tags": [
+    "Mars battery",
+    "lithium ion cold",
+    "Space Lab",
+    "NASA science",
+    "battery performance",
+    "Mars weather",
+    "physics experiments"
+  ],
+  "story_mode": "type_a_predict",
+  "prop_object": "battery",
+  "next_episode_hook": "Testing if a jet engine can ignite in the thin atmosphere of Mars.",
+  "scenes": [
+    {
+      "index": 1,
+      "speaker": "host",
+      "clip_file": "clips/scene_01.mp4",
+      "narration": "Would a standard lithium ion battery drain instantly in the minus eighty degree Martian cold, or hold its charge?",
+      "flow_prompt": "A standard lithium-ion battery resting on a frosted Martian rock surface under a red sky, photorealistic 8k, dramatic rim lighting, no text, no watermark",
+      "stock_query": "Mars surface landscape",
+      "source_citation": "NASA Mars Surface Thermal Environment Data",
+      "is_simulation": false,
+      "on_screen_text": "",
+      "mute_bgm": false,
+      "transition": "auto",
+      "show_presenter": false
+    },
+    {
+      "index": 2,
+      "speaker": "guest",
+      "clip_file": "clips/scene_02.mp4",
+      "narration": "On Earth, room temperature keeps electrolytes flowing smoothly, but Mars drops to near minus one hundred ninety five degrees at the poles.",
+      "flow_prompt": "Microscopic cross-section of a lithium-ion battery showing slow ion diffusion through chilled electrolyte fluid, scientific 3D render, no text, no watermark",
+      "stock_query": "battery internal structure",
+      "source_citation": "Journal of Power Sources: Low Temperature Electrochemistry",
+      "is_simulation": true,
+      "on_screen_text": "",
+      "mute_bgm": false,
+      "transition": "smoothleft",
+      "show_presenter": false
+    },
+    {
+      "index": 3,
+      "speaker": "host",
+      "clip_file": "clips/scene_03.mp4",
+      "narration": "Look at this real-time voltage gauge readout testing a rover power cell plunging into deep cryogenic cold.",
+      "flow_prompt": "A high-tech digital voltage meter showing a sharp drop in cell capacity during a cryogenic thermal test, dramatic lighting, no text, no watermark",
+      "stock_query": "digital voltage meter",
+      "source_citation": "NASA Jet Propulsion Laboratory Test Report",
+      "is_simulation": false,
+      "on_screen_text": "",
+      "mute_bgm": false,
+      "transition": "dissolve",
+      "show_presenter": false
+    },
+    {
+      "index": 4,
+      "speaker": "guest",
+      "clip_file": "clips/scene_04.mp4",
+      "narration": "Extreme cold dramatically increases internal resistance, slashing usable capacity by up to eighty percent until internal heaters engage.",
+      "flow_prompt": "Infrared thermal imaging of a battery pack activating internal heating elements to combat extreme cold, photorealistic, no text, no watermark",
+      "stock_query": "thermal imaging battery",
+      "source_citation": "Mars Science Laboratory Power Subsystem Analysis",
+      "is_simulation": true,
+      "on_screen_text": "",
+      "mute_bgm": false,
+      "transition": "zoomin",
+      "show_presenter": false
+    },
+    {
+      "index": 5,
+      "speaker": "host",
+      "clip_file": "clips/scene_05.mp4",
+      "narration": "Without heaters, your electronics die in minutes. Next, we test if a standard jet engine can ignite in the thin Martian atmosphere.",
+      "flow_prompt": "A Martian rover driving across a crater landscape with solar panels gleaming under the sun, cinematic composition, no text, no watermark",
+      "stock_query": "Mars rover driving",
+      "source_citation": "NASA Perseverance Rover Technical Specifications",
+      "is_simulation": false,
+      "on_screen_text": "",
+      "mute_bgm": false,
+      "transition": "wipeup",
+      "show_presenter": false
+    }
+  ],
+  "presenter_layout": "fullscreen",
+  "resolved_presenter_layout": "fullscreen",
+  "presenter_pair": "none"
+}
